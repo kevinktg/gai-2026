@@ -2,7 +2,11 @@
 
 ## Orchestration layer
 
-**Multica / ORG2** is the main orchestration layer for building the self-improving agent system. Multica is the cross-project orchestration layer (it spans all projects, not any single repo); per-project planning (GSD phases/tasks) maps into Multica issues.
+**Multica / ORG2** is the main orchestration layer for building the self-improving agent system. Multica is the cross-project orchestration layer (it spans all projects, not any single repo); per-project planning (GSD phases/tasks) maps into Multica issues. The agency-agents and Kevin's own agent collection are applied on Multica, which reaches all our repos.
+
+Cross-model LLM wiki: `/understand-anything:understand` — the shared knowledge-graph wiki usable across models, because it builds on canvas as the front end.
+
+MCP servers are hooked up, but mostly run in WSL (consistent with the code-KB split below).
 
 ## Tools at hand
 
