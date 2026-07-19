@@ -1,0 +1,47 @@
+# Vault root = Documents\03. Monetization tracker lives under wiki/monetization/.
+filters:
+  and:
+    - file.inFolder("wiki/monetization")
+    - 'file.ext == "md"'
+
+formulas:
+  stage: 'if(status == "live", "4-live", if(status == "validated", "3-validated", if(status == "researched", "2-researched", "1-raw")))'
+
+properties:
+  formula.stage:
+    displayName: "Stage"
+
+views:
+  - type: table
+    name: "Monetization Tracker"
+    limit: 100
+    order:
+      - file.name
+      - status
+      - passive
+      - updated
+    groupBy:
+      property: formula.stage
+      direction: DESC
+
+  - type: cards
+    name: "Passive Income Candidates"
+    limit: 50
+    filters:
+      or:
+        - 'passive == "high"'
+        - 'passive == "medium"'
+    order:
+      - file.name
+      - status
+      - passive
+
+  - type: table
+    name: "Raw Ideas (need research)"
+    limit: 50
+    filters:
+      - 'status == "raw"'
+    order:
+      - file.name
+      - passive
+      - created

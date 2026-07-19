@@ -1,0 +1,33 @@
+# Vault root = Documents\03. Stakeholder pages under wiki/stakeholders/;
+# NOTE 2026-07-19: dir intentionally empty — relationships covered in wiki/entities/.
+# Base kept so the view lights up if stakeholder pages appear later.
+filters:
+  and:
+    - file.inFolder("wiki/stakeholders")
+    - 'file.ext == "md"'
+
+views:
+  - type: table
+    name: "Stakeholders"
+    limit: 100
+    order:
+      - file.name
+      - stakeholder_type
+      - status
+      - updated
+    groupBy:
+      property: stakeholder_type
+      direction: ASC
+
+  - type: table
+    name: "Active / Prospective"
+    limit: 50
+    filters:
+      or:
+        - 'status == "active"'
+        - 'status == "prospective"'
+        - 'status == "stalled"'
+    order:
+      - file.name
+      - stakeholder_type
+      - status

@@ -1,0 +1,14 @@
+# Obsidian workspace churn — keep config, ignore volatile state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Tool databases / local state
+in-memoria.db
+*.db-journal
+
+# OS noise
+desktop.ini
+Thumbs.db
+.DS_Store

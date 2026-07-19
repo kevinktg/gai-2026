@@ -1,0 +1,17 @@
+{
+ "nodes": [
+  {"id": "zone-now-1752736001", "type": "group", "label": "NOW (max 3)", "x": -700, "y": -300, "width": 440, "height": 800, "color": "1"},
+  {"id": "zone-next-1752736002", "type": "group", "label": "NEXT", "x": -220, "y": -300, "width": 440, "height": 800, "color": "3"},
+  {"id": "zone-later-1752736003", "type": "group", "label": "LATER (default landing zone)", "x": 260, "y": -300, "width": 440, "height": 800, "color": "5"},
+  {"id": "text-rules-1752736004", "type": "text", "text": "# Good AI Work Board — NOW / NEXT / LATER\n\n**Rules:** New idea → LATER, always. NOW holds max 3 cards. Nothing enters NOW until something leaves. Promote only on completion, not on excitement. **This board is Good AI only** — off-domain cards get evicted, not parked.\n\nUpdated 2026-07-19 (rebuilt post scope-cut; the vault drives, Kev executes NOW only).", "x": -700, "y": -500, "width": 1400, "height": 160, "color": "3"},
+  {"id": "text-now1-1752740001", "type": "text", "text": "**Answer the register** — [[NEEDS-KEV Register]], top block (R-K6 voice stack, company name, R-K8 Airtable). 10 minutes. Unblocks canon solidification.", "x": -680, "y": -260, "width": 400, "height": 130},
+  {"id": "text-now2-1752740002", "type": "text", "text": "**Drop new brand into .raw\\** — recreated brand assets/tokens + open-design audit results. Unblocks design-system install ([[Design System Gap]]).", "x": -680, "y": -100, "width": 400, "height": 130},
+  {"id": "text-now3-1752740003", "type": "text", "text": "**Ship Technique Honesty Test** — CLEARED by verification ledger. 2 edits (cut/source 30% figure, soften intent line) → post. Others gated by [[T-006]] comb.", "x": -680, "y": 60, "width": 400, "height": 130},
+  {"id": "text-next1-1752740004", "type": "text", "text": "**T-005 ISO 42001 glossary consolidation** — 6 glossary PDFs at root → one canonical [[ISO 42001 Glossary]] page. Named gate on the plan.", "x": -200, "y": -260, "width": 400, "height": 130},
+  {"id": "text-next2-1752740005", "type": "text", "text": "**Company docs solidification** — company\\ canon build once register answers land. Finish line: company/ populated, zero disputed decisions.", "x": -200, "y": -100, "width": 400, "height": 130},
+  {"id": "text-next3-1752740006", "type": "text", "text": "**03 root cleanup decision** — approve/deny moving .claude runtime + credentials out. See [[pollution-audit-2026-07-17]]. Also: delete wiki\\.git husk.", "x": -200, "y": 60, "width": 400, "height": 130},
+  {"id": "text-later1-1752740007", "type": "text", "text": "**Readings ingest (phase 2 of T-005)** — A50471/A59001 module summaries + readings → source pages.", "x": 280, "y": -260, "width": 400, "height": 130},
+  {"id": "text-later2-1752740008", "type": "text", "text": "**Demand letter — stiffed milestone** — needs contract/SOW dropped into vault first. Prevention-principle angle.", "x": 280, "y": -100, "width": 400, "height": 130}
+ ],
+ "edges": []
+}

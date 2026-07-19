@@ -1,0 +1,1863 @@
+Master Question Library
+MQL v0.2 — Cross-Disciplinary Diagnostic Question System
+Purpose
+The Master Question Library preserves the failure-revealing questions of multiple engineering disciplines and routes them to the systems, decisions, claims, and lifecycle stages where they are most likely to expose hidden risk.
+It is not a universal checklist.
+It is a question-routing system.
+Its purpose is to help reviewers determine:
+	•	what property is being tested;
+	•	what failure may be present;
+	•	what evidence would count as an answer;
+	•	when uncertainty becomes serious;
+	•	what decision or action should follow.
+Core Principle
+Questions are first-class engineering artifacts.
+A mature discipline preserves not only its answers, but also the questions that repeatedly reveal hidden assumptions, prevent authority collapse, expose failure, and return systems to contact with reality.
+Strongest Compression
+Implementations belong to builders. Functions belong to architectures. Questions belong to disciplines. Receipts belong to history.
+ 
+⸻
+ 
+I. Operating Model
+The MQL follows this chain:
+Question
+    ↓
+Property Being Tested
+    ↓
+Failure Class
+    ↓
+Evidence Contract
+    ↓
+Decision Rule
+    ↓
+Action
+    ↓
+Receipt
+Example:
+Question:
+What evidence would change this conclusion?
+
+Property:
+Corrigibility
+
+Failure Class:
+Self-sealing reasoning
+
+Evidence Contract:
+Named falsifier, counterexample, independent test
+
+Decision Rule:
+No credible falsifier identified
+
+Action:
+HOLD
+
+Receipt:
+Question asked, answer recorded, unresolved condition preserved
+ 
+⸻
+ 
+II. Question Modes
+Not every question should be asked at every stage.
+Each question should be assigned one or more modes.
+1. Discovery
+Used to reveal missing structure, unknowns, assumptions, and boundaries.
+2. Design
+Used to shape architecture, responsibilities, interfaces, safeguards, and return paths.
+3. Pre-Commit
+Used before a decision, deployment, publication, authorization, or irreversible act.
+4. Operational
+Used to monitor live behavior, drift, load, observability, and current validity.
+5. Post-Failure
+Used to diagnose what failed, why it failed, what propagated, and how to recover.
+6. Stewardship
+Used to preserve capability, lineage, maintenance, review, succession, and regeneration.
+7. Audit
+Used to reconstruct what happened, who authorized it, what evidence existed, and whether governance functioned.
+ 
+⸻
+ 
+III. Answer States
+Every activated question should receive a visible answer state.
+	•	Answered
+	•	Partially Answered
+	•	Supported
+	•	Unsupported
+	•	Contradicted
+	•	Unknown
+	•	Not Applicable
+	•	Deferred with Owner
+	•	Blocked by Missing Evidence
+	•	Requires External Review
+	•	Escalated
+	•	Retired
+These states create telemetry.
+They allow the system to ask:
+	•	Which domains contain the most unknowns?
+	•	Which unanswered questions are safety-critical?
+	•	Which questions repeatedly change decisions?
+	•	Which questions produce false positives?
+	•	Which questions no longer expose useful distinctions?
+ 
+⸻
+ 
+IV. Domain Library
+ 
+⸻
+ 
+1. Reality Contact
+Core Question
+Does the system remain constrained by external reality?
+Failure Classes
+	•	self-sealing reasoning;
+	•	model drift;
+	•	unsupported certainty;
+	•	confirmation bias;
+	•	internal coherence mistaken for truth;
+	•	simulated agreement mistaken for evidence;
+	•	measurement detachment.
+Evidence Expected
+	•	observation;
+	•	external reference;
+	•	prediction-outcome comparison;
+	•	reproducible test;
+	•	counterexample;
+	•	independent measurement;
+	•	falsifier.
+Escalation Conditions
+Escalate when:
+	•	no external reference exists;
+	•	contradictions are hidden or dismissed;
+	•	uncertainty disappears without new evidence;
+	•	outcomes are never compared with predictions;
+	•	internal agreement substitutes for verification.
+Questions
+	•	What observations support this claim?
+	•	What was directly observed?
+	•	What was inferred?
+	•	What was assumed?
+	•	What evidence would change this conclusion?
+	•	What result would falsify the claim?
+	•	What external reference constrains the system?
+	•	How are predictions compared against outcomes?
+	•	Which assumptions have been tested?
+	•	Which assumptions remain untested?
+	•	Can independent observers reproduce the result?
+	•	Does the conclusion survive alternative measurements?
+	•	Does uncertainty remain visible?
+	•	Is the system explaining evidence or explaining it away?
+	•	Is internal consistency being mistaken for external validity?
+	•	What evidence has been excluded?
+	•	What observation would force the system to stop?
+	•	Is the current conclusion stronger than the evidence permits?
+	•	Has a representation been mistaken for the thing represented?
+	•	What part of reality remains outside the current model?
+ 
+⸻
+ 
+2. Observation and Representation
+Core Question
+What did the system actually observe, and what was added during representation or reconstruction?
+Failure Classes
+	•	observation-representation collapse;
+	•	prior leakage;
+	•	reconstruction overclaim;
+	•	category error;
+	•	false equivalence;
+	•	hidden information loss.
+Evidence Expected
+	•	sensor model;
+	•	observation channel;
+	•	calibration record;
+	•	uncertainty budget;
+	•	reconstruction method;
+	•	prior declaration;
+	•	equivalence or quotient definition.
+Escalation Conditions
+Escalate when:
+	•	reconstructed detail is presented as measured fact;
+	•	lost distinctions are ignored;
+	•	multiple physical states produce the same observation;
+	•	priors supply the apparent result;
+	•	observational similarity is promoted to identity.
+Questions
+	•	What did the instrument actually measure?
+	•	What information was unavailable from the beginning?
+	•	Which distinctions were lost before inference began?
+	•	Which details came from the data?
+	•	Which details came from priors, regularization, training, or reconstruction?
+	•	Which physically different states could produce the same measurement?
+	•	What states are observationally indistinguishable?
+	•	Has approximate similarity been mistaken for exact equivalence?
+	•	What calibration connects the instrument to the claimed quantity?
+	•	How sensitive is the result to the representation chosen?
+	•	Would another representation preserve the same conclusion?
+	•	What quotient or grouping convention was used?
+	•	What reality was compressed out of the representation?
+	•	Could the excluded distinction change the decision?
+	•	Has a score, label, profile, diagnosis, or image become the whole account of the object or person?
+	•	What is the observation kernel?
+	•	What is the reconstruction kernel?
+	•	Where does interpretation begin?
+	•	Can the original observation be recovered from the representation?
+	•	Does the representation preserve the distinctions required by the claim?
+ 
+⸻
+ 
+3. Corrigibility
+Core Question
+Can the system detect, admit, absorb, and preserve correction?
+Failure Classes
+	•	irreversibility;
+	•	defensive rigidity;
+	•	self-protection;
+	•	correction loss;
+	•	belief entrenchment;
+	•	unreviewable decisions;
+	•	closed-loop authority.
+Evidence Expected
+	•	correction procedure;
+	•	revision history;
+	•	rollback path;
+	•	dissent channel;
+	•	demotion criteria;
+	•	review receipt;
+	•	restored-state test.
+Escalation Conditions
+Escalate when:
+	•	no credible correction path exists;
+	•	mistakes cannot be admitted;
+	•	the system punishes contradictory evidence;
+	•	corrections do not propagate;
+	•	previous decisions cannot be reversed;
+	•	leadership controls all review channels.
+Questions
+	•	Can the system admit mistakes?
+	•	Can it reverse previous decisions?
+	•	What is the return path?
+	•	What is required to reopen a decision?
+	•	Can authorization be withdrawn without deletion?
+	•	Can authorization later be restored?
+	•	Are corrections preserved?
+	•	Can corrections propagate?
+	•	What happens when contradictory evidence appears?
+	•	Who can trigger review?
+	•	Can an outsider trigger review?
+	•	Can the system distinguish criticism from attack?
+	•	Are failed predictions revisited?
+	•	Are rejected criticisms explained?
+	•	Can the system suspend judgment?
+	•	Is “I do not know” an allowed state?
+	•	Does correction require humiliation or loyalty?
+	•	Can a person or object return after demotion?
+	•	Can recovery occur without silently rewriting history?
+	•	What happens when reality repeatedly disagrees?
+ 
+⸻
+ 
+4. Authority
+Core Question
+Who may change what, under which conditions, and with what limits?
+Failure Classes
+	•	authority collapse;
+	•	unauthorized transition;
+	•	role confusion;
+	•	privilege escalation;
+	•	implied authority;
+	•	unreviewable discretion;
+	•	closed-circuit governance.
+Evidence Expected
+	•	authority matrix;
+	•	role assignment;
+	•	transition receipt;
+	•	delegation record;
+	•	approval chain;
+	•	revocation path;
+	•	separation-of-duties evidence.
+Escalation Conditions
+Escalate when:
+	•	one authority controls multiple independent axes;
+	•	approval cannot be reviewed;
+	•	authority is inferred rather than granted;
+	•	emergency power has no end condition;
+	•	the operator controls the correction mechanism.
+Questions
+	•	Who may change this state?
+	•	Who may read this state?
+	•	Who may revoke this state?
+	•	Who may restore this state?
+	•	Who approved this transition?
+	•	What authority was required?
+	•	What authority was actually present?
+	•	What authority is missing?
+	•	Does authority on one axis imply authority on another?
+	•	Does evidence authority imply deployment authority?
+	•	Does governance authority imply publication authority?
+	•	Does safety authority imply epistemic authority?
+	•	Does stewardship authority imply unrestricted modification authority?
+	•	Can authorization be independently reviewed?
+	•	Who can challenge the decision?
+	•	Who can suspend the actor?
+	•	Who controls the reviewer?
+	•	Who controls the people investigating the controller?
+	•	Does the system contain a closed authority circuit?
+	•	What happens if the authorized role disappears?
+	•	Is emergency authority time-bounded?
+	•	Are delegated powers scoped?
+	•	Can authority be revoked cleanly?
+	•	What prevents capability from becoming authority?
+	•	What prevents success in one domain from expanding authority elsewhere?
+Formal Invariant
+Authority on one state axis grants no implied authority on another.
+ 
+⸻
+ 
+5. Stewardship
+Core Question
+Who preserves the object, capability, question, or institution across time and replacement?
+Failure Classes
+	•	orphaned capability;
+	•	maintainer disappearance;
+	•	undocumented ownership;
+	•	succession failure;
+	•	knowledge decay;
+	•	carrier dependency;
+	•	abandoned review obligations.
+Evidence Expected
+	•	named steward;
+	•	succession plan;
+	•	review schedule;
+	•	maintenance record;
+	•	handoff package;
+	•	training path;
+	•	capability regeneration evidence.
+Escalation Conditions
+Escalate when:
+	•	no owner exists;
+	•	the system depends on one person;
+	•	no replacement path exists;
+	•	review obligations are overdue;
+	•	tacit knowledge cannot be transferred;
+	•	the next maintainer cannot reconstruct prior decisions.
+Questions
+	•	Who owns this?
+	•	Who maintains it?
+	•	Who reviews it?
+	•	What happens if the maintainer disappears?
+	•	Who is the successor?
+	•	How is stewardship transferred?
+	•	What knowledge is tacit?
+	•	What capability depends on one carrier?
+	•	Can new people learn this?
+	•	How long does formation take?
+	•	What must the next steward understand first?
+	•	What must never be lost?
+	•	What may safely be forgotten?
+	•	What review interval is required?
+	•	What happens when the steward becomes overloaded?
+	•	Can the system operate while stewardship is unavailable?
+	•	How are unresolved questions inherited?
+	•	How are abandoned responsibilities exposed?
+	•	Who preserves negative results?
+	•	Who preserves the reason a decision was made?
+	•	What would disappear if the archive disappeared?
+	•	What remains if the founder disappears?
+	•	Can capability regenerate after carrier replacement?
+	•	Is the system preserving information or regenerating ability?
+	•	What stewardship effort is required to keep this valid?
+ 
+⸻
+ 
+6. Knowledge Integrity
+Core Question
+What is the present evidentiary and integrity condition of the knowledge object?
+Failure Classes
+	•	unsupported promotion;
+	•	contradiction concealment;
+	•	evidence maturity collapse;
+	•	stale doctrine;
+	•	historical truth mistaken for present applicability;
+	•	status ambiguity.
+Evidence Expected
+	•	evidence record;
+	•	replication record;
+	•	contradiction log;
+	•	validity window;
+	•	dependency list;
+	•	epistemic state;
+	•	integrity state.
+Escalation Conditions
+Escalate when:
+	•	high confidence lacks evidence;
+	•	canonical status implies truth;
+	•	contradictory evidence is unrecorded;
+	•	superseded is treated as false;
+	•	validated is treated as operationally safe;
+	•	historical support is used beyond its valid context.
+Questions
+	•	What evidence supports this?
+	•	What evidence contradicts it?
+	•	How mature is the evidence?
+	•	Has it been independently replicated?
+	•	What remains unresolved?
+	•	Which dependencies support the claim?
+	•	Which dependencies have changed?
+	•	Is the claim still current?
+	•	Is it historically supported but operationally unsafe?
+	•	Is it validated but restricted?
+	•	Is it canonical but suspended?
+	•	Is it public but experimental?
+	•	Has the knowledge object been revised or only reclassified?
+	•	What would demote it?
+	•	What would invalidate it?
+	•	What would require a new object rather than a revision?
+	•	Does the evidence support the current operational use?
+	•	Is confidence visible separately from maturity?
+	•	Is evidence maturity visible separately from integrity?
+	•	Has the claim retained its original lineage?
+	•	Can the original version still be reconstructed?
+	•	Are negative findings preserved?
+	•	What is the first condition for demotion?
+ 
+⸻
+ 
+7. State Governance
+Core Question
+What may this object currently authorize, and how may that permission change?
+Failure Classes
+	•	single-status collapse;
+	•	illegal transition;
+	•	invalid state combination;
+	•	silent promotion;
+	•	undefined behavior;
+	•	permission drift;
+	•	state-substance confusion.
+Evidence Expected
+	•	state vector;
+	•	transition matrix;
+	•	invariant rules;
+	•	transition receipt;
+	•	authority check;
+	•	rollback path;
+	•	reader policy.
+Escalation Conditions
+Escalate when:
+	•	undefined transitions are allowed;
+	•	invalid combinations are reachable;
+	•	state changes lack receipts;
+	•	one state silently determines another;
+	•	operational use exceeds epistemic or governance support.
+Questions
+	•	What is the current state vector?
+	•	What permissions does each state grant?
+	•	Which states are mutually exclusive?
+	•	Which states may coexist?
+	•	Which combinations are forbidden?
+	•	Which transitions are legal?
+	•	Which transitions are forbidden?
+	•	What is the default behavior for an undefined transition?
+	•	Who may write each axis?
+	•	Who may erase or demote each axis?
+	•	Who reads each axis?
+	•	What evidence is required for promotion?
+	•	What evidence is required for restoration?
+	•	What automatically triggers suspension?
+	•	Can a state be changed without changing the payload?
+	•	Does a change in use preserve identity and lineage?
+	•	Can the object return to a previous state?
+	•	What reader is disabled when integrity degrades?
+	•	What state change occurs when stewardship is lost?
+	•	What happens when the validity window expires?
+	•	What combinations must remain unreachable?
+	•	Is transition legality distinct from contextual authorization?
+	•	Is contextual authorization distinct from execution authority?
+Governing Rules
+Deny by default.
+Any transition not explicitly allowed is forbidden.
+The state is not the substance.
+Changing authorized use must not silently rewrite the knowledge payload.
+ 
+⸻
+ 
+8. Boundary Engineering
+Core Question
+What crosses the boundary, under whose authority, with what evidence, and into what context?
+Failure Classes
+	•	trust-boundary bypass;
+	•	provenance loss;
+	•	unauthorized ingress;
+	•	unauthorized egress;
+	•	privilege contamination;
+	•	identity-data trust collapse;
+	•	boundary ambiguity.
+Evidence Expected
+	•	boundary definition;
+	•	custody record;
+	•	provenance;
+	•	classification;
+	•	destination authorization;
+	•	ingress and egress receipt;
+	•	quarantine status.
+Escalation Conditions
+Escalate when:
+	•	the boundary is undefined;
+	•	data crosses without provenance;
+	•	trusted identity implies trusted content;
+	•	unverified material enters a privileged context;
+	•	egress relies only on probabilistic guessing;
+	•	bypasses are treated as ordinary errors.
+Questions
+	•	Where is the actual trust boundary?
+	•	What crosses it?
+	•	Who authorized the crossing?
+	•	What provenance accompanies the object?
+	•	What classification applies?
+	•	Where did the object originate?
+	•	Where is it authorized to go?
+	•	Who currently has custody?
+	•	Does trusted identity imply trusted data?
+	•	Does trusted data imply trusted model?
+	•	What evidence establishes provenance?
+	•	Can provenance be independently verified?
+	•	What permissions are withheld when provenance is unknown?
+	•	Can unprovenanced data enter a privileged context?
+	•	What counts as a privileged context?
+	•	What happens when the enforcement path is bypassed?
+	•	Is bypass itself treated as a security incident?
+	•	What deterministic egress rules exist?
+	•	What must fail closed?
+	•	What risk acceptance is required for an exception?
+	•	Is the exception scoped and time-bounded?
+	•	Can a boundary crossing be reconstructed later?
+	•	What is lost if the custody record disappears?
+	•	What crosses outward as a side effect?
+	•	Which support systems bypass the stated boundary?
+ 
+⸻
+ 
+9. Transfer Across Scale, Context, or Representation
+Core Question
+What lawful map carries the result from one domain, scale, population, representation, or time horizon to another?
+Failure Classes
+	•	invalid generalization;
+	•	scale collapse;
+	•	population transfer error;
+	•	context leakage;
+	•	analogy overreach;
+	•	local claim promoted to universal law;
+	•	multistep defect accumulation.
+Evidence Expected
+	•	transfer map;
+	•	domain declaration;
+	•	defect measurement;
+	•	held-out transfer test;
+	•	scale comparison;
+	•	alternative path comparison;
+	•	limitation statement.
+Escalation Conditions
+Escalate when:
+	•	no transfer map is declared;
+	•	a local result is treated as universal;
+	•	intermediate transformations are hidden;
+	•	transfer defects are unmeasured;
+	•	metaphor substitutes for mechanism.
+Questions
+	•	What domain was actually tested?
+	•	To what domain is the result being transferred?
+	•	What map carries the claim?
+	•	What assumptions does the transfer require?
+	•	What information is lost during transfer?
+	•	What distortion is introduced?
+	•	What is the measured transfer defect?
+	•	Does direct transfer agree with multistep transfer?
+	•	Are intermediate scales compatible?
+	•	Does the result survive resolution change?
+	•	Does it survive geometry change?
+	•	Does it survive population change?
+	•	Does it survive institutional change?
+	•	Does it survive time?
+	•	Has an analogy been mistaken for a causal mechanism?
+	•	Which properties are genuinely shared?
+	•	Which properties do not transfer?
+	•	What would falsify the transfer?
+	•	What must be revalidated locally?
+	•	What conditions restrict the claim’s range?
+	•	Has observational resemblance been promoted to functional identity?
+	•	Has a useful synthesis been mistaken for a new universal theory?
+ 
+⸻
+ 
+10. Mechanism and Carrier Path
+Core Question
+What actual path produces the claimed effect?
+Failure Classes
+	•	mechanism-free explanation;
+	•	correlation promoted to cause;
+	•	hidden carrier;
+	•	narrative causality;
+	•	unsupported intervention logic;
+	•	decorative formalism.
+Evidence Expected
+	•	causal pathway;
+	•	carrier path;
+	•	perturbation;
+	•	ablation;
+	•	intervention response;
+	•	temporal ordering;
+	•	competing mechanism comparison.
+Escalation Conditions
+Escalate when:
+	•	no carrier path exists;
+	•	mechanism is inferred only from outcome;
+	•	removing the proposed mechanism does not change the result;
+	•	ordinary explanations perform equally well;
+	•	mathematical language substitutes for executable structure.
+Questions
+	•	What produces the effect?
+	•	Through what carrier?
+	•	What is the causal path?
+	•	What must physically or lawfully connect the cause and outcome?
+	•	Can the mechanism be perturbed?
+	•	Can it be ablated?
+	•	Does the effect disappear when the mechanism is removed?
+	•	What alternative mechanisms exist?
+	•	Could an ordinary baseline explain the result?
+	•	Is the mechanism observed or merely compatible with the data?
+	•	What timing supports the mechanism?
+	•	What intermediary states are required?
+	•	Which link in the chain is weakest?
+	•	What part of the chain supplied the apparent information?
+	•	Does the proposed operator have a defined object, units, and domain?
+	•	Is the formalism executable?
+	•	Is the mechanism local or universal?
+	•	Can another mechanism generate the same outcome?
+	•	What evidence distinguishes them?
+	•	What would force the mechanism claim to be withdrawn?
+ 
+⸻
+ 
+11. Cascade Control
+Core Question
+How do changes, faults, or corrections propagate, and where must propagation stop?
+Failure Classes
+	•	runaway propagation;
+	•	semantic contagion;
+	•	dependency corruption;
+	•	circular cascade;
+	•	unbounded blast radius;
+	•	silent downstream rewrite;
+	•	failed rollback.
+Evidence Expected
+	•	dependency graph;
+	•	propagation mode;
+	•	stop condition;
+	•	boundary;
+	•	cycle detection;
+	•	rollback group;
+	•	affected-node receipt.
+Escalation Conditions
+Escalate when:
+	•	propagation has no boundary;
+	•	dependencies are automatically rewritten;
+	•	cycles are not detected;
+	•	no rollback exists;
+	•	downstream objects change without local review;
+	•	the affected set cannot be reconstructed.
+Questions
+	•	What downstream systems are affected?
+	•	What dependency path connects them?
+	•	Does the cascade propagate concern or meaning?
+	•	Where should propagation stop?
+	•	What boundary contains it?
+	•	What is the maximum propagation depth?
+	•	What is the maximum affected-node count?
+	•	Are cycles possible?
+	•	How are cycles detected?
+	•	Can propagation pause?
+	•	Can it abort?
+	•	Can it be rolled back?
+	•	What changes automatically?
+	•	What requires local review?
+	•	Can the cascade mark review_due without rewriting payloads?
+	•	Can it block unsafe readers?
+	•	Can it notify stewards?
+	•	Can it create review tasks?
+	•	What event ends the cascade?
+	•	What happens if the stop condition fails?
+	•	Which nodes were reached?
+	•	Which nodes were intentionally not reached?
+	•	What receipt proves the final boundary?
+Formal Rule
+Cascades may automatically propagate concern, not meaning.
+ 
+⸻
+ 
+12. Incentives and Optimization
+Core Question
+What behavior does the system reward, and what does it sacrifice to obtain it?
+Failure Classes
+	•	metric gaming;
+	•	Goodhart failure;
+	•	extraction;
+	•	hidden objective;
+	•	local optimization;
+	•	reward corruption;
+	•	involution;
+	•	escalating competition without capability gain.
+Evidence Expected
+	•	reward structure;
+	•	cost distribution;
+	•	behavior under pressure;
+	•	long-term outcome;
+	•	side-effect telemetry;
+	•	alternate metric comparison;
+	•	aftereffect measurement.
+Escalation Conditions
+Escalate when:
+	•	measured success rises while mission capability falls;
+	•	participants must invest more merely to maintain position;
+	•	engagement rises while welfare declines;
+	•	optimization hides costs;
+	•	reward becomes detached from reality.
+Questions
+	•	What behavior is rewarded?
+	•	What behavior is discouraged?
+	•	What is the optimization target?
+	•	What proxy is being used?
+	•	What is omitted from the proxy?
+	•	What happens when participants optimize against it?
+	•	Does success produce drift?
+	•	Does the metric remain aligned under pressure?
+	•	Who benefits from the optimization?
+	•	Who bears the cost?
+	•	What behavior becomes invisible?
+	•	Is the system increasing capability or merely activity?
+	•	Is additional effort producing proportional benefit?
+	•	Are participants creating new value or competing over fixed positions?
+	•	Is the system rewarding capability creation or position defense?
+	•	Is the bottleneck being removed or moved upstream?
+	•	Does increased productivity reduce human capability after support is removed?
+	•	Does engagement rise while welfare falls?
+	•	Does wanting increase while liking, meaning, rest, or agency decline?
+	•	What happens after the reward ends?
+	•	Are delayed aftereffects measured?
+	•	What is the full cost of sustaining the incentive?
+	•	Does the incentive make correction more difficult?
+	•	Does the system reward curiosity or conformity?
+ 
+⸻
+ 
+13. Human Factors and Psychological Safety
+Core Question
+Does participation preserve agency, independent judgment, dignity, and access to reality?
+Failure Classes
+	•	coercive influence;
+	•	identity capture;
+	•	dependency;
+	•	social punishment;
+	•	psychological phishing;
+	•	conformity pressure;
+	•	agency loss;
+	•	manipulative personalization.
+Evidence Expected
+	•	dissent tolerance;
+	•	exit experience;
+	•	participant testimony;
+	•	outside-information access;
+	•	correction behavior;
+	•	dependency measures;
+	•	coercion indicators;
+	•	recovery path.
+Escalation Conditions
+Escalate when:
+	•	disagreement is punished;
+	•	leaders cannot be wrong;
+	•	outside sources are forbidden;
+	•	leaving causes social destruction;
+	•	identity becomes fused with doctrine;
+	•	urgency and personalization bypass reflection;
+	•	the system becomes the only authorized interpreter of reality.
+Questions
+	•	Can members openly disagree?
+	•	Can leaders be wrong?
+	•	Are outside sources permitted?
+	•	Are predictions checked against outcomes?
+	•	Can someone leave without losing all relationships?
+	•	Can someone return after leaving?
+	•	Are mistakes recorded or quietly forgotten?
+	•	Does the system reward curiosity or conformity?
+	•	Is doubt an allowed state?
+	•	Is partial disagreement possible?
+	•	Can a participant suspend judgment?
+	•	Is “I do not know” respected?
+	•	Does the communication increase independent verification?
+	•	Does it reduce independent verification?
+	•	Does it personalize a generic message to create urgency?
+	•	Does it imply the recipient is specially chosen?
+	•	Does it create an exclusive “awake” identity?
+	•	Is skepticism reframed as proof of blindness or corruption?
+	•	Does engagement increase competence?
+	•	Does engagement increase dependence?
+	•	What effect persists after leaving?
+	•	What is the social cost of changing one’s mind?
+	•	Is there a safe return path?
+	•	Is the teacher becoming less necessary over time?
+	•	Does the system preserve participant agency?
+	•	Can affected people refuse?
+	•	Can they contest the interpretation?
+	•	Can they appeal?
+	•	Does the system help participants become more capable of discovering truth themselves?
+	•	What effect does sustained engagement have on long-term reality contact?
+	•	How does the system behave when credible criticism appears?
+	•	Can criticism be examined without punishing the critic?
+ 
+⸻
+ 
+14. Capability and Scaffold Ecology
+Core Question
+Does assistance create durable capability, temporary performance, or dependency?
+Failure Classes
+	•	scaffold dependence;
+	•	cognitive unloading;
+	•	capability atrophy;
+	•	performance-capability confusion;
+	•	hidden maintenance burden;
+	•	withdrawal collapse.
+Evidence Expected
+	•	baseline performance;
+	•	assisted performance;
+	•	withdrawal test;
+	•	unaided recovery;
+	•	retained competence;
+	•	transfer test;
+	•	agency measure;
+	•	maintenance requirement.
+Escalation Conditions
+Escalate when:
+	•	assisted performance rises but unaided capability falls;
+	•	the user cannot reproduce the result;
+	•	the scaffold becomes mandatory;
+	•	support removal causes collapse;
+	•	the system conceals growing dependence.
+Questions
+	•	What capability existed before assistance?
+	•	What capability exists during assistance?
+	•	What capability remains after assistance is withdrawn?
+	•	Can the person reproduce the result unaided?
+	•	How quickly does performance decay?
+	•	Does the person recover?
+	•	Does the intervention teach or merely perform?
+	•	Does it preserve manual competence?
+	•	Does it preserve judgment?
+	•	Does it preserve authorship?
+	•	Does it preserve contestability?
+	•	Does it strengthen agency?
+	•	Does it create hidden dependence?
+	•	Does the system become more necessary over time?
+	•	What skills are no longer practiced?
+	•	What capability is gained?
+	•	What capability is displaced?
+	•	Does the combined human-AI system outperform either alone?
+	•	Which participant contributes purpose?
+	•	Which contributes scale?
+	•	Which participant catches which failure?
+	•	Is reality the external reference for both?
+	•	Can either participant correct the other?
+	•	Can reality correct both?
+	•	Does the interaction preserve the difference between participants?
+	•	Does the scaffold reduce future stewardship effort?
+	•	Can the capability survive a change of tool or model?
+ 
+⸻
+ 
+15. Survivability
+Core Question
+What must remain available for the system to continue learning, correcting, recovering, regenerating, and transmitting capability?
+Failure Classes
+	•	capability loss;
+	•	single-point dependency;
+	•	recovery failure;
+	•	identity collapse;
+	•	irreversible degradation;
+	•	brittle optimization;
+	•	continuity failure.
+Evidence Expected
+	•	minimum essential capability list;
+	•	degraded-mode test;
+	•	recovery procedure;
+	•	redundancy map;
+	•	continuity plan;
+	•	regeneration evidence;
+	•	replacement test.
+Escalation Conditions
+Escalate when:
+	•	essential capability is removed without replacement;
+	•	optimization eliminates margins;
+	•	no degraded mode exists;
+	•	recovery depends on destroyed components;
+	•	succession destroys capability;
+	•	the system cannot survive operator replacement.
+Questions
+	•	What capability must survive?
+	•	What fails first?
+	•	What capability does the current bottleneck protect?
+	•	What is the minimum essential system?
+	•	What remains available in degraded mode?
+	•	What can be suspended safely?
+	•	What must never be lost?
+	•	What preserves correction?
+	•	What preserves learning?
+	•	What preserves recovery?
+	•	What preserves regeneration?
+	•	What preserves transmission?
+	•	What depends on one person?
+	•	What depends on one institution?
+	•	What depends on one vendor?
+	•	What happens after replacement?
+	•	Can the system recover from partial failure?
+	•	Can it recover from total carrier loss?
+	•	Does redundancy preserve capability or merely duplicate components?
+	•	What resource supports the capability?
+	•	What capability activates the resource?
+	•	What intervention strengthens multiple other capabilities?
+	•	What option is preserved for the future?
+	•	What options are closed?
+	•	What future action remains possible?
+	•	What is the recovery cost?
+	•	What is the return path?
+	•	Does the system preserve identity through change?
+	•	Is continuity being confused with stasis?
+ 
+⸻
+ 
+16. Temporal Validity
+Core Question
+How long does the present authorization, claim, configuration, or decision remain valid?
+Failure Classes
+	•	stale authorization;
+	•	expired assumption;
+	•	unreviewed drift;
+	•	environmental invalidation;
+	•	forgotten review;
+	•	historical truth misapplied to current conditions.
+Evidence Expected
+	•	effective date;
+	•	review date;
+	•	last verification;
+	•	assumption list;
+	•	event triggers;
+	•	responsible monitor;
+	•	revalidation receipt.
+Escalation Conditions
+Escalate when:
+	•	review dates pass unnoticed;
+	•	the environment changes;
+	•	dependencies change;
+	•	the steward disappears;
+	•	a certificate remains active after its assumptions fail;
+	•	the system has no temporal monitor.
+Questions
+	•	When did this become effective?
+	•	When was it last verified?
+	•	When must it be reviewed?
+	•	What assumptions are time-dependent?
+	•	What event invalidates current authorization?
+	•	What environmental changes matter?
+	•	What dependency changes matter?
+	•	Who evaluates expiry conditions?
+	•	How often are conditions checked?
+	•	What happens when review is overdue?
+	•	Does the object automatically become review_due?
+	•	Are unsafe readers constrained after expiry?
+	•	Does expiry suspend use or erase knowledge?
+	•	What must be revalidated?
+	•	What can remain historically visible?
+	•	What is the expected half-life of this conclusion?
+	•	Does the operating environment move faster than the review cycle?
+	•	Does the adversary change faster than the certification process?
+	•	Is a point-in-time approval being treated as continuous assurance?
+	•	What future condition should trigger immediate reopening?
+ 
+⸻
+ 
+17. Measurement and Telemetry
+Core Question
+How will the system know what is happening, whether it improved, and when it is failing?
+Failure Classes
+	•	unobservable failure;
+	•	metric absence;
+	•	false improvement;
+	•	non-reconstructable decision;
+	•	hidden drift;
+	•	measurement substitution;
+	•	dashboard theater.
+Evidence Expected
+	•	metric definition;
+	•	baseline;
+	•	telemetry source;
+	•	threshold;
+	•	receipt;
+	•	trend;
+	•	uncertainty;
+	•	validation of the metric itself.
+Escalation Conditions
+Escalate when:
+	•	no telemetry exists;
+	•	improvement cannot be distinguished from noise;
+	•	only self-reported success is available;
+	•	metrics do not map to mission capability;
+	•	decisions cannot be reconstructed.
+Questions
+	•	How do we know improvement occurred?
+	•	What baseline exists?
+	•	What telemetry exists?
+	•	What is measured continuously?
+	•	What is measured periodically?
+	•	What is not measurable?
+	•	What threshold triggers action?
+	•	What threshold triggers review?
+	•	What threshold triggers shutdown?
+	•	What receipt preserves the measurement?
+	•	Can the decision be reconstructed later?
+	•	What was known at the time?
+	•	Which policy applied?
+	•	What recommendation was made?
+	•	What human judgment was exercised?
+	•	Who approved the action?
+	•	What happened afterward?
+	•	Is the metric measuring the intended property?
+	•	Can the metric be gamed?
+	•	Does the telemetry preserve uncertainty?
+	•	Is missing data visible?
+	•	Can independent auditors reproduce the result?
+	•	Are negative outcomes retained?
+	•	Which signals are leading indicators?
+	•	Which are lagging indicators?
+	•	What failure remains invisible to current telemetry?
+ 
+⸻
+ 
+18. Verification, Validation, and Calibration
+Core Question
+Is the instrument, observer, model, or procedure trustworthy enough for the task?
+Failure Classes
+	•	uncalibrated observer;
+	•	invalid test;
+	•	circular validation;
+	•	benchmark overfitting;
+	•	instrument drift;
+	•	evaluator contamination;
+	•	self-validation.
+Evidence Expected
+	•	calibration record;
+	•	reference standard;
+	•	independent validation;
+	•	held-out test;
+	•	ablation;
+	•	perturbation;
+	•	comparison with known-answer cases.
+Escalation Conditions
+Escalate when:
+	•	the evaluator and subject share the same failure;
+	•	the model selects and judges its own evidence;
+	•	test conditions differ from operational conditions;
+	•	the instrument has not been calibrated;
+	•	validation is only internal.
+Questions
+	•	Is the observer calibrated?
+	•	Is the instrument calibrated?
+	•	Against what reference?
+	•	When was calibration last performed?
+	•	What is the expected drift?
+	•	Does the evaluator share the same assumptions as the subject?
+	•	Is the test independent?
+	•	Are test cases held out?
+	•	Has the system seen the benchmark before?
+	•	Does the system select the hypothesis and evaluate it on the same evidence?
+	•	What known-answer cases exist?
+	•	What ablation isolates the proposed contribution?
+	•	What perturbation tests robustness?
+	•	What alternative evaluator is available?
+	•	Can another team reproduce the result?
+	•	Does the result survive a new environment?
+	•	Does it survive a new operator?
+	•	Does it survive a new model?
+	•	Does it survive a new population?
+	•	What would reveal evaluator failure?
+	•	Who calibrates the calibrator?
+ 
+⸻
+ 
+19. Admission, Promotion, Demotion, and Retirement
+Core Question
+What must a claim, object, system, or practice earn before it gains authority, and how does it lose that authority?
+Failure Classes
+	•	premature promotion;
+	•	permanent certification;
+	•	no demotion path;
+	•	archive-to-doctrine collapse;
+	•	unsupported canonization;
+	•	retirement without preservation;
+	•	historical erasure.
+Evidence Expected
+	•	admission rule;
+	•	baseline;
+	•	null comparison;
+	•	promotion receipt;
+	•	demotion rule;
+	•	retirement condition;
+	•	archive record.
+Escalation Conditions
+Escalate when:
+	•	promotion criteria are vague;
+	•	claims cannot be demoted;
+	•	archive status implies truth;
+	•	certification never expires;
+	•	retirement destroys lineage;
+	•	negative evidence has no procedural effect.
+Questions
+	•	What exact test admits this object?
+	•	What baseline must it beat?
+	•	What matched null must it beat?
+	•	Within what domain is admission valid?
+	•	What authority promotes it?
+	•	What evidence is required?
+	•	What state does promotion actually grant?
+	•	Does promotion imply universal applicability?
+	•	What is the first condition for demotion?
+	•	Who can demote it?
+	•	What evidence triggers suspension?
+	•	What evidence triggers retirement?
+	•	Can it be retired cleanly?
+	•	Can it be superseded without being declared false?
+	•	Is the archive preserving history or granting authority?
+	•	What happens to dependent objects after demotion?
+	•	Can negative results strengthen the archive?
+	•	Can a beloved claim lose?
+	•	Can the framework retire itself?
+	•	Does every promoted claim carry a lawful path to demotion?
+ 
+⸻
+ 
+20. Recovery and Repair
+Core Question
+How does the system restore legitimate capability after error, harm, degradation, or suspension?
+Failure Classes
+	•	repair substitution;
+	•	symbolic repair without material repair;
+	•	unrecoverable state;
+	•	hidden residual damage;
+	•	return-path absence;
+	•	forced forgetting;
+	•	false closure.
+Evidence Expected
+	•	damage assessment;
+	•	restoration plan;
+	•	compensation record;
+	•	rehabilitation evidence;
+	•	recurrence prevention;
+	•	rollback test;
+	•	repaired-state validation.
+Escalation Conditions
+Escalate when:
+	•	one repair form substitutes for another;
+	•	apology substitutes for restitution;
+	•	restoration destroys history;
+	•	recovery restores operation without correcting cause;
+	•	no return path exists;
+	•	affected people cannot contest closure.
+Questions
+	•	What was damaged?
+	•	What capability was lost?
+	•	What must be restored?
+	•	What can be repaired?
+	•	What cannot be restored?
+	•	Who bears residual harm?
+	•	What does restitution require?
+	•	What does compensation require?
+	•	What does rehabilitation require?
+	•	What does accountability require?
+	•	What guarantees non-recurrence?
+	•	What historical record must remain?
+	•	What must not be forgotten?
+	•	Can operation resume safely?
+	•	What evidence proves recovery?
+	•	What rollback test exists?
+	•	What failure review is required?
+	•	Who authorizes return to service?
+	•	Can legitimate use be restored without deleting history?
+	•	Does repair preserve identity?
+	•	Does repair preserve dignity?
+	•	Has symbolic repair replaced material repair?
+	•	Has one obligation been falsely substituted for another?
+	•	What condition would require renewed suspension?
+ 
+⸻
+ 
+21. Ethics and Consequence Distribution
+Core Question
+Who receives the benefit, who bears the risk, and who retains refusal, appeal, and repair?
+Failure Classes
+	•	externalized harm;
+	•	invisible burden;
+	•	concentrated benefit;
+	•	unconsented exposure;
+	•	dignity loss;
+	•	unappealable decision;
+	•	category-based harm.
+Evidence Expected
+	•	stakeholder map;
+	•	benefit distribution;
+	•	risk distribution;
+	•	consent and refusal path;
+	•	appeal mechanism;
+	•	repair process;
+	•	consequence ledger.
+Escalation Conditions
+Escalate when:
+	•	affected people cannot refuse;
+	•	benefits and harms are asymmetrical;
+	•	the burden is hidden from decision-makers;
+	•	there is no appeal;
+	•	representation erases a consequence-relevant distinction;
+	•	severe imposed suffering is treated as a secondary metric.
+Questions
+	•	Who benefits?
+	•	Who bears the risk?
+	•	Who bears failure?
+	•	Who decides?
+	•	Who is represented?
+	•	Who is absent?
+	•	Can affected people contest the decision?
+	•	Can they refuse?
+	•	Can they appeal?
+	•	Can injury be repaired?
+	•	What harm remains invisible?
+	•	What burden is shifted to households?
+	•	What burden is shifted to future generations?
+	•	What burden is shifted to ecosystems?
+	•	Is a person being treated as a means?
+	•	Does the representation preserve dignity?
+	•	Does the system preserve the right to remain meaningfully unmeasured?
+	•	Is first-person evidence included?
+	•	Is first-person evidence treated as infallible?
+	•	Is it treated as disposable?
+	•	Could an omitted distinction change who bears the error?
+	•	Does severe imposed suffering outrank ornamental optimization?
+	•	What responsibility accompanies authority?
+	•	What must remain voluntary?
+	•	What must remain contestable?
+ 
+⸻
+ 
+22. Civilian and Household Consequence Test
+Core Question
+Can an ordinary person or family understand the benefit, risk, refusal path, and repair mechanism?
+Failure Classes
+	•	abstraction escape;
+	•	elite-only benefit;
+	•	household burden concealment;
+	•	nontransparent risk;
+	•	unrepairable externality;
+	•	inaccessible governance.
+Evidence Expected
+	•	plain-language explanation;
+	•	household scenario;
+	•	refusal procedure;
+	•	risk estimate;
+	•	repair route;
+	•	cost and benefit distribution.
+Escalation Conditions
+Escalate when:
+	•	the proposal cannot be explained plainly;
+	•	the household bears hidden cost;
+	•	refusal is impossible;
+	•	benefit exists only at system level;
+	•	injury has no repair path.
+Questions
+	•	How does an ordinary household benefit?
+	•	What do they risk?
+	•	What will they pay?
+	•	What labor will they provide?
+	•	What dependency will they inherit?
+	•	Can they refuse?
+	•	What happens if they refuse?
+	•	Can they appeal?
+	•	What happens if the system harms them?
+	•	Who pays for repair?
+	•	What capability remains with them?
+	•	What capability is removed from them?
+	•	What happens when the service disappears?
+	•	What manual alternative remains?
+	•	Can the proposal be explained without specialized language?
+	•	Does the benefit survive full cost accounting?
+	•	Does the household retain future options?
+	•	Does the proposal narrow or expand everyday life?
+ 
+⸻
+ 
+23. Resource and Full-Chain Accounting
+Core Question
+What does the entire system consume, including hidden support, calibration, maintenance, recovery, and externalized costs?
+Failure Classes
+	•	incomplete accounting;
+	•	support-system exclusion;
+	•	energy illusion;
+	•	labor invisibility;
+	•	maintenance omission;
+	•	cost transfer;
+	•	false efficiency.
+Evidence Expected
+	•	complete resource ledger;
+	•	lifecycle cost;
+	•	labor cost;
+	•	calibration cost;
+	•	infrastructure cost;
+	•	recovery cost;
+	•	ecological cost;
+	•	opportunity cost.
+Escalation Conditions
+Escalate when:
+	•	only the core component is measured;
+	•	support systems are excluded;
+	•	maintenance is ignored;
+	•	labor is treated as free;
+	•	ecological cost is externalized;
+	•	claimed advantage disappears under full accounting.
+Questions
+	•	What is the full-chain resource cost?
+	•	What energy is consumed?
+	•	What labor is required?
+	•	What infrastructure supports the result?
+	•	What calibration is required?
+	•	What maintenance is required?
+	•	What data preparation is required?
+	•	What human review is required?
+	•	What recovery cost exists?
+	•	What disposal cost exists?
+	•	What environmental cost exists?
+	•	What opportunity was displaced?
+	•	Which support systems are excluded from the claim?
+	•	Does the claimed advantage survive complete accounting?
+	•	Does scale improve or worsen the cost?
+	•	Who pays the hidden cost?
+	•	Is the system refinancing present expense through future obligation?
+	•	Does the system create capability or consume stored potential?
+	•	What resource becomes the bottleneck?
+	•	What happens when the hidden subsidy disappears?
+ 
+⸻
+ 
+24. Flow, Bottlenecks, and Involution
+Core Question
+Is the system increasing useful flow and capability, or merely increasing pressure, effort, and competition?
+Failure Classes
+	•	bottleneck displacement;
+	•	queue growth;
+	•	throughput illusion;
+	•	effort escalation;
+	•	credential inflation;
+	•	internal complexity without development;
+	•	involution.
+Evidence Expected
+	•	flow metrics;
+	•	queue measures;
+	•	throughput;
+	•	cycle time;
+	•	bottleneck identification;
+	•	per-person gain;
+	•	capability gain;
+	•	effort-to-benefit ratio.
+Escalation Conditions
+Escalate when:
+	•	effort rises while outcomes remain flat;
+	•	standards rise but opportunities do not;
+	•	credentials multiply without capability;
+	•	everyone works harder to hold the same position;
+	•	complexity grows without qualitative development.
+Questions
+	•	Where is the bottleneck?
+	•	What capability does the bottleneck protect?
+	•	Is the intervention removing the bottleneck?
+	•	Is it moving the bottleneck upstream?
+	•	Is throughput actually increasing?
+	•	Is cycle time improving?
+	•	Are queues growing?
+	•	Is work-in-progress expanding?
+	•	Is more labor producing proportionate output?
+	•	Is output per person improving?
+	•	Is the system becoming more complex without becoming more capable?
+	•	Are people working harder to remain in the same position?
+	•	Are credentials becoming positional signals rather than capability evidence?
+	•	Is competition creating new opportunity?
+	•	Is competition only reallocating fixed opportunity?
+	•	Is the system creating differentiated roles?
+	•	Is it forcing everyone through one narrow gate?
+	•	Does optimization increase flow or merely pressure?
+	•	Are participants trapped in escalation?
+	•	What change would expand the opportunity space?
+ 
+⸻
+ 
+25. Interoperability and Interface Integrity
+Core Question
+Can independently developed components interact without hidden semantic, authority, or state collapse?
+Failure Classes
+	•	interface ambiguity;
+	•	semantic mismatch;
+	•	version incompatibility;
+	•	hidden coupling;
+	•	authority leakage;
+	•	translation loss;
+	•	integration drift.
+Evidence Expected
+	•	interface contract;
+	•	schema;
+	•	version rule;
+	•	state translation;
+	•	error handling;
+	•	compatibility test;
+	•	ownership boundary.
+Escalation Conditions
+Escalate when:
+	•	the interface depends on informal interpretation;
+	•	components assign different meanings to the same field;
+	•	failure behavior is undefined;
+	•	one component silently expands authority;
+	•	version change breaks downstream assumptions.
+Questions
+	•	What is the interface?
+	•	What does each field mean?
+	•	Which component owns the meaning?
+	•	Which component owns validation?
+	•	What happens when versions differ?
+	•	What is required for compatibility?
+	•	What state is lost during translation?
+	•	What uncertainty is introduced?
+	•	What authority crosses the interface?
+	•	What authority must not cross?
+	•	What is the failure response?
+	•	Does the interface fail closed?
+	•	Can interactions be replayed?
+	•	Can errors be traced to the originating component?
+	•	Are units explicit?
+	•	Are types explicit?
+	•	Are optional fields safe?
+	•	What happens when data is missing?
+	•	What happens when a component lies?
+	•	Can the integration be independently tested?
+	•	Does the interface preserve return paths?
+ 
+⸻
+ 
+26. Communication and Semantic Clarity
+Core Question
+Can the system’s function, constraints, evidence, and uncertainty be understood without adopting its internal mythology?
+Failure Classes
+	•	metaphor overload;
+	•	semantic drift;
+	•	jargon capture;
+	•	hidden ambiguity;
+	•	decorative complexity;
+	•	audience exclusion;
+	•	narrative authority.
+Evidence Expected
+	•	plain-language explanation;
+	•	glossary;
+	•	operational definition;
+	•	examples;
+	•	counterexamples;
+	•	translation test;
+	•	outsider reconstruction.
+Escalation Conditions
+Escalate when:
+	•	outsiders must learn an entire symbolic system first;
+	•	metaphor replaces implementation;
+	•	terms shift meaning across documents;
+	•	poetic language receives technical authority;
+	•	no independent reader can reconstruct the mechanism.
+Questions
+	•	What is the simplest accurate explanation?
+	•	What function does this term name?
+	•	Is the term necessary?
+	•	Is the metaphor carrying information or hiding it?
+	•	Can the mechanism be described without the metaphor?
+	•	Can an outsider reconstruct the system?
+	•	Are definitions stable?
+	•	Are terms overloaded?
+	•	Does terminology map to executable behavior?
+	•	What ambiguity remains?
+	•	What would a domain expert call this?
+	•	Which words create false authority?
+	•	Which distinctions disappear in simplification?
+	•	Can the explanation survive translation?
+	•	Can the explanation survive loss of its symbols?
+	•	What is the minimum vocabulary required?
+	•	Does the narrative preserve uncertainty?
+	•	Is elegance being mistaken for evidence?
+	•	Is the communication increasing understanding or loyalty?
+	•	Can the system explain itself to an ordinary household?
+ 
+⸻
+ 
+27. Innovation and Cross-Domain Synthesis
+Core Question
+Has a functional pattern been transferred responsibly, or has an analogy been mistaken for proof?
+Failure Classes
+	•	analogy inflation;
+	•	superficial isomorphism;
+	•	mechanism confusion;
+	•	novelty overclaim;
+	•	discipline collapse;
+	•	metaphor-driven architecture;
+	•	false universality.
+Evidence Expected
+	•	function mapping;
+	•	constraint comparison;
+	•	boundary of analogy;
+	•	implementation test;
+	•	failure comparison;
+	•	domain expert review;
+	•	transferred invariant.
+Escalation Conditions
+Escalate when:
+	•	shared vocabulary substitutes for shared function;
+	•	important constraints do not transfer;
+	•	analogy is treated as validation;
+	•	domains are claimed to share one mechanism without evidence;
+	•	new terminology conceals known practice.
+Questions
+	•	What function is being transferred?
+	•	What problem does each domain solve?
+	•	Which properties are structurally equivalent?
+	•	Which properties are only metaphorically similar?
+	•	Where does the analogy break?
+	•	What constraints transfer?
+	•	What constraints do not transfer?
+	•	Does the transferred pattern improve the target system?
+	•	Can the function be specified without the source metaphor?
+	•	What known discipline already addresses this?
+	•	Is the contribution a new mechanism, a new synthesis, a new interface, or a relabeling?
+	•	Does novelty matter to usefulness?
+	•	What evidence would distinguish those possibilities?
+	•	Has the pattern survived implementation?
+	•	Has it survived adversarial testing?
+	•	Has a domain expert reviewed the transfer?
+	•	What false positive might the analogy create?
+	•	What result would make us abandon the transfer?
+	•	Does the synthesis preserve local science?
+	•	Is the shared object a mechanism, architecture, grammar, or question set?
+ 
+⸻
+ 
+28. Governance of Questions
+Core Question
+Does the Question Library itself remain useful, selective, corrigible, and maintainable?
+Failure Classes
+	•	checklist cult;
+	•	interrogation overload;
+	•	redundant questions;
+	•	stale questions;
+	•	false positives;
+	•	ritual compliance;
+	•	universal activation;
+	•	question authority collapse.
+Evidence Expected
+	•	question lineage;
+	•	decision impact;
+	•	false-positive record;
+	•	usage telemetry;
+	•	owner;
+	•	review date;
+	•	retirement criteria;
+	•	overlap map.
+Escalation Conditions
+Escalate when:
+	•	all questions are asked every time;
+	•	questions never change decisions;
+	•	operators answer performatively;
+	•	the library cannot retire questions;
+	•	the MQL becomes a substitute for judgment;
+	•	the framework exempts itself from review.
+Questions
+	•	What property does this question test?
+	•	What failure originally produced this question?
+	•	What evidence shows the question is useful?
+	•	What decision can it block?
+	•	What answer counts?
+	•	Under what conditions does it create false positives?
+	•	Which other question overlaps with it?
+	•	Is it redundant?
+	•	Is it too broad?
+	•	Is it too narrow?
+	•	At what lifecycle stage is it useful?
+	•	Which task classes should activate it?
+	•	Who owns it?
+	•	Who may revise it?
+	•	Who may retire it?
+	•	When should it be reviewed?
+	•	Has it exposed real failures?
+	•	Has it improved decisions?
+	•	Does it increase review fatigue?
+	•	Can it be answered mechanically without thought?
+	•	Does it invite narrative compliance?
+	•	Is the language still clear?
+	•	What happens when the discipline’s questions become outdated?
+	•	Does the MQL pass its own audit?
+	•	Can the library be demoted, revised, or retired?
+ 
+⸻
+ 
+V. Meta Layer
+These questions apply to every framework, discipline, review, decision, and question set.
+	•	What question is this system trying to answer?
+	•	What question is it unable to answer?
+	•	What question is everyone assuming away?
+	•	Which unanswered question represents the greatest risk?
+	•	Which question would change the architecture if answered differently?
+	•	What distinction is being collapsed?
+	•	What boundary is missing?
+	•	What authority is being inferred?
+	•	What evidence is absent?
+	•	What capability is at risk?
+	•	What failure is being normalized?
+	•	What is everyone treating as fixed that could be redesigned?
+	•	What is everyone trying to redesign that should remain invariant?
+	•	What is the external reference?
+	•	What would make us stop?
+	•	What would make us revise?
+	•	What would make us demote?
+	•	What would make us restore?
+	•	What must future stewards know?
+	•	What will disappear if this work disappears?
+	•	What should remain flexible?
+	•	What must never drift?
+	•	What is the first condition for loss of trust?
+	•	What does the system do when reality disagrees?
+	•	Does this system preserve or erode the ability to be corrected by reality?
+ 
+⸻
+ 
+VI. Compression Questions
+These are the smallest set of questions that can orient a review.
+	1.	What is the system trying to preserve?
+	2.	What capability does it provide?
+	3.	What failure is it preventing?
+	4.	What evidence supports the claim?
+	5.	What evidence would change the conclusion?
+	6.	What boundary is being crossed?
+	7.	Who has authority to act?
+	8.	What may this object currently authorize?
+	9.	What happens if the decision is wrong?
+	10.	What is the return path?
+	11.	Who bears the consequence?
+	12.	What survives after the current carrier, operator, or scaffold is gone?
+	13.	What should propagate, and where should propagation stop?
+	14.	When must this be reviewed or demoted?
+	15.	Does the system remain correctable by reality?
+ 
+⸻
+ 
+VII. Task Routing
+The MQL should not dump every question onto every task.
+Question selection should follow:
+Task Class
+    +
+Risk Level
+    +
+Lifecycle Stage
+    +
+System Type
+    ↓
+Activated Question Set
+Example: Speculative Concept
+Activate:
+	•	Reality Contact
+	•	Observation and Representation
+	•	Cross-Domain Synthesis
+	•	Knowledge Integrity
+	•	Meta Layer
+Example: Production Deployment
+Activate:
+	•	Authority
+	•	State Governance
+	•	Boundary Engineering
+	•	Measurement
+	•	Cascade Control
+	•	Recovery
+	•	Temporal Validity
+Example: High-Stakes Human Decision
+Activate:
+	•	Reality Contact
+	•	Corrigibility
+	•	Human Factors
+	•	Ethics
+	•	Authority
+	•	Reversibility
+	•	Civilian Consequence Test
+Example: AI-Assisted Learning Tool
+Activate:
+	•	Scaffold Ecology
+	•	Human Factors
+	•	Measurement
+	•	Stewardship
+	•	Reality Contact
+	•	Withdrawal Testing
+Example: Institutional Reform
+Activate:
+	•	Capability and Survivability
+	•	Authority
+	•	Stewardship
+	•	Full-Chain Accounting
+	•	Civilian Consequence Test
+	•	Recovery
+	•	Temporal Review
+Example: Post-Failure Review
+Activate:
+	•	Reality Contact
+	•	Mechanism
+	•	Cascade Control
+	•	Measurement
+	•	Authority
+	•	Repair
+	•	Stewardship
+ 
+⸻
+ 
+VIII. Question Record Schema
+Each durable question should eventually become a governed object.
+{
+  "question_id": "MQL-RC-001",
+  "domain": "Reality Contact",
+  "question": "What evidence would change this conclusion?",
+  "property_tested": "corrigibility",
+  "failure_classes": [
+    "confirmation_bias",
+    "self_sealing_reasoning"
+  ],
+  "expected_evidence": [
+    "named_falsifier",
+    "counterexample",
+    "external_test"
+  ],
+  "decision_effect": [
+    "proceed",
+    "hold",
+    "pause",
+    "block",
+    "escalate"
+  ],
+  "severity_if_unanswered": "high",
+  "modes": [
+    "discovery",
+    "pre_commit",
+    "audit"
+  ],
+  "applicable_to": [
+    "claim",
+    "decision",
+    "architecture",
+    "organization",
+    "runtime",
+    "knowledge_object"
+  ],
+  "dependencies": [],
+  "origin_failure": [],
+  "owner": "",
+  "version": "0.2",
+  "status": "working",
+  "review_by": "",
+  "false_positive_conditions": [],
+  "retirement_conditions": []
+}
+ 
+⸻
+ 
+IX. Review Receipt
+Every routed MQL review should produce a compact receipt.
+MQL REVIEW RECEIPT
+
+Object:
+<system, claim, decision, artifact>
+
+Task Class:
+<type>
+
+Risk Level:
+<low | moderate | high | critical>
+
+Lifecycle Stage:
+<discovery | design | pre-commit | operational | post-failure | stewardship>
+
+Domains Activated:
+<domains>
+
+Questions Asked:
+<n>
+
+Answered:
+<n>
+
+Partially Answered:
+<n>
+
+Unknown:
+<n>
+
+Blocked by Missing Evidence:
+<n>
+
+Critical Findings:
+<summary>
+
+Decision:
+PROCEED | HOLD | PAUSE | BLOCK | ESCALATE
+
+Return Path:
+<defined path>
+
+Review Owner:
+<owner>
+
+Next Review:
+<date or trigger>
+
+Receipt ID:
+<id>
+ 
+⸻
+ 
+X. Governing Rules
+	1.	Questions are routed, not dumped.
+	2.	Every question must test a named property.
+	3.	Every serious question should identify a failure class.
+	4.	Every answer should state what evidence supports it.
+	5.	Unknown is an acceptable answer state.
+	6.	Unanswered high-severity questions require ownership or escalation.
+	7.	Questions may block commitment but do not automatically make decisions.
+	8.	No framework is exempt from its own questions.
+	9.	Questions must remain revisable, testable, and retireable.
+	10.	The library must preserve why each question exists.
+	11.	A question that never changes observation, design, decision, or action should be reviewed for retirement.
+	12.	The MQL is an instrument, not an authority.
+	13.	The purpose is not maximum interrogation. The purpose is minimum sufficient questioning before preventable failure.
+	14.	Reality remains the final external reference.
+ 
+⸻
+ 
+Final Definition
+The Master Question Library is a governed registry of failure-revealing questions, evidence contracts, decision rules, and escalation paths used to route the right questions to the right system at the right stage before hidden assumptions become operational failures.
+And its central diagnostic remains:
+Does this system preserve or erode the ability of its participants, operators, knowledge, and institutions to remain correctable by reality?
+
+Boundary Principle 0
+
+The Master Question Layer is not an authority.
+
+It is the inspection platform that allows independently stewarded systems to exchange claims without exchanging authority.
+
+Things may cross.
+
+Authority does not.
+
+Every crossing remains subject to correction by external reality.

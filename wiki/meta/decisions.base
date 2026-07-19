@@ -1,0 +1,38 @@
+# Vault root = Documents\03. Decisions live under wiki/decisions/.
+filters:
+  and:
+    - file.inFolder("wiki/decisions")
+    - 'file.ext == "md"'
+
+formulas:
+  reopened: 'if(status == "disputed", "⚠ REOPENED", "")'
+
+properties:
+  formula.reopened:
+    displayName: "Flag"
+
+views:
+  - type: table
+    name: "Decision Log"
+    limit: 100
+    order:
+      - file.name
+      - status
+      - decided
+      - updated
+      - formula.reopened
+    groupBy:
+      property: status
+      direction: ASC
+
+  - type: table
+    name: "Disputed / Reopened"
+    limit: 50
+    filters:
+      or:
+        - 'status == "disputed"'
+        - 'status == "superseded"'
+    order:
+      - file.name
+      - decided
+      - updated

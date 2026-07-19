@@ -1,0 +1,52 @@
+# Vault root = Documents\03. Sources live under wiki/sources/.
+filters:
+  and:
+    - file.inFolder("wiki/sources")
+    - 'file.ext == "md"'
+
+formulas:
+  age_days: '(now() - file.ctime).days.round(0)'
+  stale: 'if((now() - file.mtime).days > 30, "⚠", "")'
+  linked: 'file.backlinks.length'
+
+properties:
+  formula.age_days:
+    displayName: "Age (d)"
+  formula.stale:
+    displayName: "Stale"
+  formula.linked:
+    displayName: "Backlinks"
+
+views:
+  - type: table
+    name: "Source Catalog"
+    limit: 250
+    order:
+      - file.name
+      - type
+      - status
+      - created
+      - updated
+      - formula.linked
+      - formula.stale
+    groupBy:
+      property: status
+      direction: ASC
+
+  - type: table
+    name: "Orphan-ish (few backlinks)"
+    limit: 100
+    filters:
+      - 'formula.linked <= 1'
+    order:
+      - file.name
+      - formula.linked
+      - updated
+
+  - type: cards
+    name: "Recent Ingests"
+    limit: 24
+    order:
+      - file.name
+      - created
+      - status

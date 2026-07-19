@@ -1,0 +1,27 @@
+PROMPT EXECUTED: "Lean Proposal Logic" INSTRUCTIONS: Structure: Direct, transparent, and focused on the client's "Ideal State" with the least friction. Drafting Logic: Direct Acknowledgment: "I have reviewed your proposal for [Task]." The Correction: "While [Feature X] is popular, your current data volume does not justify the AUD [Price] implementation cost." The Lean Path: "We will instead deploy [Simpler Feature Y]. This achieves [Percentage]% of your goal at [Fraction] of the cost." Transparency: "My goal is your long-term operational efficiency, not a one-time setup fee."
+I have reviewed your proposal for a bespoke, enterprise-grade AI voice and automation architecture
+.
+While engaging a Tier 1 consultancy for custom multi-system ERP orchestration and usage-based pass-through API billing is popular, your current operational scale and desire to avoid variable "billing fear" do not justify the AUD $15,000+ implementation cost and unpredictable monthly token fees
+.
+We will instead deploy the Good AI Tier 1 Hybrid Packaged Solution, utilizing Retell AI layered with Deepgram Nova 2 and Australian Twilio telephony
+. This achieves 100% of your automated lead capture, document chasing, and 3.1% Word Error Rate (WER) Australian accent accuracy goals at a fraction of the cost—specifically, a $2,750 setup fee and a predictable $495 fixed monthly retainer
+.
+My goal is your long-term operational efficiency and eliminating small-business technology churn, not extracting a massive one-time setup fee
+.
+PROMPT EXECUTED: "Project Proposal Optimization" INSTRUCTIONS: Analyze the client's proposal for [Project Name]. Task: Utility Filter: Identify which requested features provide 80% of the value. The 'Keep It Simple' (KIS) Clause: Identify 2 requested features that are 'over-engineered' or unnecessary for their current scale. The Honesty Statement: Draft a 2-paragraph response explaining why we are removing or delaying these features to save them budget and reduce technical debt. Tone: Literal, directive, and protective of the client’s capital.
+Analysis for Project: Kismet B2B Super-Aggregator Transformation
+Utility Filter
+The features providing 80% of the commercial value are the deployment of the Tier 1 Local Semantic Website Bot to intercept unqualified traffic, and the T3 Multi-Tool Agent configured via n8n to automate interactive document checklists and compliance logging, which directly reclaims 10 hours of unbillable administrative capacity per agent each week
+.
+The 'Keep It Simple' (KIS) Clause
+Custom Google Apps Script for Meta Lead Ingestion: The proposal requests writing custom JavaScript to parse JSON payloads from Facebook Lead Ads and format phone numbers
+.
+Usage Pass-Through AI Voice Pricing: The proposal suggests charging downstream SME partners for exact API minutes and LLM token consumption to maximize agency margins
+.
+The Honesty Statement
+We are removing the custom Google Apps Script for Meta Lead ingestion and strictly prohibiting usage-based pass-through pricing for your downstream partners. Custom-coding webhook parsers introduces unnecessary maintenance overhead and exposes the system to technical debt if the Meta API updates. Instead, we are routing the JSON payloads directly into Airtable’s native Incoming Webhooks, allowing us to sanitize E.164 phone numbers using native formula fields
+. This configuration achieves the exact same instantaneous "speed to lead" without requiring a single line of custom code to be maintained.
+Furthermore, deploying pure usage-based token pricing to your downstream SME partners will trigger fatal "billing fear," acting as the primary barrier to adoption
+. Small businesses will not adopt technology if they fear a sudden surge in calls will generate an unaffordable, variable invoice
+. We are replacing this with a fixed Hybrid Pricing Model (a flat 495/monthretainerfor300minutes),protectingtheircashflowpredictabilityandensuringyour"PitchWedge"upfrontdiagnosticfees(5,000) remain your primary, unthreatened revenue engine
+. My objective is to protect your capital and guarantee your partners adopt the system, rather than over-engineering a fragile, expensive architecture.

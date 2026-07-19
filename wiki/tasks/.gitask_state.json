@@ -1,0 +1,13 @@
+{
+  "current_branch": "main",
+  "active_task_id": "T-002",
+  "last_handoff_id": "handoff_20260705_195234",
+  "branches": {
+    "main": [
+      "T-001",
+      "T-002",
+      "T-003",
+      "T-004"
+    ]
+  }
+}

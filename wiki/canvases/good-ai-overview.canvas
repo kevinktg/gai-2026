@@ -1,0 +1,107 @@
+{
+ "nodes": [
+  {
+   "id": "zone-nav-1752735201",
+   "type": "group",
+   "label": "Navigation",
+   "x": -440,
+   "y": -240,
+   "width": 880,
+   "height": 400,
+   "color": "4"
+  },
+  {
+   "id": "zone-key-1752735202",
+   "type": "group",
+   "label": "Business Core",
+   "x": -440,
+   "y": 220,
+   "width": 880,
+   "height": 400,
+   "color": "6"
+  },
+  {
+   "id": "text-header-1752735203",
+   "type": "text",
+   "text": "# 03 \u2014 Good AI Business Vault\n\nProposals \u00b7 voice stack (Retell + Deepgram + Twilio AU) \u00b7 Good'Ai publish-ready set \u00b7 financials\n\n\u26a0 Root holds copied .claude runtime + .credentials.json \u2014 see pollution audit before any sync/cleanup.",
+   "x": -440,
+   "y": -400,
+   "width": 880,
+   "height": 120,
+   "color": "3"
+  },
+  {
+   "id": "file-index-1752735204",
+   "type": "file",
+   "file": "wiki/index.md",
+   "x": -420,
+   "y": -200,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "file-hot-1752735205",
+   "type": "file",
+   "file": "wiki/hot.md",
+   "x": 40,
+   "y": -200,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "file-log-1752735206",
+   "type": "file",
+   "file": "wiki/log.md",
+   "x": -420,
+   "y": 0,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "file-overview-1752735207",
+   "type": "file",
+   "file": "wiki/overview.md",
+   "x": 40,
+   "y": 0,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "file-audit-1752735208",
+   "type": "file",
+   "file": "wiki/meta/pollution-audit-2026-07-17.md",
+   "x": -420,
+   "y": 260,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "file-leansrc-1752735209",
+   "type": "file",
+   "file": "wiki/sources/Lean Proposal Logic (Ideate 63-73).md",
+   "x": 40,
+   "y": 260,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "file-lean-1752735210",
+   "type": "file",
+   "file": "wiki/concepts/Lean Proposal Logic.md",
+   "x": -420,
+   "y": 460,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "file-tier1-1752735211",
+   "type": "file",
+   "file": "wiki/concepts/Tier 1 Hybrid Packaged Solution.md",
+   "x": 40,
+   "y": 460,
+   "width": 380,
+   "height": 140
+  }
+ ],
+ "edges": []
+}

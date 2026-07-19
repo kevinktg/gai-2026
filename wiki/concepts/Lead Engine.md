@@ -1,0 +1,56 @@
+---
+type: concept
+title: Lead Engine
+status: seed
+created: 2026-07-06
+updated: 2026-07-06
+tags: [concept, sales, marketing, demand-generation]
+---
+
+# Lead Engine
+
+The Lead Engine is [[Good AI]]'s **systematic demand generation approach** — the replacement for the defunct [[Kismet]] channel and the mechanism for building a predictable, scalable pipeline from the online-first model.
+
+---
+
+## Why It Exists
+
+When the [[Kismet]] channel died, Good AI lost 196 leads and its primary demand source. The Lead Engine concept represents the structural answer: rather than depending on a single referral partner, build a diversified, always-on pipeline that doesn't require geographic presence.
+
+---
+
+## Components (as documented)
+
+| Component | Channel | Phase |
+|---|---|---|
+| Shopify storefront | Direct / SEO | P1 |
+| Content + SEO | Organic search | P1–P2 |
+| goodai.au | Direct / referral | P2 |
+| Upwork profile | Marketplace inbound | P5 |
+| PromptBase presence | Specialist marketplace | Ongoing |
+
+---
+
+## Current Status
+
+> [!gap] No formal Lead Engine playbook exists as of 2026-07-06. The Sales domain in [[Company Build Status by Domain]] shows ◔ (no playbook post-Kismet). This is a critical gap.
+
+The [[Launch Direction]] document covers tactical first-90-days mechanics but a sustained, systematic lead engine is not yet fully designed.
+
+---
+
+## Priority
+
+High. Without a functioning lead engine, the Y1 financial projections in [[Financials 2026]] cannot be achieved. The Kismet re-basing exercise depends on defining realistic replacement demand assumptions.
+
+---
+
+## References
+
+- [[Kismet]] — the dead channel this replaces
+- [[Launch Direction]] — current tactical demand mechanics
+- [[Company Build Status by Domain]] — Sales domain status (◔)
+- [[Financials 2026]] — projections depend on this
+- [[Good AI]] — parent entity
+- [[Shopify]] — primary storefront component
+- [[Upwork]] — P5 inbound lever

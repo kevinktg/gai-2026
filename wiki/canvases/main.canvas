@@ -1,0 +1,133 @@
+{
+  "nodes": [
+    {
+      "id": "grp-dash",
+      "type": "group",
+      "label": "Dashboard (live Base)",
+      "x": -780,
+      "y": -580,
+      "width": 700,
+      "height": 620,
+      "color": "1"
+    },
+    {
+      "id": "grp-kismet",
+      "type": "group",
+      "label": "Kismet Engagement — $10k unpaid, system torn down, docs are the only record",
+      "x": 20,
+      "y": -580,
+      "width": 840,
+      "height": 960,
+      "color": "4"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "text": "# Good AI — Vault Dashboard\nLive `dashboard.base` + the Kismet engagement (surviving proof-of-work).",
+      "x": -780,
+      "y": -720,
+      "width": 1640,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "base-node",
+      "type": "file",
+      "file": "wiki/meta/dashboard.base",
+      "x": -760,
+      "y": -500,
+      "width": 660,
+      "height": 520
+    },
+    {
+      "id": "n-kismet",
+      "type": "file",
+      "file": "wiki/concepts/Kismet.md",
+      "x": 60,
+      "y": -500,
+      "width": 360,
+      "height": 220
+    },
+    {
+      "id": "n-kfg",
+      "type": "file",
+      "file": "wiki/entities/Kismet Finance Group.md",
+      "x": 460,
+      "y": -500,
+      "width": 360,
+      "height": 220
+    },
+    {
+      "id": "n-shane",
+      "type": "file",
+      "file": "wiki/entities/Shane Hewson.md",
+      "x": 460,
+      "y": -240,
+      "width": 360,
+      "height": 180
+    },
+    {
+      "id": "n-meld",
+      "type": "file",
+      "file": "wiki/sources/Kismet AI-MELD Blueprint Mar2026.md",
+      "x": 60,
+      "y": -240,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "n-phase3",
+      "type": "file",
+      "file": "wiki/sources/Kismet Phase 3 Stack Integration.md",
+      "x": 60,
+      "y": -80,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "n-lowcode",
+      "type": "file",
+      "file": "wiki/sources/Kismet Low-Code Stack Validation.md",
+      "x": 460,
+      "y": -40,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "n-lineage",
+      "type": "file",
+      "file": "wiki/sources/Kismet AI Strategy Lineage.md",
+      "x": 60,
+      "y": 80,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "n-feasibility",
+      "type": "file",
+      "file": "wiki/sources/Kismet Feasibility Report Apr2026.md",
+      "x": 460,
+      "y": 120,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "note-status",
+      "type": "text",
+      "text": "**Ingest status:** 3 of 9 source pages written + 2 entities. Concepts + remaining sources pending (re-run with `wiki-ingest` agent). Names follow the rubric: `Kismet <Topic> <MonYYYY>`.",
+      "x": 60,
+      "y": 300,
+      "width": 760,
+      "height": 60,
+      "color": "4"
+    }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "n-kismet", "fromSide": "right", "toNode": "n-kfg", "toSide": "left" },
+    { "id": "e2", "fromNode": "n-kfg", "fromSide": "bottom", "toNode": "n-shane", "toSide": "top" },
+    { "id": "e3", "fromNode": "n-kismet", "fromSide": "bottom", "toNode": "n-meld", "toSide": "top" },
+    { "id": "e4", "fromNode": "n-kismet", "fromSide": "bottom", "toNode": "n-phase3", "toSide": "top" },
+    { "id": "e5", "fromNode": "n-kismet", "fromSide": "bottom", "toNode": "n-lineage", "toSide": "top" },
+    { "id": "e6", "fromNode": "n-kfg", "fromSide": "bottom", "toNode": "n-feasibility", "toSide": "top" }
+  ]
+}

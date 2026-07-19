@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kismet Finance Group · The Phone Playbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1E3A5F;
+    --navy-deep:#152B47;
+    --navy-ink:#0F2036;
+    --gold:#D4AF37;
+    --gold-soft:#E7CE7C;
+    --grad-start:#FFD956;
+    --grad-mid1:#A47308;
+    --grad-mid2:#FADD63;
+    --grad-end:#FFE884;
+    --gold-gradient:linear-gradient(180deg,var(--grad-start) 0%,var(--grad-mid1) 38%,var(--grad-mid2) 66%,var(--grad-end) 100%);
+    --paper:#FBFAF6;
+    --paper-soft:#F3F1E9;
+    --white:#FFFFFF;
+    --line:rgba(30,58,95,0.14);
+    --line-soft:rgba(30,58,95,0.08);
+    --ink:#20303F;
+    --ink-soft:#5C6B78;
+    --serif:'Berlingske Serif','Playfair Display',Georgia,serif;
+    --sans:'Montserrat','Arial',sans-serif;
+    --nav-w:264px;
+    --pad:clamp(24px,5vw,72px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+  body{font-family:var(--sans);font-weight:400;line-height:1.62;color:var(--ink);background:var(--paper);overflow-x:hidden;}
+  ::selection{background:var(--gold);color:var(--navy-ink);}
+  a{color:inherit;text-decoration:none;}
+
+  /* ── Sidebar ── */
+  aside{
+    position:fixed;top:0;left:0;height:100vh;width:var(--nav-w);
+    background:var(--navy);color:#C6D2E0;
+    padding:34px 22px 28px;display:flex;flex-direction:column;
+    border-right:1px solid rgba(212,175,55,0.22);z-index:1000;
+  }
+  .wordmark{font-family:var(--serif);font-weight:700;font-size:1.9rem;letter-spacing:.02em;line-height:1;
+    background:var(--gold-gradient);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .wordmark-sub{margin-top:8px;font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:#8FA2B8;font-weight:600;}
+  .rule-hair{height:1px;background:rgba(255,255,255,0.12);margin:26px 0 20px;}
+  nav{display:flex;flex-direction:column;gap:1px;overflow-y:auto;}
+  .nav-link{display:flex;align-items:baseline;gap:11px;padding:9px 12px;border-radius:5px;
+    font-size:.7rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#8FA2B8;transition:all .2s;}
+  .nav-link .n{font-size:.62rem;color:#5E738C;font-weight:600;min-width:16px;}
+  .nav-link:hover{color:#fff;background:rgba(255,255,255,0.06);}
+  .nav-link.active{color:var(--gold);background:rgba(212,175,55,0.10);}
+  .nav-link.active .n{color:var(--gold);}
+  .aside-foot{margin-top:auto;padding-top:22px;font-size:.58rem;letter-spacing:.06em;color:#6B7E95;line-height:1.7;}
+
+  /* ── Main ── */
+  main{margin-left:var(--nav-w);background:var(--paper);}
+  section{padding:clamp(64px,9vh,116px) var(--pad);max-width:940px;border-bottom:1px solid var(--line-soft);}
+  .eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:.66rem;font-weight:700;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:26px;}
+  .eyebrow::before{content:"";width:30px;height:2px;background:var(--gold-gradient);}
+  h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.5rem,6vw,4.4rem);line-height:1.02;
+    letter-spacing:-.015em;color:var(--navy);max-width:16ch;margin-bottom:26px;}
+  h1 em{font-style:italic;background:var(--gold-gradient);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.08;
+    letter-spacing:-.01em;color:var(--navy);margin-bottom:14px;}
+  h2 em{font-style:italic;color:var(--gold);}
+  h3{font-family:var(--sans);font-weight:700;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;
+    color:var(--navy);margin-bottom:12px;}
+  .lead{font-size:clamp(1.05rem,1.6vw,1.28rem);font-weight:400;color:var(--ink);max-width:62ch;line-height:1.6;}
+  .lead-serif{font-family:var(--serif);font-weight:500;font-style:italic;color:var(--ink-soft);}
+  p{max-width:64ch;margin-bottom:1.15rem;color:var(--ink);}
+  p.muted{color:var(--ink-soft);}
+  .section-lead{font-size:1.12rem;color:var(--ink-soft);max-width:60ch;margin:6px 0 40px;}
+
+  .hero{padding-top:clamp(74px,13vh,140px);border-bottom:1px solid var(--line);}
+  .meta-row{display:flex;flex-wrap:wrap;gap:34px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line);
+    font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;}
+  .meta-row strong{display:block;color:var(--navy);font-weight:700;margin-top:6px;letter-spacing:.06em;font-size:.72rem;}
+
+  /* ── Step / numbered cards ── */
+  .steps{margin-top:8px;border-top:1px solid var(--line);}
+  .step{display:grid;grid-template-columns:64px 1fr;gap:22px;padding:24px 0;border-bottom:1px solid var(--line-soft);align-items:start;}
+  .step .idx{font-family:var(--serif);font-weight:700;font-size:1.7rem;color:var(--gold);line-height:1;}
+  .step .body h4{font-family:var(--sans);font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin-bottom:5px;}
+  .step .body p{margin:0;color:var(--ink-soft);max-width:60ch;}
+  .yourlane{margin-top:34px;background:var(--navy);color:#EAF0F6;border-radius:12px;padding:30px 32px;border-left:4px solid var(--gold);}
+  .yourlane strong{color:var(--gold);}
+  .yourlane p{color:#D3DEEA;max-width:64ch;margin:0;}
+
+  /* ── Frame quote block ── */
+  .frame{background:var(--navy);color:#fff;border-radius:12px;padding:34px 36px;margin:26px 0;border-left:4px solid var(--gold);position:relative;}
+  .frame .lbl{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:14px;display:block;}
+  .frame q{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.24rem;line-height:1.5;quotes:none;color:#F3F6FA;}
+  .frame-grid{display:grid;gap:18px;margin-top:8px;}
+  .fr{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:20px 22px;background:var(--white);}
+  .fr .k{font-family:var(--sans);font-weight:700;font-size:.68rem;letter-spacing:.11em;text-transform:uppercase;color:var(--navy);margin-bottom:9px;}
+  .fr q{font-family:var(--serif);font-style:italic;font-size:1.06rem;line-height:1.5;color:var(--ink);quotes:none;}
+
+  /* ── Two column go/no-go ── */
+  .gonogo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:24px;}
+  .gcard{border:1px solid var(--line);border-radius:10px;padding:24px 24px 20px;background:var(--white);}
+  .gcard.go{border-top:3px solid var(--gold);}
+  .gcard.stop{border-top:3px solid var(--navy);}
+  .gcard h4{font-family:var(--sans);font-weight:700;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px;color:var(--navy);}
+  .ticklist{list-style:none;}
+  .ticklist li{position:relative;padding-left:22px;margin-bottom:11px;font-size:.95rem;color:var(--ink);line-height:1.5;}
+  .ticklist li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:2px;background:var(--gold-gradient);}
+  .gcard.stop .ticklist li::before{background:var(--navy);}
+
+  /* ── Rules ── */
+  .rules{list-style:none;margin-top:14px;counter-reset:r;}
+  .rules li{position:relative;padding:18px 0 18px 58px;border-bottom:1px solid var(--line-soft);}
+  .rules li::before{counter-increment:r;content:counter(r,decimal-leading-zero);position:absolute;left:0;top:18px;
+    font-family:var(--serif);font-weight:700;font-size:1.05rem;color:var(--gold);}
+  .rules li b{color:var(--navy);font-weight:700;}
+  .rules li span{display:block;color:var(--ink-soft);font-size:.95rem;margin-top:3px;max-width:60ch;}
+
+  /* ── Numbers stat ── */
+  .stat{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:8px 0 26px;}
+  .stat .big{font-family:var(--serif);font-weight:700;font-size:clamp(3.4rem,9vw,6rem);line-height:.9;color:var(--navy);letter-spacing:-.02em;}
+  .stat .big em{font-style:normal;color:var(--gold);}
+  .stat .cap{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;max-width:20ch;line-height:1.6;}
+
+  /* ── Standard / closer ── */
+  .closer{background:var(--navy);color:#fff;max-width:none;border:none;}
+  .closer .inner{max-width:940px;margin:0 auto;}
+  .closer h2{color:#fff;}
+  .closer .cluster{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 20px;}
+  .closer .chip{font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--gold-soft);padding:8px 4px;}
+  .closer .chip::after{content:"·";margin-left:14px;color:rgba(255,255,255,0.3);}
+  .closer .chip:last-child::after{content:"";}
+  .closer .go{font-family:var(--serif);font-weight:700;font-size:clamp(1.8rem,4vw,2.7rem);color:#fff;margin-top:8px;}
+  .closer .go em{font-style:italic;background:var(--gold-gradient);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .closer .foot{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.16);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:#8FA2B8;}
+
+  /* ── Reveal ── */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:none;}
+
+  /* ── Mobile ── */
+  .menu-btn{display:none;}
+  @media(max-width:900px){
+    aside{position:sticky;top:0;height:auto;width:100%;flex-direction:row;align-items:center;
+      justify-content:space-between;padding:14px 20px;border-right:none;border-bottom:1px solid rgba(212,175,55,0.3);}
+    .wordmark{font-size:1.4rem;}.wordmark-sub,.rule-hair,.aside-foot{display:none;}
+    nav{position:absolute;top:100%;left:0;right:0;background:var(--navy-deep);padding:8px 14px 16px;gap:2px;
+      max-height:0;overflow:hidden;transition:max-height .3s ease;border-bottom:1px solid rgba(212,175,55,0.25);}
+    nav.open{max-height:80vh;}
+    main{margin-left:0;}
+    .menu-btn{display:inline-flex;align-items:center;gap:9px;background:none;border:1px solid rgba(212,175,55,0.5);
+      color:var(--gold);font-family:var(--sans);font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+      padding:8px 14px;border-radius:6px;cursor:pointer;}
+    .gonogo{grid-template-columns:1fr;}
+  }
+  @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;}.reveal{transition:none;opacity:1;transform:none;}}
+</style>
+</head>
+<body>
+
+<aside>
+  <div>
+    <div class="wordmark">Kismet</div>
+    <div class="wordmark-sub">Finance Group</div>
+  </div>
+  <div class="rule-hair"></div>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a class="nav-link" href="#method"><span class="n">01</span>The Method</a>
+    <a class="nav-link" href="#onejob"><span class="n">02</span>The One Job</a>
+    <a class="nav-link" href="#shape"><span class="n">03</span>The Call Shape</a>
+    <a class="nav-link" href="#frames"><span class="n">04</span>The Frames</a>
+    <a class="nav-link" href="#rules"><span class="n">05</span>The Rules</a>
+    <a class="nav-link" href="#numbers"><span class="n">06</span>The Numbers</a>
+    <a class="nav-link" href="#mindset"><span class="n">07</span>The Mindset</a>
+    <a class="nav-link" href="#standard"><span class="n">08</span>The Standard</a>
+  </nav>
+  <div class="aside-foot">Internal use only.<br>Not to be shared externally.</div>
+</aside>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="eyebrow">Kismet Finance Group · Phone Training</div>
+    <h1>The phone is step one. Its only job is to <em>earn step two.</em></h1>
+    <p class="lead">Not theory. This is the five step method Kismet runs every day, from the first knock to the client sitting with a specialist. Written down for the phones. The method, the rules, the mindset.</p>
+    <div class="meta-row">
+      <div>For<strong>Every rep on the dial</strong></div>
+      <div>Covers<strong>Method · Rules · Mindset</strong></div>
+      <div>Rule zero<strong>State it. Earn it. Book the room.</strong></div>
+    </div>
+  </section>
+
+  <section id="method" class="reveal">
+    <div class="eyebrow">01 · The Method</div>
+    <h2>Already <em>proven.</em></h2>
+    <p class="section-lead">This is not a script someone wrote from theory. It is the five step method Kismet runs every day. The phone sits at the front of it. Learn where you fit and the rest makes sense.</p>
+    <div class="steps">
+      <div class="step"><div class="idx">01</div><div class="body"><h4>Consultation</h4><p>The doorstep and the call. A fit check, and the booking. This is your lane.</p></div></div>
+      <div class="step"><div class="idx">02</div><div class="body"><h4>Evaluation</h4><p>The Strategy Session. Twenty minutes at the kitchen table. We walk the whole picture with them.</p></div></div>
+      <div class="step"><div class="idx">03</div><div class="body"><h4>Connection</h4><p>To the right specialist. Accountant, broker, SMSF. The licensed people handle the regulated bits.</p></div></div>
+      <div class="step"><div class="idx">04</div><div class="body"><h4>Implementation</h4><p>The specialist executes. The plan gets done properly, not left on the kitchen bench.</p></div></div>
+      <div class="step"><div class="idx">05</div><div class="body"><h4>Ongoing support</h4><p>We stay in the picture. Look after people well and the relationship keeps earning.</p></div></div>
+    </div>
+    <div class="yourlane">
+      <p><strong>Your lane is step one.</strong> Everything you do on the phone is in service of one thing: a real, qualified booking into step two. You are not trying to do steps two through five on the call. Trying to is how reps lose the booking.</p>
+    </div>
+  </section>
+
+  <section id="onejob" class="reveal">
+    <div class="eyebrow">02 · The One Job</div>
+    <h2>The call earns the <em>appointment.</em> Nothing more.</h2>
+    <p>Each stage earns the next. The doorstep earned the phone number. The call earns the session. The session earns the connection. You do not skip ahead.</p>
+    <p>A rep who tries to explain super fees, tax and debt strategy down the phone has just handed over the whole reason to meet. Once they think they have heard it, they have no reason to give you twenty minutes. Hold the value back. That is not a trick. The value is real and it only lands properly at the kitchen table, with both of them in the room and the numbers in front of them.</p>
+    <p class="muted">So the job on every call is small and clear. Get a real time in the diary. Book the room.</p>
+  </section>
+
+  <section id="shape" class="reveal">
+    <div class="eyebrow">03 · The Call Shape</div>
+    <h2>Open. Reason. Value. <em>Close.</em></h2>
+    <p class="section-lead">Four moves, in order. Then the go or no-go on whether you have a real booking or a soft one that will no-show.</p>
+    <div class="steps">
+      <div class="step"><div class="idx">01</div><div class="body"><h4>Open</h4><p>State who you are and why you are calling. Never ask "do you remember." A question they can say no to is a door you opened for them.</p></div></div>
+      <div class="step"><div class="idx">02</div><div class="body"><h4>Reason</h4><p>Two seconds on why it is worth a look. You helped us, we are returning the favour, that is all this is.</p></div></div>
+      <div class="step"><div class="idx">03</div><div class="body"><h4>Value</h4><p>Three quick things. It is free. Nothing to sign. And it is where the money is: the couple bleeding ten grand a year in super fees they never knew about.</p></div></div>
+      <div class="step"><div class="idx">04</div><div class="body"><h4>Close</h4><p>Two times, then stop. Tone drops on the close. You are not asking, you are telling them to pick one. Whoever speaks first loses.</p></div></div>
+    </div>
+    <div class="gonogo">
+      <div class="gcard go">
+        <h4>Book it when</h4>
+        <ul class="ticklist">
+          <li>Both partners can be there. Say it plainly, we need you both.</li>
+          <li>They have picked a real time, not "sometime next week."</li>
+          <li>They know it is twenty minutes and it is free.</li>
+          <li>They have said the time back to you.</li>
+        </ul>
+      </div>
+      <div class="gcard stop">
+        <h4>Part well when</h4>
+        <ul class="ticklist">
+          <li>Wrong household, or the person is not on the list.</li>
+          <li>Genuinely sorted across the whole picture, not just bits.</li>
+          <li>A hard no after you have run the loop once.</li>
+          <li>Then mark the lead and move on. Do not burn five minutes.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="frames" class="reveal">
+    <div class="eyebrow">04 · The Frames</div>
+    <h2>How we say <em>who we are.</em></h2>
+    <p class="section-lead">Position from strength, every time. You are the team most people wish they had. Never apologise for what we are. These are the frames that do the work.</p>
+    <div class="frame">
+      <span class="lbl">The one that resets the whole call</span>
+      <q>You helped us with the survey. We said we would return the favour. That is all this is.</q>
+    </div>
+    <div class="frame-grid">
+      <div class="fr"><div class="k">The free frame</div><q>The pack is free. No catch, no fee, ever. We get paid by the specialist network, not by you.</q></div>
+      <div class="fr"><div class="k">The whole picture</div><q>Most people have a broker for the loan, an accountant for tax, super doing its own thing. No one pulling it together. That is our job.</q></div>
+      <div class="fr"><div class="k">Pull forward, never back</div><q>Don't remember the survey? Doesn't matter. We covered a lot of ground. The point is you helped us out and we return the favour.</q></div>
+      <div class="fr"><div class="k">We earn trust, we don't ask for it</div><q>Don't take my word for it. ABN's registered, we're on the ASIC register, Google us. Then you decide.</q></div>
+    </div>
+  </section>
+
+  <section id="rules" class="reveal">
+    <div class="eyebrow">05 · The Rules</div>
+    <h2>The <em>guardrails.</em></h2>
+    <p class="section-lead">These do not bend. They are what keeps the brand clean and the booking real.</p>
+    <ul class="rules">
+      <li><b>Never seek permission.</b><span>State the fact. Do not ask for the meeting like a favour. You are booking it in, not begging for it.</span></li>
+      <li><b>Never repeat a line louder.</b><span>Every loop adds something new. Acknowledge, reframe, add value, tie down, re-close. Same line twice is how you lose them.</span></li>
+      <li><b>Never undersell the value.</b><span>The session is free. It is not cheap. Do not talk it down to get a yes. Free and valuable, both true at once.</span></li>
+      <li><b>Never badmouth their broker, accountant or setup.</b><span>Ever. We add to what they have. We do not tear down the people they already trust.</span></li>
+      <li><b>Never defend the past.</b><span>If they do not remember the survey, do not try to prove it happened. Pull forward to the future.</span></li>
+      <li><b>Never say "trust me."</b><span>Trust is earned with evidence at each step. The ABN, the register, the case study. Not with the words "trust me."</span></li>
+      <li><b>Never chase a dead lead.</b><span>Mark it, move on, dial the next. Five minutes spent on a no is a booking you did not make.</span></li>
+    </ul>
+  </section>
+
+  <section id="numbers" class="reveal">
+    <div class="eyebrow">06 · The Numbers</div>
+    <h2>It is not rejection. It is <em>arithmetic.</em></h2>
+    <div class="stat">
+      <div class="big">10 <em>·</em> 3 <em>·</em> 1</div>
+      <div class="cap">Ten conversations. Three book-ins. One that shows. That is not failure. That is predictable income.</div>
+    </div>
+    <p>Every no gets you closer to a yes. Every awkward pause trains your ear. Every confused call sharpens the pitch. You do not control who answers or what mood they are in. You control one thing: how many times you dial.</p>
+    <p class="muted">One booked session that turns into a client is worth real money down the line. That is not a maybe. That is the math. So when it goes quiet, the answer is never a better line. It is the next number.</p>
+  </section>
+
+  <section id="mindset" class="reveal">
+    <div class="eyebrow">07 · The Mindset</div>
+    <h2>Courage over <em>polish.</em></h2>
+    <p>You do not need to be perfect today. You need to show up and go again. A bad call made beats a perfect call never dialled. Confidence is not talent, it is reps. Every closer you have ever met was shaking before their first dial. They just did not stop.</p>
+    <div class="frame">
+      <span class="lbl">Say this to yourself before you pick up</span>
+      <q>They need me. They just don't know it yet.</q>
+    </div>
+    <p>And remember what the call actually is. You are not selling. You are solving. Behind every number is a family dealing with rising costs, and no one has ever sat down and looked at the whole picture with them. You are the team they wish they had.</p>
+    <p class="muted">Nerves mean you care. Good. That is the fee for doing something most people are too soft to try. Feel them, and pick up the phone anyway.</p>
+  </section>
+
+  <section id="standard" class="closer reveal">
+    <div class="inner">
+      <div class="eyebrow">08 · The Standard</div>
+      <h2>The whole job, in four moves.</h2>
+      <div class="cluster">
+        <span class="chip">State it from strength</span>
+        <span class="chip">Earn the right</span>
+        <span class="chip">Hold the value</span>
+        <span class="chip">Book the room</span>
+      </div>
+      <div class="go">Now go <em>make the calls.</em></div>
+      <div class="foot">Kismet Finance Group · ABN 17 665 148 390 · Cockburn Central WA · Internal use only · Not to be shared externally</div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  // Mobile menu
+  const menuBtn=document.getElementById('menuBtn'),navEl=document.getElementById('nav');
+  menuBtn&&menuBtn.addEventListener('click',()=>{const o=navEl.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o);});
+  navEl.querySelectorAll('.nav-link').forEach(a=>a.addEventListener('click',()=>{navEl.classList.remove('open');menuBtn&&menuBtn.setAttribute('aria-expanded',false);}));
+
+  // Scroll reveal
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Active nav on scroll
+  const links=[...document.querySelectorAll('.nav-link')];
+  const map=links.map(l=>({l,s:document.querySelector(l.getAttribute('href'))})).filter(x=>x.s);
+  const spy=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));const m=map.find(x=>x.s===e.target);m&&m.l.classList.add('active');}});},{rootMargin:'-45% 0px -50% 0px'});
+  map.forEach(x=>spy.observe(x.s));
+</script>
+</body>
+</html>

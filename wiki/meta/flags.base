@@ -1,0 +1,30 @@
+# NEEDS-KEV flags dashboard. Vault root = Documents\03.
+# Limitation: Bases filters read frontmatter properties, not body text — inline
+# `[NEEDS KEV]` markers are not queryable. This base surfaces the frontmatter
+# signals instead (disputed/proposed/stub/draft status, needs-kev tag).
+# The authoritative inline-flag register stays in wiki/hot.md (R-K1…R-K8).
+filters:
+  and:
+    - file.inFolder("wiki")
+    - 'file.ext == "md"'
+    - '!file.inFolder("wiki/meta")'
+    - '!file.inFolder("wiki/_templates")'
+    - or:
+        - file.hasTag("needs-kev")
+        - 'status == "disputed"'
+        - 'status == "proposed"'
+        - 'status == "stub"'
+        - 'status == "partial"'
+
+views:
+  - type: table
+    name: "Open Flags"
+    limit: 100
+    order:
+      - file.name
+      - type
+      - status
+      - updated
+    groupBy:
+      property: status
+      direction: ASC

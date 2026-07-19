@@ -1,0 +1,22 @@
+{
+ "nodes": [
+  {"id": "grp-driver-1752741001", "type": "group", "label": "DRIVE — start here", "x": -960, "y": -520, "width": 620, "height": 560, "color": "1"},
+  {"id": "grp-canon-1752741002", "type": "group", "label": "CANON", "x": -300, "y": -520, "width": 620, "height": 560, "color": "4"},
+  {"id": "grp-views-1752741003", "type": "group", "label": "VIEWS (Bases)", "x": 360, "y": -520, "width": 620, "height": 560, "color": "5"},
+  {"id": "txt-head-1752741004", "type": "text", "text": "# Good AI HQ Dashboard\nOne screen. Left: what to do. Middle: what is true. Right: live tables. Updated 2026-07-19.", "x": -960, "y": -680, "width": 1940, "height": 120, "color": "3"},
+  {"id": "txt-now-1752741005", "type": "text", "text": "**NOW (from work board):**\n1. Answer [[NEEDS-KEV Register]] top block\n2. New brand → .raw\\\n3. Ship ONE PUBLISH-READY article", "x": -940, "y": -480, "width": 580, "height": 160},
+  {"id": "file-board-1752741006", "type": "file", "file": "wiki/canvases/now-next-later.canvas", "x": -940, "y": -280, "width": 580, "height": 140},
+  {"id": "file-register-1752741007", "type": "file", "file": "wiki/questions/NEEDS-KEV Register.md", "x": -940, "y": -100, "width": 580, "height": 120},
+  {"id": "file-hot-1752741008", "type": "file", "file": "wiki/hot.md", "x": -280, "y": -480, "width": 580, "height": 160},
+  {"id": "file-index-1752741009", "type": "file", "file": "wiki/index.md", "x": -280, "y": -280, "width": 580, "height": 140},
+  {"id": "file-log-1752741010", "type": "file", "file": "wiki/log.md", "x": -280, "y": -100, "width": 580, "height": 120},
+  {"id": "file-dash-1752741011", "type": "file", "file": "wiki/meta/dashboard.base", "x": 380, "y": -480, "width": 580, "height": 120},
+  {"id": "file-mon-1752741012", "type": "file", "file": "wiki/meta/monetization.base", "x": 380, "y": -330, "width": 580, "height": 120},
+  {"id": "file-dec-1752741013", "type": "file", "file": "wiki/meta/decisions.base", "x": 380, "y": -180, "width": 580, "height": 120},
+  {"id": "file-flags-1752741014", "type": "file", "file": "wiki/meta/flags.base", "x": 380, "y": -30, "width": 580, "height": 120}
+ ],
+ "edges": [
+  {"id": "e-drive-canon-1752741021", "fromNode": "grp-driver-1752741001", "fromSide": "right", "toNode": "grp-canon-1752741002", "toSide": "left", "label": "grounded in"},
+  {"id": "e-canon-views-1752741022", "fromNode": "grp-canon-1752741002", "fromSide": "right", "toNode": "grp-views-1752741003", "toSide": "left", "label": "queried by"}
+ ]
+}

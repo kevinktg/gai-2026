@@ -1,0 +1,90 @@
+# Vault root = Documents\03 (the .obsidian Kev opens). Wiki pages live under wiki/.
+filters:
+  and:
+    - file.inFolder("wiki")
+    - 'file.ext == "md"'
+    - '!file.inFolder("wiki/meta")'
+    - '!file.inFolder("wiki/tasks")'
+    - '!file.inFolder("wiki/_templates")'
+    - 'file.name != "index"'
+    - 'file.name != "log"'
+    - 'file.name != "hot"'
+    - 'file.name != "overview"'
+    - 'file.name != "purpose"'
+    - 'file.name != "AGENTS"'
+    - 'file.name != "CLAUDE"'
+    - 'file.name != "gitask"'
+
+formulas:
+  # collapse the source-summary / source split so groupBy doesn't fragment
+  kind: 'if(type == "source-summary", "source", type)'
+  # normalize the in_progress / in-progress dup for status views
+  state: 'if(status == "in-progress", "in_progress", status)'
+  age_days: '(now() - file.ctime).days.round(0)'
+  stale: 'if((now() - file.mtime).days > 14, "⚠", "")'
+
+properties:
+  formula.kind:
+    displayName: "Type"
+  formula.state:
+    displayName: "Status"
+  formula.age_days:
+    displayName: "Age (d)"
+  formula.stale:
+    displayName: "Stale"
+
+views:
+  # 1. the catalog — everything, grouped by normalized type
+  - type: table
+    name: "All Pages by Type"
+    limit: 250
+    order:
+      - file.name
+      - formula.kind
+      - formula.state
+      - updated
+      - formula.age_days
+      - formula.stale
+    groupBy:
+      property: formula.kind
+      direction: ASC
+
+  # 2. unfinished work — anything not yet solid
+  - type: table
+    name: "Needs Attention"
+    limit: 100
+    filters:
+      or:
+        - 'status == "draft"'
+        - 'status == "seed"'
+        - 'status == "stub"'
+        - 'status == "partial"'
+        - 'status == "disputed"'
+        - 'status == "proposed"'
+    order:
+      - file.name
+      - formula.kind
+      - formula.state
+      - updated
+
+  # 3. the Kismet cluster — surviving proof-of-work, current focus
+  - type: table
+    name: "Kismet Engagement"
+    limit: 100
+    filters:
+      - file.hasTag("kismet")
+    order:
+      - file.name
+      - formula.kind
+      - formula.state
+      - updated
+
+  # 4. sources only — the ingest ledger
+  - type: cards
+    name: "Sources"
+    filters:
+      - 'formula.kind == "source"'
+    order:
+      - file.name
+      - updated
+      - formula.stale

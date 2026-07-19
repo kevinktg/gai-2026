@@ -1,0 +1,230 @@
+{
+ "nodes": [
+  {
+   "id": "group-voice-stack",
+   "type": "group",
+   "label": "Voice Stack",
+   "x": -640,
+   "y": -800,
+   "width": 1000,
+   "height": 800,
+   "color": "5"
+  },
+  {
+   "id": "group-offer",
+   "type": "group",
+   "label": "Offer",
+   "x": 460,
+   "y": -800,
+   "width": 920,
+   "height": 800,
+   "color": "4"
+  },
+  {
+   "id": "group-pipeline",
+   "type": "group",
+   "label": "Pipeline",
+   "x": -640,
+   "y": 120,
+   "width": 1220,
+   "height": 960,
+   "color": "3"
+  },
+  {
+   "id": "group-cleanup",
+   "type": "group",
+   "label": "\u26a0 Cleanup",
+   "x": 680,
+   "y": 120,
+   "width": 760,
+   "height": 680,
+   "color": "1"
+  },
+  {
+   "id": "title",
+   "type": "text",
+   "x": 200,
+   "y": -980,
+   "width": 900,
+   "height": 100,
+   "text": "# Good AI \u2014 Business HQ\nPerth WA \u00b7 solo founder **Kevin Tan** \u00b7 SME AI automation + managed voice agents \u00b7 _snapshot 2026-07-17, 83 wiki pages_"
+  },
+  {
+   "id": "voice-mermaid",
+   "type": "text",
+   "x": -580,
+   "y": -720,
+   "width": 880,
+   "height": 460,
+   "text": "## Tier 1 Hybrid \u2014 proposed call flow\n\n```mermaid\nflowchart TD\n    A[\"\ud83d\udcde Caller \u2014 AU customer\"] --> B[\"Twilio \u2014 Australian telephony number\"]\n    B --> C[\"Retell AI \u2014 voice agent orchestration\"]\n    C --> D[\"Deepgram Nova 2 \u2014 STT, AU accent tuning (claimed 3.1% WER, unverified)\"]\n    D --> C\n    C --> E[\"n8n / Airtable handoff \u2014 lead-webhook ingestion + automated document chasing\"]\n```"
+  },
+  {
+   "id": "voice-conflict",
+   "type": "text",
+   "x": -580,
+   "y": -180,
+   "width": 880,
+   "height": 140,
+   "text": "> [!warning] R-K6 \u2014 stack conflict with canon\n> This Retell + Deepgram + Twilio stack **contradicts the confirmed [[Trillet]]-only voice stack** (those vendors were eliminated in the 2026-07-06 lint fix E3). `[NEEDS KEV]` \u2014 which stack is actually quoted to clients?"
+  },
+  {
+   "id": "offer-tier1",
+   "type": "text",
+   "x": 520,
+   "y": -720,
+   "width": 800,
+   "height": 220,
+   "text": "> [!success] Tier 1 Hybrid Packaged Solution \u2014 **$2,750 setup + $495/mo**\n> Pitched as the lean alternative to a **$15,000+ bespoke enterprise build**. Fixed retainer removes the \"billing fear\" objection (no usage-based / token pass-through). Claims 100% of the lead-capture, document-chasing and accent-accuracy goals (3.1% WER \u2014 unverified) at a fraction of a Tier-1 consultancy quote.\n>\n> Status: `raw` idea \u00b7 `[NEEDS KEV]` \u2014 never confirmed as quoted to a real client."
+  },
+  {
+   "id": "offer-lean-logic",
+   "type": "text",
+   "x": 520,
+   "y": -440,
+   "width": 800,
+   "height": 200,
+   "text": "> [!info] Lean Proposal Logic \u2014 methodology IP\n> **Structure 1:** Direct Acknowledgment \u2192 The Correction \u2192 The Lean Path \u2192 Transparency (\"achieves X% of your goal at a fraction of the cost\").\n> **Structure 2:** Utility Filter (which features give 80% of the value) \u2192 'Keep It Simple' Clause \u2192 Honesty Statement.\n> Goal: long-term operational efficiency, not a one-time setup fee."
+  },
+  {
+   "id": "offer-canon",
+   "type": "text",
+   "x": 520,
+   "y": -180,
+   "width": 800,
+   "height": 140,
+   "text": "> [!note] Canonical Voice Offer (Trillet backend) \u2014 for contrast\n> $149\u2013$499/mo tiers (Basic $149 / 800 min \u00b7 Pro $499 / 2,000 min), $0.12/min overage, **no setup fee**. Payback 1.7\u20132.4 months \u00b7 LTV $15\u201325K. Tier 1 Hybrid pricing does not match these published tiers."
+  },
+  {
+   "id": "pipeline-header",
+   "type": "text",
+   "x": -580,
+   "y": 200,
+   "width": 1100,
+   "height": 80,
+   "text": "## Proposal IP \u2192 wiki concepts \u2192 publish-ready articles\n2026-07-17 ingest (Ideate 63\u201373) \u2192 concept pages \u2192 Good'Ai publication queue"
+  },
+  {
+   "id": "file-lean-concept",
+   "type": "file",
+   "x": -580,
+   "y": 340,
+   "width": 520,
+   "height": 120,
+   "file": "wiki/concepts/Lean Proposal Logic.md"
+  },
+  {
+   "id": "file-lean-source",
+   "type": "file",
+   "x": 20,
+   "y": 340,
+   "width": 500,
+   "height": 120,
+   "file": "wiki/sources/Lean Proposal Logic (Ideate 63-73).md"
+  },
+  {
+   "id": "file-tier1-concept",
+   "type": "file",
+   "x": -580,
+   "y": 520,
+   "width": 520,
+   "height": 120,
+   "file": "wiki/concepts/Tier 1 Hybrid Packaged Solution.md"
+  },
+  {
+   "id": "file-voice-offer",
+   "type": "file",
+   "x": 20,
+   "y": 520,
+   "width": 500,
+   "height": 120,
+   "file": "wiki/concepts/Voice Offer.md"
+  },
+  {
+   "id": "file-pub-fabrication",
+   "type": "file",
+   "x": -580,
+   "y": 700,
+   "width": 520,
+   "height": 120,
+   "file": "Good'Ai/PUBLISH-READY_The-Fabrication-Curve.md"
+  },
+  {
+   "id": "file-pub-pique",
+   "type": "file",
+   "x": 20,
+   "y": 700,
+   "width": 500,
+   "height": 120,
+   "file": "Good'Ai/PUBLISH-READY_The-Pique-Test.md"
+  },
+  {
+   "id": "file-pub-transparency",
+   "type": "file",
+   "x": -580,
+   "y": 880,
+   "width": 520,
+   "height": 120,
+   "file": "Good'Ai/PUBLISH-READY_The-Transparency-Logic.md"
+  },
+  {
+   "id": "cleanup-callout",
+   "type": "text",
+   "x": 740,
+   "y": 200,
+   "width": 640,
+   "height": 340,
+   "text": "> [!warning] Pollution audit 2026-07-17 \u2014 pending Kev decision\n> - **`.credentials.json` at vault root** \u2014 not git-tracked today, but move it out (or add `03\\.gitignore`) before any cloud sync / Obsidian Sync touches `03\\`\n> - **~20 `.claude` runtime dirs/files** at vault root (`sessions`, `cache`, `plugins`, `settings.json`, `history.jsonl`, \u2026) \u2014 pattern matches a Claude Code home pointed into `03\\`; verify no live install reads them before moving\n> - **Double-nested wiki**: live layer is `03\\wiki\\wiki\\` \u2014 pick a vault root deliberately (open `03\\wiki\\` or flatten one level)\n>\n> Recommendations only \u2014 nothing moved or deleted yet."
+  },
+  {
+   "id": "cleanup-audit-file",
+   "type": "file",
+   "x": 740,
+   "y": 600,
+   "width": 640,
+   "height": 120,
+   "file": "wiki/meta/pollution-audit-2026-07-17.md"
+  }
+ ],
+ "edges": [
+  {
+   "id": "edge-stack-to-offer",
+   "fromNode": "voice-mermaid",
+   "fromSide": "right",
+   "toNode": "offer-tier1",
+   "toSide": "left",
+   "label": "packaged as"
+  },
+  {
+   "id": "edge-logic-to-tier1",
+   "fromNode": "offer-lean-logic",
+   "fromSide": "top",
+   "toNode": "offer-tier1",
+   "toSide": "bottom",
+   "label": "Structure 1 produced"
+  },
+  {
+   "id": "edge-conflict-to-canon",
+   "fromNode": "voice-conflict",
+   "fromSide": "right",
+   "toNode": "offer-canon",
+   "toSide": "left",
+   "label": "vs Trillet canon"
+  },
+  {
+   "id": "edge-tier1-to-pipeline",
+   "fromNode": "offer-tier1",
+   "fromSide": "bottom",
+   "toNode": "pipeline-header",
+   "toSide": "top",
+   "label": "full write-ups"
+  },
+  {
+   "id": "edge-callout-to-audit",
+   "fromNode": "cleanup-callout",
+   "fromSide": "bottom",
+   "toNode": "cleanup-audit-file",
+   "toSide": "top",
+   "label": "full audit"
+  }
+ ]
+}
