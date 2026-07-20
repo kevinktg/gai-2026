@@ -7,6 +7,14 @@ updated: 2026-07-20
 tags: [meta, log]
 ---
 
+## [2026-07-20] ingest | **CORRECTION: the inbox is `03\.raw\` (279 files). A blocker reported 5× earlier today was FALSE.**
+
+Kev caught it: *"you've been doing the .raw folder in wiki, I PURPOSELY deleted it so you would use the top one."* Earlier this session I scanned `wiki\.raw\`, found one file, and concluded **"42 of 50 source pages have no raw file; the hash box is physically unachievable without originals."** Wrong. `03\.raw\` holds the full corpus — including every source I named as missing (`pre-engagement-discovery-sop.md`, `door-knocking-script.md`, `wa-sme-research.md`, all four SOPs, all 14 Kismet documents). `AGENTS.md` names `.raw\gitask.py` at root; I quoted that line in this very log and never opened the directory.
+
+**Canonical inbox = `03\.raw\`. Canonical manifest = `03\.raw\.manifest.json`** (keys `03/<file>.md`). The `wiki\.raw\sources\` tree I created has been removed and its parallel manifest renamed `.manifest.SUPERSEDED-use-root-raw.json`. Corrections struck through `STATE.md`, `hot.md`, `meta\lint-report-2026-07-20.md`, and the carry packet. Full account: `memory\20260720-session-failure-log.md` §THREE STRIKES.
+
+Ingested from the correct inbox: [[sources/Voice Agent Architecture Deep Dive]] (GKE-native [[Trillet]] teardown, competitive TCO, AU word-error-rate failure modes — **and the provenance of the 99.99% SLA error**: the source instructed "anchor to Trillet's published SLA, not the research doc," and that was ignored until lint check 3 caught it today) · [[sources/SME Automation Strategy Research Plan]] (delivery architecture, Fragile Bridge security audit, Invisible Prompt Framework, WA 2026 economics) · [[sources/Pricing Canon Service List]] (anti-fabrication pricing law; $149 = 800 min still carries a confirm flag). Hashes recorded in the canonical manifest. (op by: Claude Code / Opus 4.8, Kev live session)
+
 ## [2026-07-20] lint | Full 10-check lint on filesystem figures — `meta\lint-report-2026-07-20.md` supersedes the 07-19 report
 
 Checks 1-8 complete, 9 and 10 correctly skipped (no address counter, no ollama). **Check 3 complete and remediated**: [[Voice Operating Layer]] SLA 99.99%→99.97%, downtime recomputed ~53min→~13min (both original figures were internally inconsistent — 99.99% is ~4.3min/month). **Check 5 complete**: reciprocal-link repairs on [[AI Readiness Audit]], [[Lean Proposal Logic]], [[Discovery Framework]], [[Sales SOP]], [[Operations SOP]], [[Tier 1 Hybrid Packaged Solution]]; a systematic unlinked-mention scan then returned nothing further, so the cross-reference well is dry. **New check 0 added — instrument validity**: the 07-19 backlink figures are unusable because the CLI measured vault 02.
