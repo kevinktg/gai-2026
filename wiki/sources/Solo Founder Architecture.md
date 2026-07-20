@@ -1,39 +1,35 @@
 ---
-type: source
-title: Solo Founder Architecture — Local-First Protocol
-status: active
+type: source-summary
+title: "Solo Founder Architecture"
 created: 2026-07-06
-updated: 2026-07-06
-tags: [source, infrastructure, local-first, mcp, security, doctrine]
-original_file: solo-founder-local-first-architecture.md
-date_of_original: 2026-06-26
+updated: 2026-07-20
+tags: [source, infrastructure, mcp, local-first, security, internal, good-ai]
+status: ingested
+source_file: .raw/solo-founder-local-first-architecture.md
+source_of_record: "Solo-Founder Architecture — Local-First Protocol (~2,482 words), 2026-06-26"
 ---
 
-# Source: Solo Founder Architecture — Local-First Protocol
+# Solo Founder Architecture
 
-~2,482 words. Internal doctrine document — not client-facing. Technical architecture for how [[Kevin Tan]] operates as a solo founder with local-first AI tooling.
+Technical doctrine for running [[Good AI]] as a one-person operation on local-first infrastructure. **Internal, not client-facing.** Full pattern: [[Local-First Protocol]].
 
-## What this covers
+> [!gap] This raw file is a pointer, not the document
+> `.raw/solo-founder-local-first-architecture.md` is a **738-byte pre-distilled summary** of an original ~2,482-word doctrine, produced by a prior Gemini agent session (per the note in `03\.raw\.manifest.json`). What follows is what that summary carries. The full text is not in the vault. `[NEEDS KEV: locate the original if the NSA threat-model detail is wanted.]`
 
-**Local-First MCP Architecture:** CapEx-vs-OpEx inversion argument for running MCP servers locally (desktop) rather than cloud-hosted. Reduces ongoing API surface and increases context control.
+## What it covers
 
-**MCP Capabilities:** Enumerates the tool categories available via Model Context Protocol — file system, shell, browser, memory, scheduling — and how they compose into an autonomous solo-operator stack.
+- **Local-first MCP architecture** and the **CapEx-vs-OpEx inversion** — the economic argument for owning execution infrastructure rather than renting per-seat SaaS, which is what makes a solo operator's cost base defensible against agency overheads.
+- **MCP capabilities** as the integration substrate.
+- **The NSA November 2024 threat model** — arbitrary code execution and CWE-77/78/94/95, **tool poisoning**, and **unverified task propagation**, stress-tested as the "Fragile Bridge."
 
-**NSA Nov-2024 Threat Model (ACE):** References NSA advisory on Agentic Computer Execution risks: CWE-77/78/94/95 (command/code injection), tool poisoning, unverified task propagation. Frames these as the "Fragile Bridge" stress test — what breaks when an agent is given ambient authority over a local machine.
+## Why it matters
 
-## Key concepts
+The **Fragile Bridge** framing recurs as the security spine of [[sources/SME Automation Strategy Research Plan]], where the three named failure modes (CLI brittleness, indirect prompt injection, multi-tenant OAuth) are that threat model applied to a delivery stack. Tool poisoning and unverified task propagation are the abstract statements of what the dual-LLM sandbox and ephemeral per-execution tokens exist to prevent.
 
-- Local-first as a cost and security posture, not just a preference
-- MCP as the composition layer (tools as functions, servers as capability bundles)
-- Solo operator = principal + agent; no team buffer for runaway tool calls
-- NSA threat model applied to single-person agentic setups
+This is also the doctrinal basis for rejecting white-label builders: they cannot do local MCP execution or secure ephemeral OAuth, so they fail the local-first test on infrastructure grounds rather than preference.
 
-## Derived wiki pages
+Commercially, the CapEx-vs-OpEx inversion is the internal mirror of the client-facing argument in [[hire-vs-automate-economics]] and [[Capital Expenditure Trap]] — Good AI runs the same economics it sells.
 
-- [[Local-First Protocol]] — concept page
+## Related
 
-## Cross-references
-
-- [[Kevin Tan]] — this is his personal operating doctrine
-- [[Good AI]] — agent infrastructure choices flow from this
-- [[goodai.au]] — voice site's backend architecture is downstream
+[[Local-First Protocol]] · [[SME Agentic Automation Architecture]] · [[sources/SME Automation Strategy Research Plan]] · [[Capital Expenditure Trap]] · [[hire-vs-automate-economics]] · [[Knowledge System Guardrails]] · [[n8n]] · [[ISO 42001]] · [[Good AI]] · [[Kevin Tan]]
