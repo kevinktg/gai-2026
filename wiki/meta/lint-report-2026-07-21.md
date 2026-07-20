@@ -69,16 +69,8 @@ Not exhaustively scanned this pass (needs per-entity mention sweep). Deferred �
 ## Stale Claims (RESOLVED)
 - Voice Operating Layer SLA: **fixed**. `concepts/Voice Operating Layer.md:40` reads 99.97% (canonical), with correction callouts at :43/:45/:47. `entities/Trillet.md:72` holds 99.97% canonical. Every remaining `99.99` in content sits inside a correction/contradiction callout. Only cleanup: `hot.md:58` still lists it as an owed check — remove that line.
 
-## Empty Sections (21 — 7 real, 14 templates)
-Real (canon pages with a heading and no body):
-- `sources/Company One Pager.md` :: `## Pricing (from [[Company Canon 2026-06]])`
-- `sources/Good AI SEA Business Plan Redraft.md` :: `## Canonical facts established`
-- `sources/Marketing SOP.md` / `Operations SOP.md` / `Sales SOP.md` :: `## Key facts`
-- `concepts/Diagnostic Discovery.md` :: `## Components`
-- `gitask.md` :: `## 📖 Command Reference`
-- `tasks/T-002.md` :: `## Execution Plan` · `tasks/T-004.md` :: trailing status heading
-
-By-design: all of `_templates/*` (company-doc, decision, monetization-idea, stakeholder) — templates are supposed to have empty headings.
+## Empty Sections (0 — first scan's 21 were all false positives)
+Corrected. The naive detector flagged any heading whose next non-blank line was another heading — which wrongly caught H2 containers (`## Pricing` → `### Productised builds` … with full tables) and templates. Re-run with proper nesting logic (a heading is empty only if there is no body text AND no deeper child heading before the next same-or-higher heading): **0 true empty sections.** `Company One Pager ## Pricing`, the SOP `## Key facts`, `Diagnostic Discovery ## Components` all have content under child headings or bullets. Lesson recorded in Root Causes.
 
 ## Filename Uniqueness (8 violations)
 Same stem in two folders — a pathless `[[link]]` cannot resolve deterministically:
