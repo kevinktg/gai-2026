@@ -44,3 +44,8 @@ The model breaks down when:
 - [[Diagnostic Discovery]] — the tool used to generate application-ready clients
 - [[Lead Engine]] — Good AI's own direct channel (alternative to B2B hub model)
 - [[Discovery Framework]] — methodological basis for the transformation process
+
+## Feasibility basis
+
+[[sources/Kismet Feasibility Report Apr2026]] is the worked scoring of this model against a real partner: client access 9/10, trust authority 9/10, implementation partnership 10/10 — against diagnostic capability 4/10. It also carries the honest failure lesson: the partner's implementation-dependency risk was identified as High and its mitigation never executed. Any future hub partner should be scored the same way **and the mitigation signed before delivery**.
+

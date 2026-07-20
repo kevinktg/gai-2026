@@ -114,6 +114,9 @@ Master catalog. Updated on every ingest. **203 markdown pages on disk** (filesys
 
 **2026-07-20 re-ingest (9 sources — the 2026-07-19 "gated" batch, re-done after the gate was found invalid):**
 
+*Methodology provenance:*
+- [[sources/Kismet Feasibility Report Apr2026]] — where [[AI Readiness Audit]] was actually designed. Four-dimension readiness framework, $5K-$10K assessment tier, cost-of-failure framing — all specified as "Option B" for a channel that then died. **The method outlived the partner.** Also carries the risk register whose High-severity implementation-dependency mitigation was never executed, which is why [[sources/Engagement Terms]] exists
+
 *Market + finance canon re-ingested — both carry the same structural defect:*
 - [[sources/Good AI Market Analysis Apr2026]] — 64% AU SMB adoption vs 5% genuinely AI-enabled vs 95% zero-ROI; **the 59% using AI and getting nothing are the addressable market**. Full Perth competitor table (10 named), 4 personas, Canva-as-component analysis. §7 revenue waterfall is **void — built on the dead Kismet channel**
 - [[sources/Launch Financial Statements]] — Y1 Conservative $108.8K / Likely $271.8K / Optimistic $511K; GM by line (Voice Basic 46.3% ← sits on the Trillet $0.12/min floor); startup cost revised to $2.6-4.6K. **All projections include Kismet contribution and must be re-based direct-only.** LTV:CAC 6-10× here vs 12-20× in the investor pitch — unresolved

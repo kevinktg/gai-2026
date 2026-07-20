@@ -41,3 +41,8 @@ Ledger, net: office space (KFG) vs full system build + 3 months operation + $10,
 - [[Kismet]] · [[Shane Hewson]] · [[Kevin Tan]] · [[Good AI]] · [[Trillet]]
 - Delivery record: [[Kismet Phase 3 Stack Integration]] · [[Kismet Strategic Analysis Apr2026]] · [[Kismet 3CX Google Workspace Research]]
 - Possible new pitch (unconfirmed): [[sources/Lean Proposal Logic (Ideate 63-73)]] — see ambiguity flag on [[Kismet]]
+
+## Origin of the partnership — and of the audit method
+
+[[sources/Kismet Feasibility Report Apr2026]] scored this partnership 6/10 overall before it began, marking Kismet's **diagnostic capability 4/10** and **knowledge-infrastructure expertise 3/10** — the capability gaps Good AI was to fill. It also flagged **implementation dependency as High severity**, with mitigation *'SLA, handoff protocol, right to audit.'* That mitigation was never executed; the engagement ended \ unpaid with no signed contract. [[sources/Engagement Terms]] exists because of it.
+

@@ -150,6 +150,16 @@
       "pages_updated": [
         "wiki/sources/Launch Financial Statements.md"
       ]
+    },
+    "03/kismet-feasibility-report-apr2026.md": {
+      "hash": "ea36de0a88dca7d837c983c1f88fe30d",
+      "ingested_at": "2026-07-20",
+      "batch": "reingest-2026-07-20",
+      "status": "reingested-2026-07-20",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/Kismet Feasibility Report Apr2026.md"
+      ]
     }
   },
   "missing": {

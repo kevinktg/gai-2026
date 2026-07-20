@@ -42,3 +42,8 @@ The workshop in [[sources/NotebookLM Workshop One-Pager]] credits its $2,400 fee
 
 This is the productised short form. The 5-day consultative long form is [[sources/Business Process Discovery Framework]] — same diagnostic instinct, same 'recommend what's right, not what bills' rule, different price point. See [[Workshop Wedge Offer Ladder]].
 
+
+## Provenance
+
+The four-dimension readiness framework (data, workflow, team, governance), the \-\ assessment tier, and the diagnostic-before-implementation sequencing were specified in [[sources/Kismet Feasibility Report Apr2026]] as 'Option B' — designed for a channel partnership that then collapsed. **The methodology outlived its distribution partner**, which is why it survives as a direct offer.
+
