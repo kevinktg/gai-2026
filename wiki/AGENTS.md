@@ -1,3 +1,12 @@
+---
+type: meta
+title: "AGENTS — Wiki Schema Authority"
+status: active
+created: 2026-07-05
+updated: 2026-07-21
+tags: [meta, agents, schema, authority]
+---
+
 # LLM Wiki — agent instructions (Good AI Australia canon)
 
 Vault: **the folder containing this file** — currently at `Documents/03/wiki` (never hardcode the path, always resolve relative to this file). Flattened 2026-07-19: the knowledge layer lives directly in this folder (no nested `wiki/` subfolder). If you find a sibling folder that also looks like a vault, the real one is the one with `purpose.md` + `index.md`.
