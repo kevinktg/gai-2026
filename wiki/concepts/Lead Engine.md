@@ -54,6 +54,9 @@ High. Without a functioning lead engine, the Y1 financial projections in [[Finan
 - [[Good AI]] — parent entity
 - [[Shopify]] — primary storefront component
 - [[Upwork]] — P5 inbound lever
+- [[ASAP Money Playbook Jun2026]] / [[Cash-Bridge Playbook]] — the temporary hustle stopgap this durable engine is meant to retire
+- [[Client-Facing Assets]] — services sheet foregrounds the Lead Engine alongside builds + fractional
+- [[Simplescraper]] — candidate data-ingress edge for lead extraction feeding [[n8n]]
 
 ## What it replaces
 
