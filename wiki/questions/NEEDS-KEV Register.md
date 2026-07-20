@@ -34,6 +34,12 @@ A:
 **New brand ingest** — old brand THROWN 2026-07-19 (processed ✅: [[Brand Canon Decision]] superseded, brand pages stale-flagged, [[Design System Gap]] filed). Drop the recreated brand assets/tokens + the open-design audit results into `.raw\` so the new canon can be ingested and a design system installed.
 A:
 
+**Cash-bridge sanction (ingested 2026-07-20).** [[ASAP Money Playbook Jun2026]] contradicts [[Company Canon 2026-06]] (door-knock/walk-in GTM, voice-as-flagship, $1.5K/$3.5K/$5K tiers). Sanction it as an explicit, time-boxed [[Cash-Bridge Playbook]], or retire it? Quarantined as tactics-only until answered.
+A:
+
+**Client-Facing Assets open slots (ingested 2026-07-20).** [[Client-Facing Assets]] + [[Company One Pager]] still carry `[NEEDS KEV]` on the published contact/demo line and the vision clause. Confirm to clear the publication gate.
+A:
+
 ## Data gaps
 
 **R-K1** — Application-Ready Client exact acceptance criteria (Kismet).
