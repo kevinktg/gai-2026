@@ -36,3 +36,4 @@ Government agencies, listed entities, and organisations above certain thresholds
 - [[Three-Tier Trust Framework]] — the voluntary framework that replaces mandatory PRIS compliance posture
 - [[sources/Good AI Market Strategy Refinement]] — primary source (confidence 10/10, WA Govt publications)
 - [[Good AI]] — the company whose services are within scope of this clarification
+- [[PRIS Act Scope Decision]] — the locked decision this correction established
