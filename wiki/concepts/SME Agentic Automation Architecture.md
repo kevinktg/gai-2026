@@ -100,3 +100,8 @@ The recommended UX ("speak it / click one button, we did the rest") aligns with 
 
 The security posture in this architecture descends from [[sources/Solo Founder Architecture]] — local-first MCP execution and the NSA Nov-2024 threat model (tool poisoning, unverified task propagation, the 'Fragile Bridge'). [[sources/SME Automation Strategy Research Plan]] is where that threat model becomes three concrete failure modes with fixes.
 
+## Client-facing form + independent corroboration
+
+- [[Client Onboarding AI Roadmap]] is the client-facing statement of this same architecture — its [[Metacognitive Friction]] (depth-4 cap) is the client-visible form of the deterministic circuit breaker above, and its [[90-Day Enterprise Migration Path]] operationalises the governance posture.
+- [[AI Workflow Platform Analysis]] independently validates the design: it names [[n8n]] as the default orchestration layer and repeats the exact "never trust n8n's credential store" warning — the [[Layered Stack Architecture]] (orchestration ≠ reasoning) that this stack already embodies, and whose inverse is [[Platform Mismatch]].
+
