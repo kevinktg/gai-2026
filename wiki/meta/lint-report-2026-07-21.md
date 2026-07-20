@@ -43,14 +43,13 @@ All counts filesystem-derived (Read/Glob/Grep). `obsidian backlinks` NOT used �
 2. **`(Source)` suffix pages get self-linked** → `AIANT Framework.md` pointed its own Sources bullet at `[[AIANT Framework]]` (itself) instead of `[[AIANT Framework (Source)]]`, orphaning the real source. Process fix: ingest must verify a source-page link resolves to the source file, not the concept.
 3. **Reciprocal-link debt** (known, 07-20) is the same class as orphans — outbound links written, inbound never drawn. This is the recurring disease the failure logs name; orphan count is its lint signature.
 
-## Orphan Pages (14 — 4 real, 10 by-design)
-Real content orphans (no inbound links, filesystem-counted):
-- [[PRIS Act Scope Decision]] — decision page, nothing links in. Link from [[Voice Offer]] / [[Company Canon 2026-06]].
-- [[AIANT Framework (Source)]] — source page orphaned; [[AIANT Framework]] concept should cite it.
-- [[Door Knocking Script]] — source; link from [[Cash-Bridge Playbook]] / [[sources/ASAP Money Playbook Jun2026]] (GTM tactics).
-- `intel/lab/ai-crutch-implementations` — lab quarantine; orphan acceptable (exploratory).
+## Orphan Pages (14 → 11 after fixes; 0 actionable content orphans)
+3 real content orphans FIXED this run (verified by re-count, inbound now ≥1):
+- [[AIANT Framework (Source)]] — was orphaned by a self-link bug: `concepts/AIANT Framework.md:57` linked `[[AIANT Framework]]` (itself). Corrected to `[[AIANT Framework (Source)]]`.
+- [[Door Knocking Script]] — wired into `concepts/Door Knocking and Area Movement System.md` under a new `## Sources`.
+- [[PRIS Act Scope Decision]] — wired into `concepts/PRIS Act Scope Correction.md` Connections.
 
-By-design (gitask machinery + infra — not defects): `wiki/CLAUDE.md`, `wiki/purpose.md`, `wiki/gitask.md`, `tasks/T-003`, `tasks/T-004`, `tasks/T-005`, `tasks/commits/*` (2), `tasks/handoffs/*` (2).
+Remaining 11 orphans all by-design (not defects): `wiki/CLAUDE.md`, `wiki/purpose.md`, `wiki/gitask.md`, `intel/lab/ai-crutch-implementations` (quarantine), `tasks/T-003/T-004/T-005`, `tasks/commits/*` (2), `tasks/handoffs/*` (2).
 
 ## Dead Links (0 real)
 No dead links in content pages. The two hits — `[[links]]` (`hot.md`), `[[wikilinks]]` (`_templates/`) — are template/prose placeholders, not real targets. The 51 "dead links" a naive scan reports are all example links quoted inside old lint reports and `log.md`.
