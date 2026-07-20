@@ -2,7 +2,8 @@
 title: Source — Good AI Investor Pitch (April 2026)
 type: source-summary
 tags: [source, pitch, investor, market-sizing, financials, tam-sam-som]
-sources: ["[[sources/pitches/GoodAI-Funding-Pitch-Apr2026]]"]
+sources: ["[[sources/Good AI Market Analysis Apr2026]]", "[[sources/Kismet Feasibility Report Apr2026]]"]
+source_file: .raw/goodai-funding-pitch-apr2026.md
 created: 2026-07-07
 last_updated: 2026-07-07
 status: draft
