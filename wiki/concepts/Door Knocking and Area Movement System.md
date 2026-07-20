@@ -14,6 +14,9 @@ Kismet's Phase 3 field-ops build: a phone-first, no-custom-app system for planni
 ## Why it matters
 The concrete use case the entire Kismet stack ([[n8n]]/[[Notion]]/[[JustCall]]) exists to serve. Reusable pattern for field-sales automation.
 
+## Sources
+- [[Door Knocking Script]] — the field script asset for this system (stub; original PDF not in `.raw/`, engagement dead per [[Kismet Channel Removal Decision]])
+
 ## Related
 - [[Kismet Phase 3 Stack Integration]]
 - [[ASAP Money Playbook Jun2026]] / [[Cash-Bridge Playbook]] — the asymmetry: door-knocking is a *delivered capability* here but a *rejected GTM* for Good AI itself
