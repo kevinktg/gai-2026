@@ -2,11 +2,11 @@
 type: meta
 title: "Dashboard"
 created: 2026-07-05
-updated: 2026-07-20
-lint_run: 15
+updated: 2026-07-21
+lint_run: 16
 lint_errors: 0
-lint_warnings: 29
-lint_open_actions: 5
+lint_warnings: 15
+lint_open_actions: 3
 status: active
 tags: [meta, dashboard]
 ---
