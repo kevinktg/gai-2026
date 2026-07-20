@@ -13,3 +13,4 @@ Database + UI layer ("operational cockpit") and single source of truth for the [
 
 ## Related
 - [[Kismet Phase 3 Stack Integration]] · [[n8n]] · [[Kismet Compliance Training Mar2026]]
+- [[Website Discovery Questionnaire Framework]] — proposes wiring discovery-form submissions into Notion project templates + auto PM-task creation
