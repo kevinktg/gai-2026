@@ -16,3 +16,8 @@ Candidate public, productised Good AI offer alongside the full [[Discovery Frame
 
 ## Related
 - [[Kismet Agentic Enterprise Validation May2026]] · [[Diagnostic Discovery]] · [[Shadow AI Footprint]]
+
+## Methodological ancestor
+
+The red/amber/green scored assessment descends from the Phase-C scoring matrix in [[sources/Business Process Discovery Framework]] (v1.0, May 2026), which scores each process for automation readiness before any recommendation is made. Same discipline, faster delivery.
+

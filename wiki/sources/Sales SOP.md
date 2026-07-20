@@ -53,3 +53,8 @@ Last updated: 2026-06-26
 - [[Build Offers]] — primary close target
 - [[Voice Offer]] — secondary close target
 - [[Kismet]] — dead channel; firewall rule applies
+
+## Domain status
+
+[[sources/Company Build Status by Domain]] scores Sales **◔ partial — 'no current playbook; Kismet was the channel — now dead.'** This is the worst-hit domain in the register, because the playbook *was* the channel. [[Lead Engine]] is the replacement architecture; no operational sales process has yet been written against it.
+

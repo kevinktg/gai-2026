@@ -20,3 +20,8 @@ Makes boss-training a contractual gate, not a hope. Works with the [[40-40-20 Pa
 
 ## Related
 [[sources/Engagement Terms]] · [[40-40-20 Payment Structure]] · [[Delivery on Payment]] · [[Scope Discipline]] · [[Good AI]]
+
+## Where it bites operationally
+
+[[sources/Operations SOP]]'s **30-day check-in** is not merely a retention touch — under this clause it is the moment the engagement is deemed complete as delivered if the nominated decision-maker has not attended training. The ops calendar and the contract clock are the same clock.
+

@@ -22,3 +22,8 @@ Targets the [[Allied Health SMB Vertical]]. See worked audit in [[sources/Demo A
 
 ## Related
 [[sources/NotebookLM Workshop One-Pager]] · [[AI Knowledge-Ops Day]] · [[AI Readiness Audit]] · [[Allied Health SMB Vertical]] · [[Good AI]]
+
+## The long form at the top
+
+Above the productised rungs sits the 5-day consultative engagement defined in [[sources/Business Process Discovery Framework]] — same diagnostic instinct as [[AI Readiness Audit]] and [[Diagnostic Discovery]], different depth and price point. Three survivors of different contexts rather than three deliberately designed tiers.
+

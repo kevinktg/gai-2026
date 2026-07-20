@@ -55,3 +55,8 @@ Brutalist direct-mail. Stamp shadows (4px offset). High-contrast coloured cards 
 - [[goodai-brand-system]] — brutalist v2 HTML doc summary
 - [[prd-goodai-voice-site-polish]] — palette conflict detail
 - [[goodai.au]] — main brand application point
+
+## Domain status
+
+[[sources/Company Build Status by Domain]] scores Brand & voice **✅ canon on voice, ◔ partial on design** — 'no formal design-system doc'. See [[Design System Gap]]; filling it is tier-2 in that register's extraction order.
+

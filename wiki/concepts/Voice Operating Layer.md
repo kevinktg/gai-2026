@@ -87,3 +87,8 @@ Trillet's advantage: GKE self-hosted → no upstream markup on STT/TTS/telephony
 - [[Voice Offer]] — the product powered by this layer
 - [[SME Agentic Automation Architecture]] — the broader automation delivery layer (voice = intake)
 - [[sources/Voice Agent Architecture Deep Dive]] — source research
+
+## Operational counterpart
+
+[[sources/Operations SOP]] is where this stack meets delivery: 48-hour deployment SLA, <60 minutes combined founder + deploy time, P1/P2/P3 support tiers, [[Trillet]] consulted on technical incidents. The degradation hierarchy described here (full AI → human queue via CTI → IVR/PBX failover → voicemail) is what the SOP's incident response assumes.
+

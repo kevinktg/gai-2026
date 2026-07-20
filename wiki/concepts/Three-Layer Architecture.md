@@ -16,3 +16,8 @@ Reusable delivery blueprint. Note: the workshop framed the integration layer as 
 
 ## Related
 - [[Kismet Strategy Workshop May2026]] · [[Capital Expenditure Trap]] · [[SME Agentic Automation Architecture]]
+
+## Operator-side doctrine
+
+[[sources/Solo Founder Architecture]] argues the local-first case for the execution layer: own the infrastructure rather than rent per-seat SaaS (the CapEx-vs-OpEx inversion), and treat the LLM↔system bridge as the security boundary — NSA Nov-2024 threat model, tool poisoning, unverified task propagation.
+

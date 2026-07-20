@@ -64,3 +64,8 @@ P-tier definitions not specified in source — `[NEEDS KEV]` define P1/P2/P3 sev
 - [[Voice Operating Layer]] — technical stack being operated
 - [[Kevin Tan]] — sole operator (R+A on all ops)
 - [[Marketing SOP]] — parallel track (retention marketing feeds into 30-day check-in loop)
+
+## Domain status
+
+[[sources/Company Build Status by Domain]] scores Operations **◐ STALE** — built ~May on the 7-tier/Kismet model, needs refresh to canon. Tier-1 in that register's extraction order alongside Marketing. Note the register also flags itself as possibly lagging: files written after 2026-06-15 may already be canon-grade, so verify per file rather than treating the whole domain as stale.
+

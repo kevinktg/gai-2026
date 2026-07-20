@@ -48,3 +48,8 @@ If 0 discovery calls by Week 4: retarget + free-build-for-testimonial + 10 direc
 - [[Company Canon 2026-06]] — positioning source of truth
 - [[Voice Offer]] — primary offer being marketed
 - [[Build Offers]] — secondary offer being marketed
+
+## Domain status
+
+[[sources/Company Build Status by Domain]] (2026-06-15) scores Marketing **◐ STALE** — *'raw material yes; no clean refreshed run; SEA-launch on old model.'* The staleness is not neglect: this SOP was built on the 7-tier/Kismet model, and [[Kismet Channel Removal Decision]] removed the channel underneath it. Refresh is tier-1 in that register's extraction order.
+
