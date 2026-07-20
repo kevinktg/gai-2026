@@ -55,4 +55,4 @@ The readable in-scope pool is now **genuinely exhausted** (18 total: 13 prior + 
 
 ## Owed
 
-`STATE.md` refresh (still cites the invalid CLI gate + resolved hook blocker) · lint naming/style, Dataview dashboard, canvas map · lint check on `concepts\Voice Operating Layer.md` (99.99% vs canonical 99.97%).
+`STATE.md` refresh (still cites the invalid CLI gate + resolved hook blocker). Lint 2026-07-21 ([[lint-report-2026-07-21]]): checks 1-8 + naming + style done, dashboard refreshed, canvas present, 9/10 skipped by detection. Voice Operating Layer SLA claim RESOLVED (99.97% canonical). Open for Kev: 8 dupe filenames, 7 empty canon sections, 4 orphans.
