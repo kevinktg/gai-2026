@@ -1,12 +1,11 @@
 {
- "pages": 181,
+ "pages": 198,
  "orphans": [
   "CLAUDE.md",
   "intel\\lab\\ai-crutch-implementations.md",
   "meta\\lint-report-2026-07-07-run2.md",
   "meta\\lint-report-2026-07-07.md",
   "meta\\lint-report-2026-07-16.md",
-  "meta\\lint-report-2026-07-19.md",
   "meta\\pollution-audit-2026-07-17.md",
   "sources\\Door Knocking Script.md",
   "tasks\\commits\\commit_20260705_190410.md",
@@ -16,9 +15,10 @@
  ],
  "dead": {
   "Note Name": 2,
+  "links": 1,
   "X": 7,
   "...": 7,
-  "ai-talent-deficit-australia": 5,
+  "ai-talent-deficit-australia": 4,
   "page": 1,
   "launch-financial-statements": 2,
   "goodai": 5,
@@ -30,32 +30,32 @@
   "battlecard": 2,
   "launch-direction": 4,
   "[[goodai-sea-businessplan-redraft-2026-05-25": 1,
-  "[company-canon-2026-06": 4,
-  "pricing-canon": 2,
-  "stale-audit": 2,
+  "[company-canon-2026-06": 2,
+  "pricing-canon": 1,
+  "stale-audit": 1,
   "_index": 4,
   "business-pulse": 1,
   "goal-tracking": 2,
-  "memory": 2,
+  "memory": 1,
   "company-build-status-by-domain": 2,
-  "company-canon-2026-06": 3,
-  "[[launch-direction": 2,
-  "[financials-2026": 2,
-  "service-list": 2,
+  "company-canon-2026-06": 2,
+  "[[launch-direction": 1,
+  "[financials-2026": 1,
+  "service-list": 1,
   "Kismet Finance": 3,
   "kismet-finance": 2,
-  "automations-over-ai": 4,
+  "automations-over-ai": 3,
   "business-process-discovery": 1,
   "client-onboarding-sop": 1,
   "goodai-funding-pitch-apr2026": 1,
-  "Kismet-Sales-Feasibility-Report-Apr2026": 2,
+  "Kismet-Sales-Feasibility-Report-Apr2026": 1,
   "australia-ai-talent-gap-research": 5,
   "goodai-market-analysis-apr2026": 3,
   "kevin-tan": 4,
   "trillet-ai": 2,
-  "good-ai": 4,
-  "wa-sme-research": 2,
-  "[australia-ai-talent-gap-research-md": 2,
+  "good-ai": 3,
+  "wa-sme-research": 1,
+  "[australia-ai-talent-gap-research-md": 1,
   "goodai-sea-businessplan-redraft-2026-05-25": 3,
   "\u2026": 4,
   "_drive-2026-06-08-ingest-queue": 1,
@@ -63,9 +63,7 @@
   ")\n6. Confirm G.U.A.R.D.I.A.N.S. schema definition (locate in Kismet docs)\n\n**Automated next run:**\n- Fix index.md path-style links in batch summary sections (safe auto-fix: format only)\n- Add `[[Pre-Engagement Discovery SOP": 1,
   "PageName": 1,
   "Questions": 1,
-  "[[Good AI SEA Business Plan Redraft": 1,
-  "GoodAI-Funding-Pitch-Apr2026": 1,
-  "GoodAI-Market-Analysis-Pitch-Apr2026": 1
+  "link": 1
  },
  "fmgap": {
   "AGENTS.md": [
@@ -216,9 +214,6 @@
   ],
   "sources\\Good AI SEA Business Plan Redraft.md": [
    "Canonical facts established"
-  ],
-  "sources\\Kismet Feasibility Report Apr2026.md": [
-   "3. Adaptation Options"
   ],
   "sources\\Marketing SOP.md": [
    "Key facts"

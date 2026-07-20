@@ -291,5 +291,40 @@
       "sources/research/AI Integration: Uncovering Client Readiness",
       "sources/strategy/Grant Research and Automation Strategy"
     ]
+  },
+  "off_domain_register": {
+    "decision": "OFF-DOMAIN — belongs in 02\\08-Model-Handbook-2026 (Kev, 2026-07-20: \"they shouldnt be in here its not work\")",
+    "measured": "143 inbound edges to these pages; 125 cluster-internal, 18 to business canon = 87.4% self-referential",
+    "do_not": "Do NOT manufacture links to raise their crosslink count. 0-inbound here is a scope signal, not a defect.",
+    "keep_in_03": [
+      "AIANT Framework",
+      "Capability-Constraint Marketing Gap",
+      "Fabrication Threshold",
+      "The Transparency Logic",
+      "Honest Partial Answer Protocol",
+      "Efficiency Collapse",
+      "Fabrication Cost Ledger",
+      "XML Tag Authority"
+    ],
+    "migrate": [
+      "Stealth Diagnostic",
+      "Impossible Task Probe",
+      "Model MBTI Typing",
+      "Keyword Weight Hierarchy",
+      "Positional Attention Zones",
+      "Reasoning Bands",
+      "Narrative Simulation",
+      "Context Shearing",
+      "Technique Honesty Table",
+      "Technique Treatment Protocol",
+      "Harm Condition Model",
+      "Efficiency Override",
+      "AIANT Framework (Source)",
+      "The MBTI Test",
+      "The Pique Test",
+      "The Technique Honesty Test",
+      "The Fabrication Curve"
+    ],
+    "status": "AWAITING KEV: migrate to 02, or delete from 03. Flagged only — nothing moved."
   }
 }
