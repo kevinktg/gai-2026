@@ -38,3 +38,5 @@ Last updated: inferred 2026-06-26 (companion SOP set)
 - [[Sales SOP]] — downstream sales motion
 - [[Marketing SOP]] — upstream lead generation
 - [[Operations SOP]] — final downstream delivery
+- [[Website Discovery Questionnaire Framework]] — the web-build intake instrument this SOP would gate
+- [[Client Onboarding AI Roadmap]] — the post-sale onboarding this qualification precedes
