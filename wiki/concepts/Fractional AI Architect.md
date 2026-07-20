@@ -50,3 +50,4 @@ The Fractional AI Architect role is distinct from the one-off [[Build Offers]] �
 - [[Company Build Status by Domain]] — offer stack status
 - [[Build Offers]] — precursor engagement type
 - [[Good AI]] — parent entity
+- [[Client-Facing Assets]] — the services sheet foregrounds this retainer as one of the two lead offers (price still `[NEEDS KEV]`)
