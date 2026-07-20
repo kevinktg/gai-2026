@@ -2,11 +2,11 @@
 type: meta
 title: "Dashboard"
 created: 2026-07-05
-updated: 2026-07-06
-lint_run: 14
-lint_errors: 53
-lint_warnings: 8
-lint_open_actions: 16
+updated: 2026-07-20
+lint_run: 15
+lint_errors: 0
+lint_warnings: 29
+lint_open_actions: 5
 status: active
 tags: [meta, dashboard]
 ---
@@ -95,3 +95,4 @@ LIST FROM "wiki" WHERE length(file.inlinks) = 0 AND file.name != "index" AND fil
 ```dataview
 TABLE run, status, updated FROM "wiki/meta" WHERE contains(title, "Lint Report") SORT updated DESC
 ```
+
