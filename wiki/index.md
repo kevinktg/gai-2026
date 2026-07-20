@@ -114,6 +114,11 @@ Master catalog. Updated on every ingest. **203 markdown pages on disk** (filesys
 
 **2026-07-20 re-ingest (9 sources — the 2026-07-19 "gated" batch, re-done after the gate was found invalid):**
 
+*Market evidence + methodology IP re-ingested from `03\.raw\`:*
+- [[sources/Australia AI Talent Gap Research]] — the macro evidence base: 95% zero-ROI on genAI (MIT NANDA), >1M tech-worker shortfall by 2030, "Business Analyst translator" as the scarce role. **The report's own fix is the enterprise playbook SMEs can't run — which is the wedge.** Secondary-attribution flag on the stats
+- [[sources/Business Process Discovery Framework]] — v1.0 May 2026 methodology IP; 5-day four-phase engagement → Process Audit Report; core rule "recommend what's right, not what bills"
+- [[sources/Solo Founder Architecture]] — local-first MCP doctrine, CapEx-vs-OpEx inversion, NSA Nov-2024 threat model / "Fragile Bridge"; internal only
+
 *Delivery + pricing canon re-ingested from `03\.raw\` (the canonical inbox):*
 - [[sources/Voice Agent Architecture Deep Dive]] — [[Trillet]]/Zerodue teardown; GKE-native stack, Crews multi-agent, $0.12/min, competitive TCO table. **Traces the origin of the wrong 99.99% SLA figure** — the doc itself said to anchor to Trillet's published 99.97%, and that instruction went unfollowed for six weeks
 - [[sources/SME Automation Strategy Research Plan]] — the actual delivery blueprint behind the voice front door; Next.js→n8n→Gemini→MCP→GWS CLI→Supabase, the "Fragile Bridge" security audit (3 failure modes), Invisible Prompt Framework, WA 2026 unit economics

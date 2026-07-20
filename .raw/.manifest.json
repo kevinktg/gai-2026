@@ -1,7 +1,6 @@
 {
   "sources": {
     "03/solo-founder-local-first-architecture.md": {
-      "ingested_at": "2026-07-06",
       "batch": "T-004",
       "pages_created": [
         "wiki/wiki/sources/Solo Founder Architecture.md",
@@ -10,7 +9,10 @@
       "pages_updated": [
         "wiki/wiki/index.md"
       ],
-      "notes": "Pre-distilled summary from prior Gemini agent session. Original ~2,482 words."
+      "notes": "Pre-distilled summary from prior Gemini agent session. Original ~2,482 words.",
+      "hash": "fcb1508c43220a23ce8e4ea24d5cb828",
+      "status": "reingested-2026-07-20",
+      "ingested_at": "2026-07-20"
     },
     "03/wa-sme-research.md": {
       "ingested_at": "2026-07-06",
@@ -36,7 +38,6 @@
       "notes": "Kev's LLM honesty evaluation IP. AI-Anthropology / ktg.one."
     },
     "03/business-process-discovery-framework.md": {
-      "ingested_at": "2026-07-06",
       "batch": "T-004",
       "pages_created": [
         "wiki/wiki/sources/Business Process Discovery Framework.md",
@@ -45,7 +46,10 @@
       "pages_updated": [
         "wiki/wiki/index.md"
       ],
-      "notes": "v1.0 May 2026. 5-day 4-phase consulting methodology."
+      "notes": "v1.0 May 2026. 5-day 4-phase consulting methodology.",
+      "hash": "5d0b1f523cf384aa9623c08b9ac7f390",
+      "status": "reingested-2026-07-20",
+      "ingested_at": "2026-07-20"
     },
     "deliverables/demo-audit-allied-health.md": {
       "hash": "e56b3ce104a79e9b8075867a3f7aa688",
@@ -115,6 +119,16 @@
       "pages_created": [],
       "pages_updated": [
         "wiki/sources/SME Automation Strategy Research Plan.md"
+      ]
+    },
+    "03/australia-ai-talent-gap-research.md": {
+      "hash": "9698c3115a11647892cc8e50fdd458ef",
+      "ingested_at": "2026-07-20",
+      "batch": "reingest-2026-07-20",
+      "status": "reingested-2026-07-20",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/Australia AI Talent Gap Research.md"
       ]
     }
   },
