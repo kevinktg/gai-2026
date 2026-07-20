@@ -46,6 +46,14 @@ All nine sources routed into `wiki\.raw\sources\` with MD5s (this had never happ
 
 [[NEEDS-KEV Register]] — R-K6 voice stack · R-K7 Kismet pitch · R-K8 Airtable · off-domain article migration · NotebookLM offer-vs-[[NotebookLM Trust Decision]] contradiction.
 
+## Next session — the ingest backlog is REAL and actionable
+
+`03\.raw\` holds sources for essentially every under-linked page. Highest-value first (each fixes a failing source page): `pre-engagement-discovery-sop.md` · `door-knocking-script.md` · `wa-sme-research.md` · `goodai-competitive-analysis-apr2026.md` · `business-process-discovery-framework.md` · `voice-agent-architecture-deep-dive.md` · `sme-automation-strategy-research-plan.md` · `pricing-canon-service-list.md` · `solo-founder-local-first-architecture.md` · `australia-ai-talent-gap-research.md`. Ten sources, all present, all in-scope.
+
+Note: `pre-engagement-discovery-sop.md` and `door-knocking-script.md` are themselves *pre-flatten stub summaries* of binaries whose text was never extracted — so those two genuinely cannot be deepened without the `.docx`/`.pdf`. The other eight have real content.
+
+Also in `03\.raw\`: `iso42001\` (30 course PDFs — feeds [[T-005]] glossary consolidation), `LEGIO-export\` (PARKED-v31), 14 Kismet source documents, and a `missing:` block in the root manifest listing 7 never-delivered T-004 inbox items.
+
 ## Owed
 
 `STATE.md` refresh (still cites invalid gate numbers + resolved hook blocker) · lint naming/style, Dataview dashboard, canvas map · lint check 3 fix at `concepts\Voice Operating Layer.md:40` (**99.99%** vs canonical **99.97%**).
