@@ -182,6 +182,105 @@
       "pages_updated": [
         "wiki/sources/Company Build Status.md"
       ]
+    },
+    "03/asap-money-playbook-2026-06.md": {
+      "hash": "b0eb973b7eca90a51f19283c458f2337",
+      "ingested_at": "2026-07-20",
+      "batch": "ingest-2026-07-20-batch2",
+      "status": "ingested",
+      "pages_created": [
+        "wiki/sources/ASAP Money Playbook Jun2026.md",
+        "wiki/concepts/Cash-Bridge Playbook.md"
+      ],
+      "pages_updated": [
+        "wiki/sources/Company Canon 2026-06.md",
+        "wiki/sources/Pricing Canon Service List.md",
+        "wiki/sources/Company One Pager.md",
+        "wiki/concepts/Door Knocking and Area Movement System.md",
+        "wiki/concepts/Lead Engine.md",
+        "wiki/entities/Upwork.md",
+        "wiki/questions/NEEDS-KEV Register.md"
+      ],
+      "notes": "CONTRADICTS canon (cash-bridge, not positioning). Pre-flatten distilled summary. Filesystem backlinks: 9."
+    },
+    "03/client-onboarding-ai-roadmap.md": {
+      "hash": "6509cc924b26fb8de1a4680756d05a38",
+      "ingested_at": "2026-07-20",
+      "batch": "ingest-2026-07-20-batch2",
+      "status": "ingested",
+      "pages_created": [
+        "wiki/sources/Client Onboarding AI Roadmap.md",
+        "wiki/concepts/Automations Over AI.md",
+        "wiki/concepts/90-Day Enterprise Migration Path.md",
+        "wiki/concepts/Metacognitive Friction.md"
+      ],
+      "pages_updated": [
+        "wiki/concepts/SME Agentic Automation Architecture.md",
+        "wiki/concepts/Discovery Framework.md",
+        "wiki/sources/Pre-Engagement Discovery SOP.md",
+        "wiki/concepts/Local-First Protocol.md",
+        "wiki/concepts/ISO 42001.md"
+      ],
+      "notes": "90-day enterprise migration onboarding methodology. Filesystem backlinks: 9."
+    },
+    "03/good-ai-client-facing-assets.md": {
+      "hash": "c46000f274c9657cd13114f667908ebe",
+      "ingested_at": "2026-07-20",
+      "batch": "ingest-2026-07-20-batch2",
+      "status": "ingested",
+      "pages_created": [
+        "wiki/sources/Client-Facing Assets.md",
+        "wiki/concepts/Stale Audit Reconciliation.md"
+      ],
+      "pages_updated": [
+        "wiki/sources/Company One Pager.md",
+        "wiki/sources/Company Canon 2026-06.md",
+        "wiki/sources/Pricing Canon Service List.md",
+        "wiki/sources/goodai-brand-system.md",
+        "wiki/concepts/Fractional AI Architect.md",
+        "wiki/concepts/Lead Engine.md",
+        "wiki/questions/NEEDS-KEV Register.md"
+      ],
+      "notes": "One-pager + services sheet + stale audit bundle. Filesystem backlinks: 8."
+    },
+    "03/website-discovery-questionnaire-framework.md": {
+      "hash": "128c6ee4cd78d1cee1378da756e5abc1",
+      "ingested_at": "2026-07-20",
+      "batch": "ingest-2026-07-20-batch2",
+      "status": "ingested",
+      "pages_created": [
+        "wiki/sources/Website Discovery Questionnaire Framework.md",
+        "wiki/concepts/Six-Layer Website Discovery Framework.md"
+      ],
+      "pages_updated": [
+        "wiki/sources/Business Process Discovery Framework.md",
+        "wiki/concepts/Discovery Framework.md",
+        "wiki/sources/Pre-Engagement Discovery SOP.md",
+        "wiki/concepts/Brand System.md",
+        "wiki/entities/Notion.md",
+        "wiki/entities/goodai.au.md"
+      ],
+      "notes": "Six-layer client intake instrument for website builds. Filesystem backlinks: 8."
+    },
+    "03/ai_workflow_research_report.md": {
+      "hash": "c6c003388cc3b18c7595f2c5bc04637b",
+      "ingested_at": "2026-07-20",
+      "batch": "ingest-2026-07-20-batch2",
+      "status": "ingested",
+      "pages_created": [
+        "wiki/sources/AI Workflow Platform Analysis.md",
+        "wiki/entities/Dify.md",
+        "wiki/entities/Langflow.md",
+        "wiki/entities/Simplescraper.md",
+        "wiki/concepts/Layered Stack Architecture.md",
+        "wiki/concepts/Platform Mismatch.md"
+      ],
+      "pages_updated": [
+        "wiki/entities/n8n.md",
+        "wiki/concepts/SME Agentic Automation Architecture.md",
+        "wiki/concepts/Local-First Protocol.md"
+      ],
+      "notes": "Simplescraper/n8n/Langflow/Dify layered-stack analysis; corroborates SME Agentic Automation Architecture. Filesystem backlinks: 8. Market/funding figures are secondary-attribution flagged."
     }
   },
   "missing": {

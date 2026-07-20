@@ -1,0 +1,183 @@
+{
+  "name": "KTG Content Pipeline - Clone Mode",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 6
+            }
+          ]
+        }
+      },
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [100, 300],
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"model\": \"claude-sonnet-4-20250514\",\n  \"max_tokens\": 1024,\n  \"messages\": [\n    {\n      \"role\": \"user\",\n      \"content\": \"Generate a social media post about prompt engineering. Include: 1) X thread (hook + 3 tweets + CTA), 2) LinkedIn post. Topic focus: {{ $json.topic || 'AI orchestration techniques' }}. Voice: Technical but accessible. Format as JSON with keys: x_thread (array), linkedin_post (string).\"\n    }\n  ]\n}"
+      },
+      "name": "Generate Draft (Claude)",
+      "type": "n8n-nodes-base.httpRequest",
+      "position": [300, 300],
+      "typeVersion": 4
+    },
+    {
+      "parameters": {
+        "jsCode": "const response = JSON.parse($input.first().json.content[0].text);\nreturn {\n  x_thread: response.x_thread,\n  linkedin_post: response.linkedin_post,\n  generated_at: new Date().toISOString(),\n  status: 'pending_review'\n};"
+      },
+      "name": "Parse Draft",
+      "type": "n8n-nodes-base.code",
+      "position": [500, 300],
+      "typeVersion": 2
+    },
+    {
+      "parameters": {
+        "channel": "#content-review",
+        "text": "=📝 **New Content Draft**\n\n**X Thread:**\n{{ $json.x_thread.join('\\n\\n') }}\n\n**LinkedIn:**\n{{ $json.linkedin_post }}\n\n✅ React with :white_check_mark: to approve\n❌ React with :x: to reject",
+        "otherOptions": {}
+      },
+      "name": "Send to Review (Slack)",
+      "type": "n8n-nodes-base.slack",
+      "position": [700, 300],
+      "typeVersion": 2
+    },
+    {
+      "parameters": {
+        "amount": 10,
+        "unit": "minutes"
+      },
+      "name": "Wait for Review",
+      "type": "n8n-nodes-base.wait",
+      "position": [900, 300],
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.approved }}",
+              "value2": "true"
+            }
+          ]
+        }
+      },
+      "name": "Is Approved?",
+      "type": "n8n-nodes-base.if",
+      "position": [1100, 300],
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "text": "={{ $json.x_thread[0] }}"
+      },
+      "name": "Post to X",
+      "type": "n8n-nodes-base.twitter",
+      "position": [1300, 200],
+      "typeVersion": 2
+    },
+    {
+      "parameters": {
+        "text": "={{ $json.linkedin_post }}",
+        "visibility": "PUBLIC"
+      },
+      "name": "Post to LinkedIn",
+      "type": "n8n-nodes-base.linkedIn",
+      "position": [1300, 400],
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": "YOUR_SHEET_ID",
+        "sheetName": "Content Log",
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "values": [
+              {
+                "column": "timestamp",
+                "fieldValue": "={{ $now.toISO() }}"
+              },
+              {
+                "column": "platform",
+                "fieldValue": "={{ $json.platform }}"
+              },
+              {
+                "column": "content",
+                "fieldValue": "={{ $json.content }}"
+              },
+              {
+                "column": "status",
+                "fieldValue": "posted"
+              }
+            ]
+          }
+        }
+      },
+      "name": "Log to Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "position": [1500, 300],
+      "typeVersion": 4
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [[{"node": "Generate Draft (Claude)", "type": "main", "index": 0}]]
+    },
+    "Generate Draft (Claude)": {
+      "main": [[{"node": "Parse Draft", "type": "main", "index": 0}]]
+    },
+    "Parse Draft": {
+      "main": [[{"node": "Send to Review (Slack)", "type": "main", "index": 0}]]
+    },
+    "Send to Review (Slack)": {
+      "main": [[{"node": "Wait for Review", "type": "main", "index": 0}]]
+    },
+    "Wait for Review": {
+      "main": [[{"node": "Is Approved?", "type": "main", "index": 0}]]
+    },
+    "Is Approved?": {
+      "main": [
+        [{"node": "Post to X", "type": "main", "index": 0}, {"node": "Post to LinkedIn", "type": "main", "index": 0}],
+        []
+      ]
+    },
+    "Post to X": {
+      "main": [[{"node": "Log to Sheet", "type": "main", "index": 0}]]
+    },
+    "Post to LinkedIn": {
+      "main": [[{"node": "Log to Sheet", "type": "main", "index": 0}]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateId": "ktg-content-pipeline-v1"
+  }
+}

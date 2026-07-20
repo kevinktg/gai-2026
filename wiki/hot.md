@@ -8,54 +8,51 @@ tags: [meta, hot-cache]
 ---
 # Hot Cache
 
-Last updated: **2026-07-20 — 13-source batch re-verified + gated; remainder = 4 binary stubs blocked on Kev**. Pages: **203 on disk** (filesystem count; earlier "100" was hand-incremented drift).
+Last updated: **2026-07-20 — batch 2: 5 previously-missed in-scope sources ingested; readable in-scope corpus now genuinely exhausted at 18 total**. Pages: **211 under `wiki\`** (filesystem count).
 
 ---
 
 ## Known issues — read before working
 
-- **The crosslink gate was measuring the wrong vault.** Obsidian's active vault is `02\08-Model-Handbook-2026`, not 03. `obsidian backlinks file="Trillet"` and `file="Good AI"` both return *not found*; `vault="03"` is silently ignored. **Every "CLI-gated ≥8" number in `STATE.md:72`, `meta\lint-report-2026-07-19.md`, and the R8 carry packet is invalid.** Use filesystem counting until the CLI is confirmed pointed at 03.
-- **A gate that counts a proxy gets satisfied by the proxy.** The 07-19 pages cleared ≥8 via a bare `## Related` link dump while carrying a fifth of their source's content. Crosslink count cannot detect that nothing was learned. Judge an ingest by page substance, not by the number.
-- **THE INBOX IS `03\.raw\` — THE ROOT ONE. 279 files, the full source corpus.** Kev **deliberately emptied `wiki\.raw\`** so the root is the only inbox. Do not recreate `wiki\.raw\sources\`. The canonical manifest is **`03\.raw\.manifest.json`** (keys of the form `03/<file>.md`), *not* the one under `wiki\`.
-- **Correction, 2026-07-20:** an earlier pass this same session claimed "42 of 50 source pages have no raw file; hash unachievable without originals." **That was FALSE** — produced by scanning `wiki\.raw\` and never looking in `03\.raw\`. Every "missing" source exists. The ingest backlog is fully actionable. See `memory\20260720-session-failure-log.md` §THREE STRIKES.
-- **`wiki-lock.sh`, `allocate-address.sh`, `wiki-mode.py` are absent.** No per-file locking ⇒ **parallel ingest agents are unsafe here.** Run ingest single-writer until the lock script exists.
-- **canvas-local is fully deleted** (3 directories, 5 registry entries, incl. a copy inside 03's polluted runtime that had it enabled `true`). The write-killing hook was at `~\.claude\local-marketplaces\canvas-local\...`, **not** the plugin-cache path the 07-19 log named. **Removal is unverified in effect until a session restart** — hooks load at startup and persist in memory.
+- **Crosslink gate = filesystem count, NOT `obsidian backlinks`.** Obsidian's active vault is `02\08-Model-Handbook-2026`, not 03; `obsidian backlinks` measures the wrong vault and only the desktop `.exe` is on PATH (no `backlinks` subcommand). Count inbound `[[links]]` on disk, excluding `log/hot/index/overview`. Judge an ingest by page **substance**, not the number — a `## Related` dump can clear ≥8 while carrying nothing.
+- **THE INBOX IS `03\.raw\` — THE ROOT ONE (279 files).** `wiki\.raw\` was deliberately emptied. Canonical manifest = **`03\.raw\.manifest.json`** (keys `03/<file>.md`). Do not recreate `wiki\.raw\sources\`.
+- **`wiki-lock.sh`, `allocate-address.sh`, `wiki-mode.py` are absent.** No locking ⇒ **ingest single-writer only**. DRAGONSCALE addresses off (no `address:` field).
+- **canvas-local deleted** but removal unverified-in-effect until a session restart (in-memory hooks).
 - Root pollution unchanged: `.credentials.json` + copied Claude runtime at 03 root. **Do not commit, sync, or share the root.**
 
-## 2026-07-20 — re-ingest batch COMPLETE + re-verified (13 in-scope sources)
+## 2026-07-20 batch 2 — 5 sources ingested (single-writer)
 
-Thirteen Good AI sources ingested/re-ingested and gated this session. All five bookkeeping boxes **re-verified on disk 2026-07-20**: filesystem backlinks ≥8 (excl. `meta\` + `log.md`), raw md5 matching `03\.raw\.manifest.json`, index entry present, log entry present. CLI gate **not usable** — Obsidian's active vault is 02, so `obsidian backlinks` measures the wrong vault; only the desktop `.exe` is on PATH (no `backlinks` subcommand). Filesystem count is authoritative per STATE.md.
+Post-`/clear` task: ingest next ≤10 readable in-scope raw sources. **The inherited "exhausted at 13" verdict was incomplete** — it missed 5 clearly-valid un-ingested sources (verified the whole `03\.raw\` `.md` corpus against existing pages). Ingested, all past the ≥8 filesystem gate:
 
-Backlink counts (all PASS): Demo Audit 24 · Engagement Terms 18 · SMB Audit Skill 15 · NotebookLM Workshop 13 · Voice Agent Architecture Deep Dive 11 · Good AI Market Analysis Apr2026 11 · SME Automation Strategy Research Plan 10 · Launch Financial Statements 10 · Kismet Feasibility Report Apr2026 10 · Australia AI Talent Gap Research 9 · Pricing Canon Service List 9 · Solo Founder Architecture 8 · Business Process Discovery Framework 8. Two at threshold (Solo Founder, Business Process) confirmed genuine reciprocal links across concept/monetization/source pages — not `## Related` padding.
+- **[[sources/ASAP Money Playbook Jun2026]]** (9) — cash tactics; **CONTRADICTS [[Company Canon 2026-06]]**; new [[Cash-Bridge Playbook]]
+- **[[sources/Client Onboarding AI Roadmap]]** (9) — 90-day enterprise migration; new [[Automations Over AI]], [[90-Day Enterprise Migration Path]], [[Metacognitive Friction]]
+- **[[sources/Client-Facing Assets]]** (8) — one-pager/services/stale-audit; new [[Stale Audit Reconciliation]]
+- **[[sources/Website Discovery Questionnaire Framework]]** (8) — six-layer web intake; new [[Six-Layer Website Discovery Framework]]
+- **[[sources/AI Workflow Platform Analysis]]** (8) — n8n/Dify/Langflow/Simplescraper; validates [[SME Agentic Automation Architecture]]; new entities [[Dify]]/[[Langflow]]/[[Simplescraper]], concepts [[Layered Stack Architecture]]/[[Platform Mismatch]]
 
-Canonical inbox = `03\.raw\`. The parallel `wiki\.raw\sources\` tree a prior pass created was removed; its manifest is `.manifest.SUPERSEDED-use-root-raw.json`.
+17 pages created, ~19 existing pages reciprocally edited, manifest updated (`ingest-2026-07-20-batch2`, hashes verified). `.raw` untouched; nothing published/committed/synced.
 
-**Off-domain:** the five `Good'Ai\` articles (MBTI, Pique, Transparency Logic, Technique Honesty, Fabrication Curve) are Model Handbook 2026 material belonging in `02`. Flagged `OFF-DOMAIN` in the manifest. `[NEEDS KEV: migrate or delete from 03?]`
+## Ingest backlog — what remains (evidence-backed)
+
+The readable in-scope pool is now **genuinely exhausted** (18 total: 13 prior + 5 this batch). Remainder in `03\.raw\`:
+- **4 binary stubs — blocked on Kev:** `pre-engagement-discovery-sop`, `door-knocking-script`, `wa-sme-research`, `goodai-competitive-analysis` (.docx/.pdf text never extracted; `goodai-competitive` intel already in [[sources/Good AI Market Analysis Apr2026]] §5 — may just drop). `[NEEDS KEV]` supply originals or say drop.
+- **Kismet corpus:** already ingested as individual pages (AI-MELD, Strategy Workshop, Compliance, DQ Analysis, 3CX, Agentic Validation, Phase 3, Strategic Analysis, Low-Code, + Lineage MOC). `kismet-tech-stack-overview` = self-declared duplicate of Phase 3.
+- **Off-domain (do not file in 03):** AI-Anthropology/Model-Handbook (`good-ai-contract-article-ii`, `human-ai-collaboration-team-design`), prompt-tooling (`epistemic`, `refiner`, `lotus_os`, `freelance-proposal`, `professor-prompt-code`, `prompt-audit-*`, `deep-research-evaluator`, `gemini-code`, `C1-C4`, `Annex Build Record`), off-domain verticals (`perth-childrens-books`, `ktg-ai-education-platform`).
+- **Binary `.zip` stubs:** `optimine-assets`, `parm-tjhungs-assets`. **Superseded dup:** `business-plan-2026-27` v1.
+- **NEEDS-KEV borderline:** `good-ai-contract-article-ii` + `Annex Build Record` sit on the 03↔02 scope line — flag, don't ingest without Kev's call.
 
 ## Canon quick facts
 
-- **Good AI Australia** — Perth WA, solo founder [[Kevin Tan]] (ISO/IEC 42001). SME AI automation, voice agents, WA grants.
+- **Good AI Australia** — Perth WA, solo founder [[Kevin Tan]] (ISO/IEC 42001). Global/online-first; SME AI automation + voice agents.
 - **Offers**: Voice Managed 7 tiers $149–$499/mo · Build $1.5K–$8.5K · [[Grant-Ready Suite]] $9,998→$4,999 · [[Fractional AI Architect]] · workshop $2,400 → [[AI Readiness Audit]]
-- **[[Trillet]]** = confirmed voice backend, **99.97% SLA canonical** — DISPUTED R-K6 (2026-07-17 draft proposed Retell+Deepgram+Twilio).
+- **[[Trillet]]** = confirmed voice backend, **99.97% SLA canonical** — DISPUTED R-K6.
+- **Delivery stack** = Next.js → [[n8n]] → Gemini → MCP → GWS CLI → Supabase ([[SME Agentic Automation Architecture]]); now corroborated by [[sources/AI Workflow Platform Analysis]].
 - **[[Kismet Finance Group]]**: dead engagement, $10K unpaid, channel removed.
 
 ## Open flags
 
-[[NEEDS-KEV Register]] — R-K6 voice stack · R-K7 Kismet pitch · R-K8 Airtable · off-domain article migration · NotebookLM offer-vs-[[NotebookLM Trust Decision]] contradiction.
-
-## Remaining ingest — BLOCKED on Kev (binary originals) — the tenth-source decision
-
-The readable in-scope corpus is fully ingested (13 above). Every un-ingested in-scope source left is a **binary stub** — a pre-flatten summary of a `.docx`/`.pdf` whose text was **never extracted**. They **cannot be honestly deepened**; writing synthesis from a binary you can't read = fabrication (the vault's cardinal failure). Each needs Kev to supply the extracted text or the readable original:
-
-- `pre-engagement-discovery-sop.md` → `Pre-Engagement AI Discovery SOP.docx`
-- `door-knocking-script.md` → `Door Knocking Script.pdf` (77 KB)
-- `wa-sme-research.md` → `WA SME.docx` (3 MB)
-- `goodai-competitive-analysis-apr2026.md` → `GoodAI-Competitive-Analysis-Apr2026.docx` — **note:** its raw is also a "text extraction deferred" stub, and its competitor intel is already captured in [[sources/Good AI Market Analysis Apr2026]] §5, so it may simply be dropped rather than re-ingested.
-
-**[NEEDS KEV]** — supply these 4 binary originals, or say drop them. Until then the deepenable in-scope batch is complete at 13; there is no honest "tenth" beyond it to invent.
-
-Also in `03\.raw\`: `iso42001\` (30 course PDFs — feeds [[T-005]] glossary consolidation), `LEGIO-export\` (PARKED-v31), 14 Kismet source documents, and a `missing:` block in the root manifest listing 7 never-delivered T-004 inbox items.
+[[NEEDS-KEV Register]] — R-K6 voice stack · Airtable R-K8 · off-domain article migration · **new:** cash-bridge sanction (ASAP Playbook) · client-facing contact-line/vision slots · off-domain contract/annex scope call.
 
 ## Owed
 
-`STATE.md` refresh (still cites invalid gate numbers + resolved hook blocker) · lint naming/style, Dataview dashboard, canvas map · lint check 3 fix at `concepts\Voice Operating Layer.md:40` (**99.99%** vs canonical **99.97%**).
+`STATE.md` refresh (still cites the invalid CLI gate + resolved hook blocker) · lint naming/style, Dataview dashboard, canvas map · lint check on `concepts\Voice Operating Layer.md` (99.99% vs canonical 99.97%).

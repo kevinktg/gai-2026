@@ -9,7 +9,7 @@ tags: [meta, index, catalog]
 
 # Index
 
-Master catalog. Updated on every ingest. **195 markdown pages under `wiki\`** (filesystem count, 2026-07-20).
+Master catalog. Updated on every ingest. **211 markdown pages under `wiki\`** (filesystem count, 2026-07-20 batch 2).
 
 > [!stale] Do not hand-increment this number
 > The header previously read "100 pages total" while ~200 existed on disk — counts had been incremented per batch and drifted for weeks. It then read 203, which was correct at the time and wrong four hours later, because deleting the mistakenly-created `wiki\.raw\sources\` tree removed 10 files.
@@ -70,6 +70,9 @@ Master catalog. Updated on every ingest. **195 markdown pages under `wiki\`** (f
 - [[Retell AI]] — proposed voice-agent vendor (2026-07-17 draft, contradicts confirmed Trillet stack) `[NEEDS KEV]`
 - [[Deepgram]] — STT vendor; Trillet sub-component (canonical) and proposed standalone alternative (draft) `[NEEDS KEV]`
 - [[Twilio]] — telephony; underlies delivered Kismet voice build and the proposed Tier 1 Hybrid stack
+- [[Dify]] — low-code LLMOps / agentic-backend platform (evaluated option, not committed vendor)
+- [[Langflow]] — visual LangChain / RAG-prototyping canvas (evaluated option)
+- [[Simplescraper]] — Chrome web-scraping / data-ingestion tool (evaluated option)
 
 ---
 
@@ -101,6 +104,8 @@ Master catalog. Updated on every ingest. **195 markdown pages under `wiki\`** (f
 - [[Lean Proposal Logic]] — proposal-drafting methodology/IP (Direct Acknowledgment → Correction → Lean Path → Transparency; Utility Filter → KIS Clause → Honesty Statement)
 - [[Tier 1 Hybrid Packaged Solution]] — raw monetization idea; Retell AI + Deepgram + Twilio voice stack, $2,750 + $495/mo — contradicts confirmed Trillet stack `[NEEDS KEV]`
 
+**Batch-2 concepts (2026-07-20):** [[Cash-Bridge Playbook]] · [[Automations Over AI]] · [[90-Day Enterprise Migration Path]] · [[Metacognitive Friction]] · [[Stale Audit Reconciliation]] · [[Six-Layer Website Discovery Framework]] · [[Layered Stack Architecture]] · [[Platform Mismatch]]
+
 ---
 
 ## SOPs
@@ -113,6 +118,14 @@ Master catalog. Updated on every ingest. **195 markdown pages under `wiki\`** (f
 ---
 
 ## Sources (ingested)
+
+**2026-07-20 batch 2 (5 previously-missed readable in-scope sources — the "exhausted at 13" verdict was incomplete):**
+
+- [[sources/ASAP Money Playbook Jun2026]] — 30-day cash-generation tactics; **CONTRADICTS [[Company Canon 2026-06]]** (door-knock/walk-in GTM, voice-as-flagship, $1.5K/$3.5K/$5K tiers the canon stripped). Retained as tactics-only. New concept [[Cash-Bridge Playbook]] (the fence rule)
+- [[sources/Client Onboarding AI Roadmap]] — post-sale 90-day enterprise migration onboarding. New concepts [[Automations Over AI]], [[90-Day Enterprise Migration Path]], [[Metacognitive Friction]]
+- [[sources/Client-Facing Assets]] — one-pager + services sheet + stale-audit bundle; the marketing surface of canon. New concept [[Stale Audit Reconciliation]]
+- [[sources/Website Discovery Questionnaire Framework]] — six-layer web-build client-intake instrument; web-build sibling of [[Business Process Discovery Framework]]. New concept [[Six-Layer Website Discovery Framework]]
+- [[sources/AI Workflow Platform Analysis]] — Simplescraper/n8n/Langflow/Dify layered-stack research; **independently validates [[SME Agentic Automation Architecture]]**. New entities [[Dify]], [[Langflow]], [[Simplescraper]]; new concepts [[Layered Stack Architecture]], [[Platform Mismatch]]
 
 **2026-07-20 re-ingest (9 sources — the 2026-07-19 "gated" batch, re-done after the gate was found invalid):**
 
