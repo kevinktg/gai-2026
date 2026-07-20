@@ -1,57 +1,46 @@
 ---
-type: source
-title: Business Process Discovery Framework
-status: active
+type: source-summary
+title: "Business Process Discovery Framework"
 created: 2026-07-06
-updated: 2026-07-06
-tags: [source, methodology, framework, ip, discovery, consulting]
-original_file: business-process-discovery-framework.md
-date_of_original: 2026-05-25
-author: Kevin Tan
-revenue_impact: high
+updated: 2026-07-20
+tags: [source, methodology, framework, ip, discovery, good-ai]
+status: ingested
+source_file: .raw/business-process-discovery-framework.md
+source_of_record: "GoodAI-Business-Process-Discovery-Framework.md v1.0, May 2026, Kev Tan"
 ---
 
-# Source: Business Process Discovery Framework
+# Business Process Discovery Framework
 
-**Author:** [[Kevin Tan]] / [[Good AI]], v1.0, May 2026
-**Type:** Methodology IP — the consulting methodology behind every Good AI discovery engagement.
+Methodology document and [[Good AI]] IP, **v1.0 May 2026**, author [[Kevin Tan]]. A 5-day four-phase discovery engagement with a worked example (AP Tech), producing a **Process Audit Report**. This is the canonical source; [[Discovery Framework]] is the navigable summary page.
 
-5-day, four-phase discovery engagement that produces a **Process Audit Report** for the client.
+> [!key-insight] Core rule
+> **Recommend what's right, not what bills.** The methodology is built so that the honest answer — "automation isn't justified here" — is a *supported output category*, not a failure state. Two of the five solution categories exist specifically to let the consultant decline the sale.
 
-## Core rule
+## Structure of the source
 
-> Recommend what's right, not what bills.
+1. **What This Is** — rationale and the core rule
+2. **Discovery phase structure** — A interviews · B mapping · C scoring · D recommendation
+3. **Discovery deliverable template** — Process Audit Report structure
+4. **Scoring matrix + decision tree**
+5. **Solution categories** — Good AI Build · M365 · Third-Party SaaS · Process Improvement · Manual
 
-Discovery is not a funnel opener — it's a diagnostic. The output may be "don't automate this" or "use M365, not a build."
+The four phases and the scored decision tree are reproduced on [[Discovery Framework]]; the scoring matrix itself lives only in the source `.md`.
 
-## Four phases
+## Position in the offer stack
 
-**A — Interviews:** Stakeholder mapping, pain point capture, as-is process walk-through.
+This is the **long consultative form** of the diagnostic. Three siblings, one instinct, three price points:
 
-**B — Mapping:** Process flowcharting, system/tool inventory, volume and frequency data.
+- **[[Discovery Framework]]** — 5-day consultative engagement (this document)
+- **[[AI Readiness Audit]]** — productised short form, executable as [[sources/SMB AI Opportunity Audit Skill]]
+- **[[Diagnostic Discovery]]** — fast AI-assisted variant producing a Traffic Light Report
 
-**C — Scoring:** Automation readiness matrix. Each process scored on: repetitiveness, data structure, error cost, human judgment requirement.
+See [[Workshop Wedge Offer Ladder]] for how they stack, and [[sources/Demo Audit Allied Health]] for the productised form running end-to-end on a prospect.
 
-**D — Recommendation:** Decision tree output — one of five solution categories:
-1. KTG/Good AI Build (bespoke automation)
-2. M365 (Power Automate, Teams integration)
-3. Third-Party SaaS (off-the-shelf tool)
-4. Process Improvement (no tool needed)
-5. Manual (automation not justified)
+Upstream gate: [[sources/Pre-Engagement Discovery SOP]] qualifies whether a lead enters this engagement at all. Downstream: a Process Audit Report scoring high feeds [[Build Offers]]; scoring low routes to categories 3-5 and no build. [[Grant-Ready Suite]] uses the Process Audit Report as supporting evidence for [[WA Local Capability Fund]] applications — it documents demonstrated automation need.
 
-## Deliverable
+> [!gap] Not extracted
+> The scoring matrix thresholds and the decision-tree branch conditions are named in the source's section list but not reproduced in this summary — the raw file is itself a pre-flatten summary rather than the full methodology. `[NEEDS KEV: locate the full v1.0 methodology document if the scoring thresholds are wanted in the wiki.]` The AP Tech worked example is likewise referenced but not carried.
 
-**Process Audit Report** — structured doc covering: process inventory, scoring matrix, solution mapping, implementation priority and effort estimate.
+## Related
 
-## Revenue significance
-
-This is the **[[Build Offers]]** discovery gate. A paid discovery ($TBC) de-risks the build and produces an artefact the client owns regardless of who builds it. Positions Good AI as advisor-first, not vendor-first.
-
-Also feeds the **[[Grant-Ready Suite]]** — the discovery report provides evidence of automation need, which strengthens LCF grant applications.
-
-## Connections
-
-- [[Build Offers]] — discovery is the entry point
-- [[Grant-Ready Suite]] — discovery report as grant evidence
-- [[Good AI]] — core methodology IP
-- [[Kevin Tan]] — author
+[[Discovery Framework]] · [[AI Readiness Audit]] · [[Diagnostic Discovery]] · [[sources/SMB AI Opportunity Audit Skill]] · [[sources/Pre-Engagement Discovery SOP]] · [[sources/Demo Audit Allied Health]] · [[Workshop Wedge Offer Ladder]] · [[Build Offers]] · [[Grant-Ready Suite]] · [[WA Local Capability Fund]] · [[Recommendation Memo]] · [[Good AI]] · [[Kevin Tan]]
