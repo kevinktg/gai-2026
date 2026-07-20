@@ -48,20 +48,43 @@ TABLE updated FROM "wiki/sources" WHERE type = "source" SORT updated DESC
 TABLE status, updated FROM "wiki/concepts" WHERE type = "concept" SORT updated DESC
 ```
 
-## Lint Status (Run 14 — 2026-07-06)
+## Source crosslink health (the gate, measured live)
+
+Sources below the ≥8 threshold. **Read the classification in [[lint-report-2026-07-20]] before treating any of these as work** — 29 of them are under-*sourced*, not under-linked (dead-engagement archive, unread `.docx`, undelivered PDF), and cannot be fixed by adding links.
+
+```dataview
+TABLE length(file.inlinks) AS inbound, status
+FROM "wiki/sources"
+WHERE length(file.inlinks) < 8
+SORT length(file.inlinks) ASC
+```
+
+## Sources with no raw file (hash box unachievable)
+
+42 of 50 source pages have no file in `.raw\sources\`. A hash cannot be computed for a file that does not exist — these are pages whose sources were never delivered, not failed ingests.
+
+```dataview
+TABLE source_file, status FROM "wiki/sources" WHERE !contains(source_file, ".raw/") SORT file.name ASC
+```
+
+## Lint Status (2026-07-20)
 
 | Metric | Value |
 |---|---|
-| Last run | 2026-07-06 (Run 14, automated) |
-| Pages scanned | 52 (51 unique stems) |
-| Errors | 53 (1 dup filename + 51 dead links + 3 stale claims) |
-| Warnings | 8 orphan pages (↓1 from Run 13 confirmed) |
-| Open actions | 16 |
-| Resolved since last run | 0 |
+| Last run | **2026-07-20** (filesystem transport) |
+| Markdown pages on disk | **203** |
+| Source pages | **50** |
+| Sources ≥8 crosslinks (excl. `meta\`, `log.md`) | **21 / 50** |
+| Sources with all five bookkeeping boxes | **4** |
+| Checks complete | 1-8 (+ new check 0) · 9 & 10 correctly skipped |
+| Fixed this run | 1 stale claim · 6 reciprocal-link repairs · 2 unlinked mentions · index count drift |
+| Open actions | 5 (all require Kev) |
 
-> ⚠️ **Ongoing:** Launch date 2026-07-06 is now past — stale "today" claims in `entities/Good AI.md`, `concepts/Launch Phases July 2026.md`, and `hot.md` need Kev update.
+> ⚠️ **Instrument warning:** figures in [[lint-report-2026-07-19]] came from `obsidian backlinks` measuring vault `02\08-Model-Handbook-2026`, not 03. They are invalid. Measure on the filesystem until 03 is Obsidian's active vault.
 
-See [[lint-report-2026-07-06]] for full action list.
+> ⚠️ **Ongoing:** launch date 2026-07-06 is past — stale "today" claims in `entities/Good AI.md` and `concepts/Launch Phases July 2026.md` still need Kev update.
+
+See [[lint-report-2026-07-20]] for the full action list; [[lint-report-2026-07-06]] for history.
 
 ## Orphan Pages (no inbound links)
 ```dataview
