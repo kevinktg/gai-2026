@@ -77,3 +77,8 @@ Likely net Y1: +$2K.
 > [!contradiction] Pricing authority conflict
 > This document publishes concrete prices; [[sources/Pricing Canon Service List]] (PRICING-CANON, 2026-06-12) declares **no price canon until Kev finalises**, under an anti-fabrication law that forbids carrying a stale figure forward. Both are current. Working resolution per that source: published voice and build tiers are *provisional-launchable*; fractional, lead-engine, and Mid/Custom sit behind 'Book a call'. \[NEEDS KEV]\ — resolve which register holds authority.
 
+
+## Companion statements
+
+[[sources/Launch Financial Statements]] holds the scenario model (Y1 Conservative \.8K / Likely \.8K / Optimistic \), gross margin by product line, and unit economics. Two live conflicts to resolve against this page: its projections still include the dead Kismet channel, and its **LTV:CAC of 6-10×** disagrees with the **12-20×** carried in [[perth-sme-ai-market-sizing]].
+

@@ -87,3 +87,8 @@ For reference — the automation options that back the hire-vs-automate argument
 
 [[sources/Australia AI Talent Gap Research]]: the shortfall is projected **>1M tech workers by 2030**, and ~44% of qualified permanent migrants already work below skill level (47,000 engineers underutilised, ~\ lost productivity each). The comparison on this page is not automate-vs-hire — it is automate-vs-**fail-to-hire**.
 
+
+## Perth figures (Apr 2026)
+
+[[sources/Good AI Market Analysis Apr2026]], as source states: Perth mid-level social media manager all-in **\,000-\,000/yr** vs Good AI managed automation **\,156-\,116/yr** — 4-10% of a hire for ~70% of repeatable execution. Sector ROI: trades 508% Y1 (2.0-mo payback), professional services 596% (1.7), retail 391% (2.4). **These are industry benchmarks, not Good AI's own results** — [[sources/Launch Financial Statements]] labels them so explicitly. Do not present as outcomes.
+

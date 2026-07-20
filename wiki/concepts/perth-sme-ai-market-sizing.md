@@ -83,3 +83,8 @@ Revenue most sensitive to: (1) assessment→implementation conversion rate, (2) 
 
 [[sources/Australia AI Talent Gap Research]] supplies the demand-side force under this sizing: a projected **>1,000,000 tech-worker shortfall by 2030**, most acute in data/ML engineering and the `Business Analyst translator` role that bridges tech and business. That scarcity is what makes the SAM real — SMEs cannot hire the capability at any price, and the enterprise fix (skilled migration + in-house upskilling programs at CBA/Telstra scale) is unavailable to them. The 95% zero-measurable-return finding on generative AI [MIT Project NANDA] is the reason the serviceable share concentrates on data-readiness and workflow integration rather than model access.
 
+
+## Adoption-vs-success split
+
+[[sources/Good AI Market Analysis Apr2026]] resolves the addressable-market question: 64% of AU SMBs use AI regularly, but only **5%** are genuinely AI-enabled and **95%** report zero measurable return. The serviceable market is not the non-adopters — it is the **59% already using AI and getting nothing**. The buying question is diagnostic (*why isn't ours working?*), which is what [[AI Readiness Audit]] answers.
+

@@ -54,3 +54,8 @@ High. Without a functioning lead engine, the Y1 financial projections in [[Finan
 - [[Good AI]] — parent entity
 - [[Shopify]] — primary storefront component
 - [[Upwork]] — P5 inbound lever
+
+## What it replaces
+
+The channel this supersedes had a fully specified revenue model — [[sources/Good AI Market Analysis Apr2026]] §7: Kismet BDM qualification, 60-100% of the Readiness Assessment to Kismet, 15-20% build referral, 15% ongoing retainer. [[Kismet Channel Removal Decision]] voided it. Consequence for finance: [[sources/Launch Financial Statements]] projections still embed the Kismet contribution and require re-basing to direct-only before any target derived from them is trusted.
+
