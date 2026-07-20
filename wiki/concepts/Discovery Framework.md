@@ -54,3 +54,8 @@ This is the 5-day consultative long form. [[AI Readiness Audit]] is the producti
 
 The methodology document behind this page is [[sources/Business Process Discovery Framework]] (v1.0, May 2026, [[Kevin Tan]]) — it holds the scoring matrix, the decision tree, and the AP Tech worked example that this summary does not reproduce.
 
+## Adjacent intake instruments
+
+- [[Website Discovery Questionnaire Framework]] — the web-build sibling: same diagnose-before-build instinct, applied to website requirements via its [[Six-Layer Website Discovery Framework]].
+- [[Client Onboarding AI Roadmap]] — the delivery-side continuation: "recommend what's right, not what bills" carried forward into onboarding as [[Automations Over AI]].
+
