@@ -80,3 +80,5 @@ GM ~75% build / ~85% retainer.
 - [[Good AI]] — company page
 - [[Launch Direction]] — P2 gate includes this going live
 - [[goodai.au]] — website CTA destination
+- [[Client-Facing Assets]] — the June bundle this one-pager belongs to (services sheet + stale audit); its provenance + reconciliation record
+- [[ASAP Money Playbook Jun2026]] — the cash-bridge doc whose stripped tiers must NOT leak into this published asset
