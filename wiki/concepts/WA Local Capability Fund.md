@@ -44,3 +44,8 @@ The WA Local Capability Fund is a demand-side signal and a sales lever:
 - [[WA SME Research]] — WA market thesis (references this fund)
 - [[Australia AI Talent Gap Research]] — supply-side research context
 - [[Good AI]] — parent entity
+
+## Adjacent programs
+
+[[sources/Australia AI Talent Gap Research]] names two further funding vectors, as source states: the **Construction Visa Subsidy Program** (up to \,000 for skilled-migrant relocation/visa costs) and **CRC-P Round 19** (up to \ matched for AI commercialisation).
+

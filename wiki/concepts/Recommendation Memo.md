@@ -18,3 +18,8 @@ Paired with output-B, a [[Lean Proposal Logic]] close. Any recommendation restin
 
 ## Related
 [[sources/SMB AI Opportunity Audit Skill]] · [[Lean Proposal Logic]] · [[Three-Phase AI Roadmap]] · [[Five Questions Rule]] · [[AI Readiness Audit]]
+
+## Lineage
+
+The memo is the Phase-3 deliverable of the audit pipeline ([[sources/SMB AI Opportunity Audit Skill]]) and the descendant of the Process Audit Report defined in [[sources/Business Process Discovery Framework]].
+

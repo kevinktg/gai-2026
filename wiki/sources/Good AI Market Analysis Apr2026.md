@@ -1,145 +1,90 @@
 ---
-title: Source — Good AI Market Analysis & Pitch (April 2026)
 type: source-summary
-tags: [source, market-research, pitch, perth, sme, canva, government-grants, competitors]
-sources: ["[[sources/pitches/GoodAI-Market-Analysis-Pitch-Apr2026]]"]
+title: "Good AI Market Analysis Apr2026"
 created: 2026-07-07
-last_updated: 2026-07-07
-status: draft
-updated: 2026-07-16
+updated: 2026-07-20
+tags: [source, market-research, pitch, perth, sme, competitors, grants, good-ai]
+status: ingested
+source_file: .raw/goodai-market-analysis-apr2026.md
+source_of_record: "GoodAI-Market-Analysis-Pitch-Apr2026.md, 17 April 2026, Kevin Tan"
 ---
 
-# Source — Good AI Market Analysis & Pitch (April 2026)
+# Good AI Market Analysis Apr2026
 
-**Original:** `sources/pitches/GoodAI-Market-Analysis-Pitch-Apr2026.md`
-**Date:** April 17, 2026
-**Author:** Kevin Tan (Good AI)
-**Companion:** [[Kismet Feasibility Report Apr2026]], [[sources/Good AI Investor Pitch Apr2026]]
+Primary market-research document, [[Kevin Tan]], 17 April 2026. Extends [[sources/Kismet Feasibility Report Apr2026]] with three dimensions: Canva AI disruption, hire-vs-automate economics, and the updated grant landscape.
 
-Extends the Kismet Feasibility Report with three new dimensions: Canva AI disruption, hire-vs-automate economics, and updated government incentive landscape. Primary market research document for the Good AI × Kismet partnership pitch.
+> [!key-insight] Adoption rose; success didn't
+> AU SMBs using AI regularly: **64%** (from 39% mid-2024). "AI-enabled" — genuinely integrated into core operations: **5%**. Zero measurable ROI from generative AI: **95%**.
+>
+> **The 59% who are using AI and getting nothing are the addressable market.** The buying question has shifted from *"should we adopt?"* to *"why isn't ours working?"* — which is a diagnostic question, and diagnostics are what [[Good AI]] sells. This is the single most load-bearing sentence in the vault's market thesis.
 
----
+## Q1 2026 AU adoption (as source states)
 
-## 1. Q1 2026 AU AI Adoption — Key Numbers
-
-| Metric | Stat | Source |
+| Metric | Stat | Cited to |
 |---|---|---|
-| AU SMBs using AI regularly | **64%** (up from 39% mid-2024) | AI Lab Australia |
-| "AI-enabled" (integrated into core ops) | **5%** | ScaleSuite |
-| Zero measurable ROI from GenAI | **95%** | MIT (unchanged from prior year) |
+| AU SMBs using AI regularly | 64% (from 39% mid-2024) | AI Lab Australia |
+| "AI-enabled" (core ops) | 5% | ScaleSuite |
+| Zero measurable ROI from GenAI | 95% | MIT |
 | AI contribution to AU GDP | $21B/yr → $142B by 2030 | Tech Council of Australia |
-| Adoption by size (5-19 staff) | 40% | Dept of Industry |
-| Adoption by size (20-199 staff) | 68% | Dept of Industry |
+| Adoption, 5-19 staff | 40% | Dept of Industry |
+| Adoption, 20-199 staff | 68% | Dept of Industry |
 
-**The critical insight**: adoption rate went up; success rate didn't. The 59% who are "using AI but not getting results" are the addressable market. The question shifted from "should we adopt?" to "why isn't ours working?" See [[concepts/perth-sme-ai-market-sizing]] for TAM/SAM/SOM.
+The 95% figure corroborates [[sources/Australia AI Talent Gap Research]] (MIT Project NANDA) from an independent capture — two sources, same finding, six weeks apart.
 
----
+## Canva AI — component, not competitor
 
-## 2. Canva AI — The 2026 Disruption Signal
+Magic Studio now spans the full SME marketing lifecycle. April 2026 acquisitions: **Simtheory** (AI collaboration / agent management) and **Ortto** (customer data + marketing automation), plus MagicBrief, MangoAI, Doohly. Own design model since late 2025 generates editable layered designs rather than static images. Free / Pro $13/mo / Enterprise.
 
-Canva is no longer a template editor. Magic Studio now covers the full SME marketing lifecycle.
+**Read:** Canva validates the market by investing hundreds of millions in SME marketing automation, and simultaneously creates the *last-mile problem* — it generates content but does not schedule it, respond to reviews, nurture leads, or connect to Xero. **That integration layer is the product.** See [[Capability-Constraint Marketing Gap]].
 
-- **April 2026 acquisitions:** Simtheory (AI collaboration/agent management) + Ortto (customer data + marketing automation). Also acquired: MagicBrief, MangoAI, Doohly.
-- **Own design model** (late 2025): generates editable layered designs, not static images.
-- **Pricing:** Free tier / Pro $13/mo / Enterprise (unlimited AI credits, Canva Shield).
-- **Implication for Good AI**: Canva AI is a *component* not a competitor. It validates the market (Canva investing hundreds of millions in SME marketing automation) and creates the "last mile" problem — Canva generates content but doesn't schedule, respond to reviews, nurture leads, or connect to Xero. That integration layer is what Good AI sells.
+## Hire-vs-automate (Perth, 2026)
 
-See [[concepts/hire-vs-automate-economics]] for the pricing stack.
+Perth mid-level social media manager, all-in: **$110,000-$150,000/yr**. Good AI managed automation: **$3,156-$7,116/yr** — 4-10% of a hire, covering ~70% of repeatable execution. Full model: [[hire-vs-automate-economics]].
 
----
+ROI by sector, as source states: trades (12 staff) **508% Y1, 2.0-month payback** · professional services (30 staff) **596%, 1.7 months** · retail/hospitality (8 staff) **391%, 2.4 months**.
 
-## 3. Hire-vs-Automate Economics (Perth, 2026)
+## Grants — updated April 2026
 
-For Perth SMEs, the business case for automation over hiring is stark.
-
-**Social media manager cost (Perth, mid-level, all-in):** $110,000–$150,000/year
-**Good AI managed automation (AI Social Multiplier):** $3,156–$7,116/year
-
-That's **4–10% of a full-time hire** covering ~70% of the repeatable execution tasks. See [[concepts/hire-vs-automate-economics]] for full breakdown.
-
-**ROI by sector (Good AI implementations):**
-- Trades (12-staff): **508% Year 1 ROI**, 2.0-month payback
-- Professional services (30-staff): **596% Year 1 ROI**, 1.7-month payback
-- Retail/hospitality (8-staff): **391% Year 1 ROI**, 2.4-month payback
-
----
-
-## 4. Government Grants — Updated April 2026
-
-**New programs (post-feasibility report):**
-
-| Program | Funding | Positioning for Good AI |
+| Program | Funding | Positioning |
 |---|---|---|
-| AI Adopt Program (Federal) | $3M–$5M, 50% matched | Partner with or service clients through AI Adopt Centre |
+| AI Adopt Program (Federal) | $3M-$5M, 50% matched | Partner with / service clients through an AI Adopt Centre |
 | SMEC AI Program (Federal) | Varies | SME AI adoption centre + AI Studio |
-| Industry Growth Program (Federal) | $50K–$5M matched | For clients under $20M turnover scaling AI |
-| Digital Solutions Program (Federal) | ~$44 for 4hrs advisory | Gateway for client ID — clients who've had first taste, need deeper implementation |
+| Industry Growth Program (Federal) | $50K-$5M matched | Clients under $20M turnover scaling AI |
+| Digital Solutions Program (Federal) | ~$44 for 4hrs advisory | Gateway for client identification |
 
-**Grant strategy by client type:**
-- Trades: WA CVSP + Industry Growth Program combo
-- Professional services: Digital Solutions Program as entry → Good AI as follow-through
-- Any SME under $20M: Industry Growth Program matched grants for automation builds
+Strategy by client type: trades → WA CVSP + Industry Growth combo; professional services → Digital Solutions as entry, Good AI as follow-through. Complements [[WA Local Capability Fund]] and [[Grant-Ready Suite]].
 
----
+## Competitive landscape — Perth, April 2026
 
-## 5. Competitive Landscape — Perth AI Automation (April 2026)
-
-Full competitor set from this document (extends [[sources/Good AI Competitive Analysis Apr2026]] — original is .docx):
-
-| Competitor | Entry Price | Model | Good AI Advantage |
+| Competitor | Entry | Model | Good AI advantage |
 |---|---|---|---|
-| Team 400 | ~$25,000 | Enterprise project-based | 15x cheaper at entry; can't serve micro-SMEs |
+| Team 400 | ~$25,000 | Enterprise project | 15× cheaper at entry; they can't serve micro-SMEs |
 | Solution Minds | Enterprise-only | IBM/analytics consulting | Different market (ASX-listed) |
-| Lakestone.ai | ~$4,500 | Remote AI collective | 3x cheaper; no retainer model |
-| Source Digital | $3,500–$25,000 | Project-based | Comparable mid-range; Good AI differentiates on retainer + channel model |
-| Spruik | $2,500+ ($2,000/mo) | n8n/Make/Zapier sub | Higher ongoing cost; Good AI build+retainer is more capital-efficient |
-| Forge & Lever | ~$3,000+ | SMB-focused, custom AI | Similar segment; Good AI differentiates via channel + productised catalogue |
-| SureClaw | Unknown | Trades/real estate automation | Closest positioning overlap; unclear pricing/delivery |
-| AI Agency Perth | Unknown | AI agents, strategy consulting | New entrant, limited track record |
-| Inovarc AI | Unknown | "Next-generation" solutions | Marketing-heavy, limited pricing transparency |
-| Ripper IT | Unknown | IT services + AI add-on | Not specialist; IT firm adding AI |
+| Lakestone.ai | ~$4,500 | Remote AI collective | 3× cheaper; no retainer model |
+| Source Digital | $3,500-$25,000 | Project-based | Comparable mid-range; differentiate on retainer |
+| Spruik | $2,500+ ($2,000/mo) | n8n/Make/Zapier sub | Higher ongoing cost |
+| Forge & Lever | ~$3,000+ | SMB custom AI | Similar segment; differentiate on productised catalogue |
+| SureClaw | Unknown | Trades/real-estate automation | **Closest positioning overlap** |
+| AI Agency Perth · Inovarc AI · Ripper IT | Unknown | New entrants / IT-plus-AI | Limited track record or not specialist |
 
-**Structural gap Good AI fills:** sub-$3,500 market is effectively unserved by credible local operators. No Perth player combines: productised catalogue + recurring retainer + channel partnership strategy + local infrastructure.
+**The structural gap:** the sub-$3,500 market is effectively unserved by credible local operators. No Perth player combines a productised catalogue, a recurring retainer, a channel partnership strategy, and local infrastructure.
 
----
+## Target personas
 
-## 6. Target Personas
+Four, each with entry product and expansion path: **Overwhelmed Tradie Owner** (5-20 staff, $1M-$5M) → AI Voice Receptionist or Cash Flow Accelerator · **Growth-Stage Professional Services Principal** (10-50 staff, $2M-$15M) → Client Onboarding Specialist or Readiness Assessment · **Retail/Hospitality Owner** (3-15 staff, $500K-$3M) → Local Reputation Guardian or AI Social Multiplier · **Kismet CFO Advisory Client** ($5M-$50M) → Readiness Assessment $5K-$10K via Kismet.
 
-Four buyer personas defined (with entry product + expansion path for each):
-1. **The Overwhelmed Tradie Owner** — 5-20 staff, $1M-$5M. Entry: AI Voice Receptionist or Cash Flow Accelerator.
-2. **The Growth-Stage Professional Services Principal** — 10-50 staff, $2M-$15M. Entry: Client Onboarding Specialist or Readiness Assessment.
-3. **The Retail/Hospitality Owner Fighting for Visibility** — 3-15 staff, $500K-$3M. Entry: Local Reputation Guardian or AI Social Multiplier.
-4. **The Kismet CFO Advisory Client** — $5M-$50M. Entry: Readiness Assessment ($5K-$10K through Kismet). ⚠ Channel dead — projections at-risk.
+## The revenue model — now structurally void
 
----
+> [!contradiction] The pricing waterfall assumes a channel that no longer exists
+> Section 7 defines a Good AI × Kismet revenue split: qualification by a Kismet BDM (no charge) → Readiness Assessment $2K-$10K (Kismet 60-100%) → Implementation Build $1,500-$8,500 (Good AI 80-85%, Kismet 15-20% referral) → Managed Retainer $150-$850/mo (Good AI 85%, Kismet 15% ongoing).
+>
+> **[[Kismet Channel Removal Decision]] is locked** — the engagement is dead, $10K unpaid, and [[Lead Engine]] replaces the channel. Persona 4 and the entire waterfall are therefore **historical, not current pricing canon**. The retainer band quoted here ($150-$850/mo) also conflicts with the $149-$499/mo tiers in [[Voice Managed Tiers]] and [[Financials 2026]].
+>
+> Everything else in this document — adoption stats, competitor table, personas 1-3, grants — survives the channel's death intact and remains the best market evidence in the vault.
 
-## 7. Pricing Model — Good AI × Kismet Revenue Waterfall
+> [!gap] Open
+> `[NEEDS KEV]` — Section 10 case-study templates carry placeholder `[X]` values; populate from the first three completed engagements before any sales use. Verify the 64% adoption figure is still current at launch — this market moves fast. Competitor set here (Source Digital, Spruik, Forge & Lever) postdates [[sources/Good AI Competitive Analysis Apr2026]] and should supersede it.
 
-⚠ **Kismet channel dead** — this waterfall requires re-basing for direct/Upwork channel.
+## Related
 
-| Stage | Owner | Price | Split |
-|---|---|---|---|
-| Qualification + Intro | Kismet BDM | Embedded in advisory | No charge |
-| Readiness Assessment | Kismet (Kev delivers) | $2K–$10K | Kismet 60–100%; Good AI earns delivery fee |
-| Implementation Build | Good AI | $1,500–$8,500 | Good AI 80–85%; Kismet 15–20% referral |
-| Managed Retainer | Good AI | $150–$850/mo | Good AI 85%; Kismet 15% ongoing |
-| Expansion / Upsell | Joint | Variable | Same split |
-
----
-
-## 8. Review Items
-
-- **[NEEDS KEV]** — Case study templates have placeholder `[X]` values. Populate with first 3 completed client engagements before using in sales collateral.
-- Verify that the 64% AU AI adoption figure (AI Lab Australia) is still latest as of July 2026 launch.
-- The competitor list includes Source Digital, Spruik, Forge & Lever — update competitive positioning section of [[Good AI]] entity.
-
----
-
-## Connections
-
-- [[concepts/perth-sme-ai-market-sizing]] — TAM/SAM/SOM from the funding pitch companion
-- [[concepts/hire-vs-automate-economics]] — Section 3 expanded into concept page
-- [[concepts/SME Agentic Automation Architecture]] — architectural basis; hire-vs-automate confirms thesis numerically
-- [[Australia AI Talent Gap Research]] — talent shortage data that validates Perth premium pricing
-- [[sources/Good AI Investor Pitch Apr2026]] — companion investor document
-- [[Kismet Feasibility Report Apr2026]] — companion feasibility report
+[[perth-sme-ai-market-sizing]] · [[hire-vs-automate-economics]] · [[Capability-Constraint Marketing Gap]] · [[sources/Australia AI Talent Gap Research]] · [[sources/Kismet Feasibility Report Apr2026]] · [[sources/Good AI Investor Pitch Apr2026]] · [[sources/Good AI Competitive Analysis Apr2026]] · [[Kismet Channel Removal Decision]] · [[Lead Engine]] · [[Voice Managed Tiers]] · [[Build Offers]] · [[Grant-Ready Suite]] · [[WA Local Capability Fund]] · [[Allied Health SMB Vertical]] · [[Good AI]] · [[Kevin Tan]]

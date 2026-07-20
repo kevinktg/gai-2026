@@ -82,3 +82,8 @@ For reference — the automation options that back the hire-vs-automate argument
 
 [[sources/SME Automation Strategy Research Plan]] (2026-05-20) supplies the delivery-side numbers, as source states: WA job-vacancy crunch ~10% (above national), Perth CPI ~4.9%, admin assistant base \.46/hr → fully burdened **>\/yr (~\/hr true cost)**. Cost asymmetry on a 15-page tender: **\.05-0.15 API vs \-240 human** (4-6 hrs). Claimed deployment outcomes: 30-60% opex reduction, 15-20 hrs/week saved, payback 6-12 months, Y1 ROI >300%.
 
+
+## Why hiring is not the alternative
+
+[[sources/Australia AI Talent Gap Research]]: the shortfall is projected **>1M tech workers by 2030**, and ~44% of qualified permanent migrants already work below skill level (47,000 engineers underutilised, ~\ lost productivity each). The comparison on this page is not automate-vs-hire — it is automate-vs-**fail-to-hire**.
+

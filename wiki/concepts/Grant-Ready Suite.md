@@ -38,3 +38,8 @@ One Pager publication gate still open (Voice Mid minutes, Fractional price, demo
 - [[Financials 2026]] — financial treatment
 - [[Company Canon 2026-06]] — Aid mission layer
 - [[Launch Direction]] — part of launchable-now stack
+
+## Evidence base
+
+Grant applications lean on documented need. [[sources/Business Process Discovery Framework]]'s Process Audit Report is the supporting artifact; [[sources/Australia AI Talent Gap Research]] supplies the macro justification (>1M tech-worker shortfall by 2030, 95% zero-ROI on ungoverned genAI).
+

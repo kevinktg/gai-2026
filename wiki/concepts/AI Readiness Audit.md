@@ -37,3 +37,8 @@ The workshop in [[sources/NotebookLM Workshop One-Pager]] credits its $2,400 fee
 ## Related
 
 [[sources/Demo Audit Allied Health]] · [[sources/SMB AI Opportunity Audit Skill]] · [[sources/NotebookLM Workshop One-Pager]] · [[Lean Proposal Logic]] · [[Diagnostic Discovery]] · [[Discovery Framework]] · [[Allied Health SMB Vertical]] · [[Good AI]] · [[Kevin Tan]]
+
+## Long-form sibling
+
+This is the productised short form. The 5-day consultative long form is [[sources/Business Process Discovery Framework]] — same diagnostic instinct, same 'recommend what's right, not what bills' rule, different price point. See [[Workshop Wedge Offer Ladder]].
+

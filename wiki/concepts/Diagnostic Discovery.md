@@ -54,3 +54,7 @@ Arguments against:
 
 
 - Method sibling of the packaged [[AI Readiness Audit]] (see [[sources/Demo Audit Allied Health]]).
+## Methodology siblings
+
+Fast AI-assisted variant of the diagnostic. Long consultative form: [[sources/Business Process Discovery Framework]]. Productised middle: [[AI Readiness Audit]] / [[sources/SMB AI Opportunity Audit Skill]].
+

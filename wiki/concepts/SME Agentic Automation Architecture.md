@@ -95,3 +95,8 @@ The recommended UX ("speak it / click one button, we did the rest") aligns with 
 - [[Discovery Framework]] — 5-day diagnostic that precedes a build engagement
 - [[sources/SME Automation Strategy Research Plan]] — source document
 - [[Good AI Market Strategy Refinement]] — confirms ServiceM8 n8n integration for trades vertical
+
+## Doctrinal basis
+
+The security posture in this architecture descends from [[sources/Solo Founder Architecture]] — local-first MCP execution and the NSA Nov-2024 threat model (tool poisoning, unverified task propagation, the 'Fragile Bridge'). [[sources/SME Automation Strategy Research Plan]] is where that threat model becomes three concrete failure modes with fixes.
+

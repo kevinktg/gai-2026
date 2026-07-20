@@ -49,3 +49,8 @@ This is the 5-day consultative long form. [[AI Readiness Audit]] is the producti
 ## Sources
 
 - [[Business Process Discovery Framework]] — full methodology doc
+
+## Canonical source
+
+The methodology document behind this page is [[sources/Business Process Discovery Framework]] (v1.0, May 2026, [[Kevin Tan]]) — it holds the scoring matrix, the decision tree, and the AP Tech worked example that this summary does not reproduce.
+

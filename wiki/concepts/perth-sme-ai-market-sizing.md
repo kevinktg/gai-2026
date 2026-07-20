@@ -78,3 +78,8 @@ Revenue most sensitive to: (1) assessment→implementation conversion rate, (2) 
 
 [[sources/SME Automation Strategy Research Plan]] adds WA 2026 operating context to the market model: vacancy crunch ~10%, Perth CPI ~4.9%, and rising regulatory load (July 2026 Payday Super, SMS Sender ID registration, Essential Eight expectations) — each a compliance-driven trigger for SME automation spend.
 
+
+## Macro evidence base
+
+[[sources/Australia AI Talent Gap Research]] supplies the demand-side force under this sizing: a projected **>1,000,000 tech-worker shortfall by 2030**, most acute in data/ML engineering and the `Business Analyst translator` role that bridges tech and business. That scarcity is what makes the SAM real — SMEs cannot hire the capability at any price, and the enterprise fix (skilled migration + in-house upskilling programs at CBA/Telstra scale) is unavailable to them. The 95% zero-measurable-return finding on generative AI [MIT Project NANDA] is the reason the serviceable share concentrates on data-readiness and workflow integration rather than model access.
+

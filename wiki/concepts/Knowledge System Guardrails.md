@@ -20,3 +20,8 @@ These operationalise the [[NotebookLM Trust Decision]] and keep the workshop cle
 
 ## Related
 [[sources/NotebookLM Workshop One-Pager]] · [[AI Knowledge-Ops Day]] · [[NotebookLM]] · [[Australian Privacy Reforms 2025-26]] · [[NotebookLM Trust Decision]]
+
+## Infrastructure-layer counterpart
+
+These guardrails govern knowledge systems; their infrastructure equivalents are in [[sources/Solo Founder Architecture]] (tool poisoning, unverified task propagation) and [[sources/SME Automation Strategy Research Plan]] (dual-LLM sandbox, ephemeral per-execution OAuth, deterministic circuit breaker).
+
