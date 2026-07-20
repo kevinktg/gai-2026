@@ -13,10 +13,10 @@ All counts filesystem-derived (Read/Glob/Grep). `obsidian backlinks` NOT used �
 
 ## Summary
 - Pages scanned: **212** (`wiki/**/*.md`)
-- Checks run: 1-8. Check 9 skipped (no `.vault-meta/address-counter.txt`). Check 10 skipped (no `scripts/tiling-check.py`).
-- Real issues (excluding by-design templates/machinery): **~15**
-- Auto-fixed: 0 (lint observes only)
-- Needs review: all
+- Checks run: 1-8 + naming + writing-style + dashboard. Checks 9 & 10 skipped by detection (no address counter, no tiling script).
+- Dead links: **0** · Missing pages: **0** · Stale claims: **0 open** · Empty sections: **0** (first scan's 21 were false positives) · Orphans: **0 actionable** (3 fixed this run).
+- Fixed this run: 3 orphan links, `purpose.md` frontmatter, `hot.md` stale line, dashboard refresh.
+- **1 open action, needs Kev:** 8 duplicate filenames (canonical-folder decision). Plus report-only: 7 kebab-case filenames, 2 infra docs sans frontmatter.
 
 ## Findings by severity (skill How-to-think §4/§9 — tier by impact, not ease)
 
