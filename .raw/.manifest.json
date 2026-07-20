@@ -86,6 +86,36 @@
       "pages_updated": [
         "wiki/sources/SMB AI Opportunity Audit Skill.md"
       ]
+    },
+    "03/voice-agent-architecture-deep-dive.md": {
+      "hash": "38dc2d9f6d36a1c53af8c808b350154d",
+      "ingested_at": "2026-07-20",
+      "batch": "reingest-2026-07-20",
+      "status": "reingested",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/Voice Agent Architecture Deep Dive.md"
+      ]
+    },
+    "03/pricing-canon-service-list.md": {
+      "hash": "160db1a0ec8b12fedda73416c4d362d2",
+      "ingested_at": "2026-07-20",
+      "batch": "reingest-2026-07-20",
+      "status": "reingested",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/Pricing Canon Service List.md"
+      ]
+    },
+    "03/sme-automation-strategy-research-plan.md": {
+      "hash": "e3b37dd451fcc6ca4259774be0b71215",
+      "ingested_at": "2026-07-20",
+      "batch": "reingest-2026-07-20",
+      "status": "reingested",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/SME Automation Strategy Research Plan.md"
+      ]
     }
   },
   "missing": {

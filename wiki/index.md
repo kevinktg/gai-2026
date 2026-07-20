@@ -114,6 +114,11 @@ Master catalog. Updated on every ingest. **203 markdown pages on disk** (filesys
 
 **2026-07-20 re-ingest (9 sources — the 2026-07-19 "gated" batch, re-done after the gate was found invalid):**
 
+*Delivery + pricing canon re-ingested from `03\.raw\` (the canonical inbox):*
+- [[sources/Voice Agent Architecture Deep Dive]] — [[Trillet]]/Zerodue teardown; GKE-native stack, Crews multi-agent, $0.12/min, competitive TCO table. **Traces the origin of the wrong 99.99% SLA figure** — the doc itself said to anchor to Trillet's published 99.97%, and that instruction went unfollowed for six weeks
+- [[sources/SME Automation Strategy Research Plan]] — the actual delivery blueprint behind the voice front door; Next.js→n8n→Gemini→MCP→GWS CLI→Supabase, the "Fragile Bridge" security audit (3 failure modes), Invisible Prompt Framework, WA 2026 unit economics
+- [[sources/Pricing Canon Service List]] — the anti-fabrication pricing law: every customer-facing slot stays `[NEEDS KEV]` until finalised, no stale figure carried forward
+
 *In-scope client-facing deliverables (`deliverables\`, `skills\`) — all four complete:*
 - [[sources/Demo Audit Allied Health]] — worked demonstration of [[AI Readiness Audit]] on a composite Perth allied-health practice; 5 silos, [[Five Questions Rule]], priced [[Three-Phase AI Roadmap]] ($2.6-3.9K Phase 1), memo + lean proposal. Secondary attributions flagged for primary-source retrieval before it ships
 - [[sources/Engagement Terms]] — 6 clauses; [[40-40-20 Payment Structure]], [[Delivery on Payment]], [[Adoption Clause]], [[Scope Discipline]], [[Kill Fee and Pause]]
