@@ -46,9 +46,19 @@ P-tier definitions not specified in source — `[NEEDS KEV]` define P1/P2/P3 sev
 - `[NEEDS KEV]` — Define backup contact for "founder sick >24h" scenario (currently a gap in continuity planning)
 - `[NEEDS KEV]` — Pin CRM tool; source notes "Notion DB or simple tracker" as TBD
 
+### Contractual anchors (cross-reference gap closed 2026-07-20)
+
+- The **30-day check-in** is not just a retention touch — under [[sources/Engagement Terms]] §3 the [[Adoption Clause]] makes decision-maker attendance at training a *completion criterion*, with the engagement deemed complete as delivered after 30 days. The ops calendar and the contract clock are the same clock.
+- **Post-completion "can you just look at this"** requests bill at day rate per the same clause — the boundary this SOP's P1/P2/P3 support tiers sit inside.
+- **[[Delivery on Payment]]**: admin keys and source files transfer only on final payment, which constrains the activation step above.
+- The 48-hour deployment SLA is downstream of [[Trillet]]'s **99.97%** canonical uptime — see [[Voice Operating Layer]] (figure corrected 2026-07-20).
+
 ## Related
 
 - [[Sales SOP]] — upstream (handoff source)
+- [[sources/Pre-Engagement Discovery SOP]] — the qualification gate at the far upstream end of this chain
+- [[sources/Engagement Terms]] — contractual frame for completion, support billing, and key transfer
+- [[Adoption Clause]] — makes the 30-day check-in a completion criterion
 - [[Trillet]] — consulted on technical incidents; 99.97% SLA underpins this delivery target
 - [[Voice Offer]] — primary deliverable being deployed
 - [[Voice Operating Layer]] — technical stack being operated
