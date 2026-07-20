@@ -7,6 +7,14 @@ updated: 2026-07-20
 tags: [meta, log]
 ---
 
+## [2026-07-20] lint | Full 10-check lint on filesystem figures — `meta\lint-report-2026-07-20.md` supersedes the 07-19 report
+
+Checks 1-8 complete, 9 and 10 correctly skipped (no address counter, no ollama). **Check 3 complete and remediated**: [[Voice Operating Layer]] SLA 99.99%→99.97%, downtime recomputed ~53min→~13min (both original figures were internally inconsistent — 99.99% is ~4.3min/month). **Check 5 complete**: reciprocal-link repairs on [[AI Readiness Audit]], [[Lean Proposal Logic]], [[Discovery Framework]], [[Sales SOP]], [[Operations SOP]], [[Tier 1 Hybrid Packaged Solution]]; a systematic unlinked-mention scan then returned nothing further, so the cross-reference well is dry. **New check 0 added — instrument validity**: the 07-19 backlink figures are unusable because the CLI measured vault 02.
+
+New duplicate found: `Company Build Status.md` carries the title and H1 of [[sources/Company Build Status by Domain]] — one 2026-06-15 register, two pages. Flagged, not merged (`[NEEDS KEV]` canonical choice).
+
+Diagnosis on the 29 source pages below 8 crosslinks: **not under-linked, under-sourced.** 8 are dead-engagement Kismet archive, 5 have unread `.docx` sources, 1's PDF was never delivered, 15 are genuine single-reference pages. **42 of 50 source pages have no raw file on disk**, so the hash box is unachievable for them until originals are supplied. (op by: Claude Code / Opus 4.8, Kev live session)
+
 ## [2026-07-20] audit | **The 2026-07-19 "CLI-gated ≥8" record is INVALID — gate measured the wrong vault**
 
 Verified this session: Obsidian's active vault is `02\08-Model-Handbook-2026` (1135 files; folders `04-MBTI-TEST`, `03-PIQUE-TEST`, `02-FAB-R-TEST`), **not** 03. `obsidian backlinks file="Trillet" total` → *File not found*; `file="Good AI"` → *File not found*; `vault="03"` is silently ignored and returns the same 1135. Every backlink number in `STATE.md:72`, `meta\lint-report-2026-07-19.md`, and `memory\071926-opus48-vaulthandoff-R8-ingest.md` was counted inside a vault the pages do not live in. True filesystem counts at session start: Demo Audit 15, MBTI 8, Technique Honesty 8 (pass) · Pique 7, Transparency 7, Fabrication Curve 7, Engagement Terms 5, NotebookLM Workshop 4, SMB Audit 4 (**fail**). Claimed values had been 23/20/15/18/14/13/16/10/12.
