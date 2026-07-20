@@ -130,6 +130,26 @@
       "pages_updated": [
         "wiki/sources/Australia AI Talent Gap Research.md"
       ]
+    },
+    "03/goodai-market-analysis-apr2026.md": {
+      "hash": "0b5908c10597873e97ebcaae4ac0b782",
+      "ingested_at": "2026-07-20",
+      "batch": "reingest-2026-07-20",
+      "status": "reingested-2026-07-20",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/Good AI Market Analysis Apr2026.md"
+      ]
+    },
+    "03/launch-financial-statements.md": {
+      "hash": "0b66944fe085f6dfcaff825663debf8f",
+      "ingested_at": "2026-07-20",
+      "batch": "reingest-2026-07-20",
+      "status": "reingested-2026-07-20",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/Launch Financial Statements.md"
+      ]
     }
   },
   "missing": {
