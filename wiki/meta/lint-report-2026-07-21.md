@@ -42,6 +42,7 @@ All counts filesystem-derived (Read/Glob/Grep). `obsidian backlinks` NOT used �
 1. **Monetization backfill (2026-07-19) duplicated instead of linked** → root of 7 of 8 dupe filenames. It copied concept pages into `monetization/` rather than linking the existing concept. Process fix: backfill should link canon, not fork it.
 2. **`(Source)` suffix pages get self-linked** → `AIANT Framework.md` pointed its own Sources bullet at `[[AIANT Framework]]` (itself) instead of `[[AIANT Framework (Source)]]`, orphaning the real source. Process fix: ingest must verify a source-page link resolves to the source file, not the concept.
 3. **Reciprocal-link debt** (known, 07-20) is the same class as orphans — outbound links written, inbound never drawn. This is the recurring disease the failure logs name; orphan count is its lint signature.
+4. **The lint tool itself lied first (empty-section detector).** A naive "heading followed by heading = empty" rule false-positived 21 sections, including a HIGH severity claim I put in this report. Caught only by reading the actual file (`Company One Pager ## Pricing` had full tables). Lesson (mirrors the vault failure logs): verify the instrument before trusting its output — a lint finding is a claim, not a fact, until the page is read. Detector fixed to require no-body-AND-no-child.
 
 ## Orphan Pages (14 → 11 after fixes; 0 actionable content orphans)
 3 real content orphans FIXED this run (verified by re-count, inbound now ≥1):
