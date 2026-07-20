@@ -29,3 +29,8 @@ Agents produce artifacts (pages, mockups, sites) without building the **substrat
 3. When Kev points at existing design assets, the FIRST deliverable is the design system extracted from them, not another artifact.
 
 `[NEEDS KEV: recreated brand + open-design audit results → .raw\ for ingest]`
+
+## Register confirmation
+
+[[sources/Company Build Status by Domain]] (2026-06-15) scores Brand & voice as **canon on voice, ◔ partial on design** — 'no formal design-system doc'. This gap is therefore a *registered* domain deficiency, not an ad-hoc observation, and sits in tier 2 of that register's extraction order ('fill the thin').
+

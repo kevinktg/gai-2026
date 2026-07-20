@@ -40,3 +40,8 @@ source_file: company-canon-2026-06.md
 - [[Company One Pager]] — client-facing summary derived from this doc
 - [[Voice Offer]] — voice product positioning
 - [[Build Offers]] — productised build tiers
+
+## Build register
+
+[[sources/Company Build Status by Domain]] (2026-06-15) audits which domains actually reach this canon: Finance and Governance ✅ canon-grade, Operations and Marketing ◐ stale against the superseded 7-tier/Kismet model, Sales ◔ with no playbook, HR ☐ not started. It also records the **~19-plugin financial-services arsenal** as a deferred but real asset.
+

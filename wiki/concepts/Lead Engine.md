@@ -59,3 +59,8 @@ High. Without a functioning lead engine, the Y1 financial projections in [[Finan
 
 The channel this supersedes had a fully specified revenue model — [[sources/Good AI Market Analysis Apr2026]] §7: Kismet BDM qualification, 60-100% of the Readiness Assessment to Kismet, 15-20% build referral, 15% ongoing retainer. [[Kismet Channel Removal Decision]] voided it. Consequence for finance: [[sources/Launch Financial Statements]] projections still embed the Kismet contribution and require re-basing to direct-only before any target derived from them is trusted.
 
+
+## The domain damage it has to repair
+
+[[sources/Company Build Status by Domain]] scores Sales as **◔ partial with no current playbook** — because *the playbook was the channel*. Operations and Marketing are both **◐ STALE** for the same reason: built on the 7-tier/Kismet model. Lead Engine is the replacement architecture, but no operational sales process has yet been written against it.
+
