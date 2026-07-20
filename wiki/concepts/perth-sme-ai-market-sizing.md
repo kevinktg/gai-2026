@@ -73,3 +73,8 @@ Revenue most sensitive to: (1) assessment→implementation conversion rate, (2) 
 - [[Financials 2026]] — current authoritative projections (updated post-pitch)
 - [[Launch Financial Statements]] — Y1/Y2/Y3 scenarios with Kismet removed
 - [[Good AI]] — the company this market serves
+
+## Delivery-side corroboration
+
+[[sources/SME Automation Strategy Research Plan]] adds WA 2026 operating context to the market model: vacancy crunch ~10%, Perth CPI ~4.9%, and rising regulatory load (July 2026 Payday Super, SMS Sender ID registration, Essential Eight expectations) — each a compliance-driven trigger for SME automation spend.
+

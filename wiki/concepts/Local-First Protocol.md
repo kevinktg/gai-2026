@@ -54,3 +54,8 @@ This is internal doctrine, not a client offer. But it informs:
 ## Sources
 
 - [[Solo Founder Architecture]] — source summary
+
+## Applied in delivery
+
+[[sources/SME Automation Strategy Research Plan]] operationalises this doctrine: local MCP execution via GWS CLI rather than cloud-broker access, ephemeral per-execution OAuth tokens purged after use, and a dual-LLM sandbox so untrusted document content never reaches a privileged agent. Its rejection of white-label builders (Taskade Genesis, Insighto, Exei) is a local-first argument — those platforms cannot do secure ephemeral OAuth or local execution.
+

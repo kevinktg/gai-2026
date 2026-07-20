@@ -51,3 +51,8 @@ The Sovereign tier justifies a price premium over Standard/Premium. Specific pri
 - [[Voice Offer]] — the product the framework wraps
 - [[Good AI Market Strategy Refinement]] — source document (confidence: PRIS exemption 10/10)
 - [[WA Local Capability Fund]] — grant pathway that pairs with Premium/Sovereign tier sales
+
+## Infrastructure evidence
+
+[[sources/Voice Agent Architecture Deep Dive]] supplies the compliance and residency substrate the tiers are sold against: [[Trillet]] active-active APAC/NA/EMEA, HMAC-signed webhooks, self-hosted GKE, and a documented degradation hierarchy (full AI → human queue via CTI → IVR/PBX failover → voicemail).
+

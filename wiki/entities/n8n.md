@@ -15,3 +15,8 @@ A 2026-07-17 proposal draft ([[sources/Lean Proposal Logic (Ideate 63-73)]]) pro
 
 ## Related
 - [[Kismet Phase 3 Stack Integration]] · [[Notion]] · [[JustCall]] · [[SME Agentic Automation Architecture]] · [[sources/Lean Proposal Logic (Ideate 63-73)]]
+
+## Source lineage
+
+n8n is the orchestration layer in Good AI's delivery architecture per [[sources/SME Automation Strategy Research Plan]]: Next.js portal → middleware → **n8n webhook (async, `session_id`)** → Gemini → MCP → GWS CLI → Supabase. That source also carries the critical operational warning — **never store OAuth tokens in n8n's credential store**; it is a single point of catastrophic failure and an npm supply-chain target. Use an external secrets manager with ephemeral per-execution tokens. Long-running jobs use the Wait-node + `resume_url` 'Teleport' pattern for human-in-the-loop approval.
+

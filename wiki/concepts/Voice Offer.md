@@ -51,3 +51,8 @@ Sell the **output** (a working voice agent) not the integration. Fixed monthly p
 - [[Build Offers]] — the complementary build-side offer
 - [[Grant-Ready Suite]] — grant-eligible bundle
 - [[Launch Direction]] — included in launchable-now offer stack
+
+## Technical basis
+
+[[sources/Voice Agent Architecture Deep Dive]] is the teardown underpinning this offer: [[Trillet]] as a GKE-native platform (not an API wrapper), flat \.12/min, sub-1.5s latency, Crews multi-agent hand-off, and active-active APAC/NA/EMEA with a structured degradation hierarchy. It also supplies the honest local caveat — AU suburb-name word-error-rate drift (*Joondalup*, *Innaloo*) requiring knowledge-base tuning before any Perth go-live.
+

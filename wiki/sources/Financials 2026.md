@@ -73,3 +73,7 @@ Likely net Y1: +$2K.
 - [[Voice Offer]] — voice tier details
 - [[Trillet]] — voice cost infrastructure
 - [[Grant-Ready Suite]] — grant bundle details
+
+> [!contradiction] Pricing authority conflict
+> This document publishes concrete prices; [[sources/Pricing Canon Service List]] (PRICING-CANON, 2026-06-12) declares **no price canon until Kev finalises**, under an anti-fabrication law that forbids carrying a stale figure forward. Both are current. Working resolution per that source: published voice and build tiers are *provisional-launchable*; fractional, lead-engine, and Mid/Custom sit behind 'Book a call'. \[NEEDS KEV]\ — resolve which register holds authority.
+

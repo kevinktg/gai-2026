@@ -77,3 +77,8 @@ For reference — the automation options that back the hire-vs-automate argument
 - [[Build Offers]] — the other key product
 - [[Good AI]] — the company making this argument
 - [[concepts/SME Agentic Automation Architecture]] — what's being built/delivered
+
+## Corroborating WA 2026 figures
+
+[[sources/SME Automation Strategy Research Plan]] (2026-05-20) supplies the delivery-side numbers, as source states: WA job-vacancy crunch ~10% (above national), Perth CPI ~4.9%, admin assistant base \.46/hr → fully burdened **>\/yr (~\/hr true cost)**. Cost asymmetry on a 15-page tender: **\.05-0.15 API vs \-240 human** (4-6 hrs). Claimed deployment outcomes: 30-60% opex reduction, 15-20 hrs/week saved, payback 6-12 months, Y1 ROI >300%.
+

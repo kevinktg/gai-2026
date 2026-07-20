@@ -32,3 +32,10 @@ sources: ["[[sources/Good AI SEA Business Plan Redraft]]", "[[sources/Financials
 - [[Trillet]] — backend vendor
 - [[Financials 2026]] — margin table
 - [[Grant-Ready Suite]] — bundles this offer for WA grant-eligible clients
+
+## Cost basis and pricing authority
+
+[[sources/Voice Agent Architecture Deep Dive]] gives the margin story: Trillet Agency all-in at **\,499/mo** for a 10,000-min cohort against \,750-\,600 for wrapper competitors (Synthflow, VoiceAIWrapper, ChatDash, Stammer AI). Flat \.12/min with no upstream markup.
+
+[[sources/Pricing Canon Service List]] governs what may be quoted: published voice tiers are **provisional-launchable**, and **\ = 800 min still carries a confirm flag**.
+

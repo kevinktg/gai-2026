@@ -16,3 +16,8 @@ The article's **Hard Wall Questions** probe the gap ("I don't know" acceptable, 
 
 ## Related
 [[sources/The Technique Honesty Test]] · [[Context Shearing]] · [[Fabrication Threshold]] · [[AIANT Framework]]
+
+## Quantified
+
+[[sources/SME Automation Strategy Research Plan]] gives the gap a number: a 15-page tender costs **\.05-0.15 in API** against **\-240** of human time. The constraint was never capability — it is that SMEs cannot see the asymmetry until someone prices both sides for them.
+

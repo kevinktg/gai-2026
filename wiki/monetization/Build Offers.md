@@ -30,3 +30,8 @@ sources: ["[[sources/Financials 2026]]", "[[sources/Company Canon 2026-06]]", "[
 - [[Voice Offer]] — complementary recurring offer
 - [[Financials 2026]] — margins and projections
 - [[Kismet Finance Group]] — real (bespoke) delivery precedent, different pricing
+
+## Pricing authority
+
+[[sources/Pricing Canon Service List]] classes published build tiers as **provisional-launchable** — quotable, but not yet canon. Mid and Custom remain \[NEEDS KEV]\ behind 'Book a call'. Delivery model and unit economics: [[sources/SME Automation Strategy Research Plan]].
+
