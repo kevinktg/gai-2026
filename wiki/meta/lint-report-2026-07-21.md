@@ -58,8 +58,18 @@ No dead links in content pages. The two hits — `[[links]]` (`hot.md`), `[[wiki
 ## Missing Pages (0 real)
 No concept mentioned in 3+ content pages lacking a page. (Only hit was the `wikilinks` placeholder.)
 
-## Cross-Reference Gaps
-Not exhaustively scanned this pass (needs per-entity mention sweep). Deferred — the reciprocal-backlink debt from 07-20 (`AI Readiness Audit`, `Lean Proposal Logic`, `Discovery Framework`) is already repaired per `STATE.md:73`.
+## Cross-Reference Gaps (check 5 — RAN, report-only)
+Scanned every content page for entity-name mentions carrying zero wikilink to that entity anywhere on the page. Raw metric over-reports: the link-once convention (link first mention, prose thereafter) is correct style, so a high count is not a defect. True zero-link mentions in ≥2 content pages:
+
+| Entity | Pages with a mention but no link | Note |
+|---|---|---|
+| Good AI | 48 | mostly prose self-reference in Good-AI docs — linking every one = over-link. Skip. |
+| goodai.au | 12 | candidate: link first mention on offer/launch pages |
+| Trillet | 11 | candidate: voice/pricing pages that discuss it unlinked |
+| Twilio | 11 | mostly Kismet-context pages |
+| Notion / Deepgram / Shopify / Airtable / Upwork / Retell AI / NotebookLM / Make.com | 4–9 each | tool mentions in plans/decisions |
+
+Verdict: **report-only, no auto-fix.** Auto-linking every mention risks over-linking (the inverse defect). Genuine fix is per-page first-mention linking during ingest, not a lint sweep. The 07-20 reciprocal-backlink debt (`AI Readiness Audit`, `Lean Proposal Logic`, `Discovery Framework`) — a different, real defect — is already repaired (`STATE.md:73`). Tags naming: all lowercase (clean).
 
 ## Frontmatter Gaps (8 — 0 canon content)
 - `wiki/AGENTS.md`, `wiki/CLAUDE.md`, `wiki/purpose.md` — NO frontmatter (infra docs; add or accept as exempt).
