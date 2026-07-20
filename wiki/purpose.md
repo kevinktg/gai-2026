@@ -1,3 +1,12 @@
+---
+type: meta
+title: Purpose
+status: active
+created: 2026-07-05
+updated: 2026-07-21
+tags: [meta, purpose]
+---
+
 # Purpose — 11wiki
 
 ## Why this vault exists
