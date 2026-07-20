@@ -2,7 +2,8 @@
 title: Good AI — Business & Operations Plan 2026–27 (v2)
 type: source-summary
 tags: [business-plan, v2, canon, 2026-06, global, online-first, good-ai, refresh]
-sources: ["[[sources/[company-canon-2026-06]]]]", "[[sources/pricing-canon]]", "[[sources/stale-audit]]", "[[sources/[[Good AI SEA Business Plan Redraft]]]"]
+sources: ["[[Company Canon 2026-06]]", "[[Pricing Canon Service List]]", "[[Good AI SEA Business Plan Redraft]]"]
+source_file: .raw/business-plan-2026-27-v2.md
 last_updated: 2026-07-01
 status: draft
 created: 2026-07-06
