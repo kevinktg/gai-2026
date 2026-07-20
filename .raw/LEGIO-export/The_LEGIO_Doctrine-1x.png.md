@@ -1,0 +1,4 @@
+# The_LEGIO_Doctrine-1x.png
+
+https://lh3.googleusercontent.com/notebooklm/AKYWMX8yT7grP5BQMpTjkjeFELFYEE7yf4tZ6Qn6-vgKappZNZFEeA_wnTd_LA8NQWPXX64rhGO70Bo-KR1rqCWCJerW9FsAV_5zx67NjTDvHL16aYZujWLgVVKIooj9a3T-xLSZ24ZKNw
+0a439476-53af-422a-ae00-63c96d7765fb
