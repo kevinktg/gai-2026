@@ -34,6 +34,12 @@ tags: [concept, methodology, consulting, ip, discovery]
 
 If a client's process scores low on automation readiness, the honest output is categories 3–5. Good AI earns trust (and referrals) by not overselling.
 
+The same rule is enforced mechanically in [[sources/SMB AI Opportunity Audit Skill]], where the lean-path close requires actively talking the client **down** in scope, and where a client demanding an out-of-sequence Phase 3 must have the conflict named and the risk priced rather than silently accommodated. Discovery Framework states the principle; the skill makes refusing the bad-fit sale a required output.
+
+## Relationship to the packaged audit
+
+This is the 5-day consultative long form. [[AI Readiness Audit]] is the productised short form built on [[sources/SMB AI Opportunity Audit Skill]]; [[Diagnostic Discovery]] is the fast AI-assisted sibling. Same diagnostic instinct, three price points — see [[Workshop Wedge Offer Ladder]] for how they stack.
+
 ## Strategic role
 
 - **[[Build Offers]]** — discovery is the intake gate for Starter/Growth/Enterprise builds

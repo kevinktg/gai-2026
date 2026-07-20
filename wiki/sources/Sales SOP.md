@@ -37,10 +37,17 @@ Last updated: 2026-06-26
 ### Open item
 - `[NEEDS KEV]` — Confirm tier definitions vs [[Pricing Canon Service List|PRICING-CANON]]; link to [[Financials 2026]]
 
+### Gating and paperwork (cross-reference gap closed 2026-07-20)
+
+- **Between capture and the discovery call** sits [[sources/Pre-Engagement Discovery SOP]] — the qualification step that decides whether a captured lead proceeds at all. This SOP's step 1→2 transition assumes it; the two were written in the same June 2026 set but never linked.
+- **The step-3 proposal carries [[sources/Engagement Terms]]** — "attach to every proposal." The 20% testimonial discount rule above is the same clause as [[Testimonial Discount Decision]], and the payment terms the proposal commits to are [[40-40-20 Payment Structure]].
+
 ## Related
 
+- [[sources/Pre-Engagement Discovery SOP]] — upstream gate (qualification before discovery call)
 - [[Marketing SOP]] — upstream (lead generation feeds this)
 - [[Operations SOP]] — downstream (handoff after close)
+- [[sources/Engagement Terms]] — attaches to every proposal issued at step 3
 - [[Lead Engine]] — pipeline architecture
 - [[Pricing Canon Service List]] — pricing reference (NEEDS KEV cross-check)
 - [[Build Offers]] — primary close target

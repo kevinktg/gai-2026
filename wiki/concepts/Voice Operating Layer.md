@@ -37,10 +37,14 @@ SIP/PSTN → Trillet (GKE)
 | Approach | Effective uptime | Downtime/month |
 |---|---|---|
 | 5-component wrapper (99.5% each) | ~97.5% | ~18 hrs |
-| **Trillet native (consolidated)** | **99.99%** (financially backed) | **~53 min** |
+| **Trillet native (consolidated)** | **99.97%** (canonical) | **~13 min** |
 
-> [!contradiction] SLA figure discrepancy
-> Trillet's own published website: **99.97%**. This doc: **99.97%** financialy backed. [NEEDS KEV: anchor to Trillet's published SLA for comms, not this research doc.]
+> [!note] SLA corrected 2026-07-20 — lint check 3
+> This table read **99.99% / ~53 min** until 2026-07-20. Canonical is **99.97%**, confirmed on [[Trillet]] via [[sources/Good AI SEA Business Plan Redraft]] (2026-05-25) and required for all client-facing communications and internal modelling.
+>
+> The prior contradiction callout here was itself broken — it printed "website: 99.97%. This doc: 99.97%" (the same number twice) while the table above still said 99.99%, so the discrepancy it was flagging had become invisible. Half-corrected in a previous pass and never finished.
+>
+> **Both original figures were wrong, and inconsistent with each other.** 99.99% is ~4.3 min/month downtime, not ~53 min; ~53 min/month is ~99.88%. Recomputed against canonical: 0.03% × 43,200 min/month = **~13 min**. Source pairing did not survive arithmetic.
 
 ## Resiliency / degradation hierarchy
 

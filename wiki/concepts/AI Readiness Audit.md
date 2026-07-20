@@ -26,8 +26,14 @@ sources: ["[[sources/Demo Audit Allied Health]]"]
 
 ## Lineage
 
-Fused method also captured as the `smb_ai_opportunity_audit` skill (Gap Audit + AI Roadmap + Memo/Lean Proposal). First demonstrated on the [[Allied Health SMB Vertical]] via [[sources/Demo Audit Allied Health]].
+Fused method also captured as an executable skill — [[sources/SMB AI Opportunity Audit Skill]] (`skills/smb_ai_opportunity_audit/SKILL.md`, v1.0.0), which encodes all three phases plus the circuit-breaker as a runnable pipeline. The skill carries a declared failure mode the prose version does not: *without real client source material it will fabricate gaps and recommendations*. Treat the skill as the normative spec for this offer; this page is the summary.
+
+First demonstrated on the [[Allied Health SMB Vertical]] via [[sources/Demo Audit Allied Health]].
+
+## Entry point
+
+The workshop in [[sources/NotebookLM Workshop One-Pager]] credits its $2,400 fee against this audit — that credit is the ladder mechanic that converts a wedge engagement into a diagnostic one.
 
 ## Related
 
-[[sources/Demo Audit Allied Health]] · [[Lean Proposal Logic]] · [[Diagnostic Discovery]] · [[Discovery Framework]] · [[Allied Health SMB Vertical]] · [[Good AI]] · [[Kevin Tan]]
+[[sources/Demo Audit Allied Health]] · [[sources/SMB AI Opportunity Audit Skill]] · [[sources/NotebookLM Workshop One-Pager]] · [[Lean Proposal Logic]] · [[Diagnostic Discovery]] · [[Discovery Framework]] · [[Allied Health SMB Vertical]] · [[Good AI]] · [[Kevin Tan]]

@@ -3,43 +3,47 @@ type: meta
 title: Hot Cache
 status: active
 created: 2026-07-05
-updated: 2026-07-19
+updated: 2026-07-20
 tags: [meta, hot-cache]
 ---
 # Hot Cache
 
-Last updated: **2026-07-19 canon backfill + vault restructure**. Pages: **100** (was 83).
-
-> [!note] LAB (exploratory, not canon): [[adhd-ai-market-opportunity]] filed 2026-07-19 via /autoresearch — ADHD/neurodivergent AI market, off Good AI focus. NEEDS-KEV: pursue vertical? which wedge? Default PARK. Personal-aid half went to scratchpad, not vault.
+Last updated: **2026-07-20 — re-ingest + gate invalidation**. Pages: **203 on disk** (filesystem count; earlier "100" was hand-incremented drift).
 
 ---
 
-## 2026-07-19 — structure + canon backfill (Kev-directed)
+## Known issues — read before working
 
-- **Wiki FLATTENED**: knowledge layer now directly in `wiki\` (no more wiki\wiki\). Vault root for Obsidian/canvases/bases = `Documents\03`. Never re-nest.
-- **Per-project scope cut**: 03 wiki = Good AI only. No LIFE-MAP routing, no life-wide board. Day files → `03\memory\`.
-- **Canon backfilled** (was empty — prior sessions ingested sources but skipped synthesis): 7 decision pages (see meta/decisions.base), 8 monetization tracker pages with status/passive (meta/monetization.base). Stakeholders\ intentionally empty — covered by entities\.
-- **[[NEEDS-KEV Register]]** (questions\) = single answer surface for ALL flags. Flag lifecycle rule now in AGENTS.md: Kev answers → same session processes, removes flags, logs. Never re-flag answered items.
-- Bases live in meta\: dashboard, sources, decisions, monetization, stakeholders, flags. Canvases repaired (dead nested paths fixed, validated).
-- Dead `wiki\.git` husk pending Kev manual delete. canvas-local plugin hook (killed agent turns mid-write) fixed — effective next session restart.
+- **The crosslink gate was measuring the wrong vault.** Obsidian's active vault is `02\08-Model-Handbook-2026`, not 03. `obsidian backlinks file="Trillet"` and `file="Good AI"` both return *not found*; `vault="03"` is silently ignored. **Every "CLI-gated ≥8" number in `STATE.md:72`, `meta\lint-report-2026-07-19.md`, and the R8 carry packet is invalid.** Use filesystem counting until the CLI is confirmed pointed at 03.
+- **A gate that counts a proxy gets satisfied by the proxy.** The 07-19 pages cleared ≥8 via a bare `## Related` link dump while carrying a fifth of their source's content. Crosslink count cannot detect that nothing was learned. Judge an ingest by page substance, not by the number.
+- **`wiki-lock.sh`, `allocate-address.sh`, `wiki-mode.py` are absent.** No per-file locking ⇒ **parallel ingest agents are unsafe here.** Run ingest single-writer until the lock script exists.
+- **canvas-local is fully deleted** (3 directories, 5 registry entries, incl. a copy inside 03's polluted runtime that had it enabled `true`). The write-killing hook was at `~\.claude\local-marketplaces\canvas-local\...`, **not** the plugin-cache path the 07-19 log named. **Removal is unverified in effect until a session restart** — hooks load at startup and persist in memory.
+- Root pollution unchanged: `.credentials.json` + copied Claude runtime at 03 root. **Do not commit, sync, or share the root.**
+
+## 2026-07-20 — re-ingest complete (in-scope)
+
+Four Good AI sources rewritten from stub to full synthesis, all five bookkeeping boxes verified on disk (crosslinks ≥8 excluding `meta\`, hash matching live file, index, log, manifest):
+
+- [[sources/Demo Audit Allied Health]] (20) — worked [[AI Readiness Audit]] demo; 5 silos, [[Five Questions Rule]], priced [[Three-Phase AI Roadmap]], memo + lean proposal
+- [[sources/Engagement Terms]] (12) — [[40-40-20 Payment Structure]], [[Delivery on Payment]], [[Adoption Clause]], [[Scope Discipline]], [[Kill Fee and Pause]]
+- [[sources/NotebookLM Workshop One-Pager]] (11) — [[AI Knowledge-Ops Day]], $2,400 wedge crediting into the audit
+- [[sources/SMB AI Opportunity Audit Skill]] (10) — executable audit pipeline with declared failure mode + circuit-breaker
+
+All nine sources routed into `wiki\.raw\sources\` with MD5s (this had never happened).
+
+**Off-domain:** the five `Good'Ai\` articles (MBTI, Pique, Transparency Logic, Technique Honesty, Fabrication Curve) are Model Handbook 2026 material belonging in `02`. Flagged `OFF-DOMAIN` in the manifest. `[NEEDS KEV: migrate or delete from 03?]`
 
 ## Canon quick facts
 
-- **Good AI Australia** — Perth WA, solo founder [[Kevin Tan]] (ISO/IEC 42001 certified). Target: SME AI automation, voice agents, WA grants.
-- **Offers**: Voice Managed 7 tiers $149–$499/mo (~75% GM, $149 = 800 min) · Build $1.5K–$8.5K · [[Grant-Ready Suite]] $9,998→$4,999 · [[Fractional AI Architect]].
-- **[[Trillet]]** = confirmed voice backend (SLA 99.97%, SOC2II/ISO27001/HIPAA/GDPR/TCPA, AU residency) — **DISPUTED R-K6** since 2026-07-17 draft proposed Retell+Deepgram+Twilio ($2,750 + $495/mo Tier 1 Hybrid).
-- **Market (Perth, Apr 2026)**: TAM $2.0–6.0B · SAM $144–396M · SOM $132K–240K Y1. Hire $110–150K/yr vs Good AI $3–7K/yr.
-- **[[Kismet Finance Group]]**: dead engagement, $10K unpaid, no signed contract; channel removed from plan ([[Kismet Channel Removal Decision]]); revival pitch ambiguity = R-K7.
+- **Good AI Australia** — Perth WA, solo founder [[Kevin Tan]] (ISO/IEC 42001). SME AI automation, voice agents, WA grants.
+- **Offers**: Voice Managed 7 tiers $149–$499/mo · Build $1.5K–$8.5K · [[Grant-Ready Suite]] $9,998→$4,999 · [[Fractional AI Architect]] · workshop $2,400 → [[AI Readiness Audit]]
+- **[[Trillet]]** = confirmed voice backend, **99.97% SLA canonical** — DISPUTED R-K6 (2026-07-17 draft proposed Retell+Deepgram+Twilio).
+- **[[Kismet Finance Group]]**: dead engagement, $10K unpaid, channel removed.
 
 ## Open flags
 
-All in [[NEEDS-KEV Register]] — top 4: R-K6 voice stack · R-K7 Kismet pitch · company registered name · R-K8 Airtable reversal.
+[[NEEDS-KEV Register]] — R-K6 voice stack · R-K7 Kismet pitch · R-K8 Airtable · off-domain article migration · NotebookLM offer-vs-[[NotebookLM Trust Decision]] contradiction.
 
-## History
+## Owed
 
-| Batch | Date | Δ |
-|---|---|---|
-| Canon backfill + restructure | 2026-07-19 | +16 (99) |
-| Lean Proposal Logic ingest | 2026-07-17 | +6 (83) |
-| T-007 SOPs + SEA plan | 2026-07-07 | +10 (76) |
-| T-006 market/investor | 2026-07-07 | +5 (66) |
+`STATE.md` refresh (still cites invalid gate numbers + resolved hook blocker) · lint naming/style, Dataview dashboard, canvas map · lint check 3 fix at `concepts\Voice Operating Layer.md:40` (**99.99%** vs canonical **99.97%**).

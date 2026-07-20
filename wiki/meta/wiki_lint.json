@@ -1,0 +1,240 @@
+{
+ "pages": 181,
+ "orphans": [
+  "CLAUDE.md",
+  "intel\\lab\\ai-crutch-implementations.md",
+  "meta\\lint-report-2026-07-07-run2.md",
+  "meta\\lint-report-2026-07-07.md",
+  "meta\\lint-report-2026-07-16.md",
+  "meta\\lint-report-2026-07-19.md",
+  "meta\\pollution-audit-2026-07-17.md",
+  "sources\\Door Knocking Script.md",
+  "tasks\\commits\\commit_20260705_190410.md",
+  "tasks\\commits\\commit_20260705_195224.md",
+  "tasks\\handoffs\\handoff_20260705_190506.md",
+  "tasks\\handoffs\\handoff_20260705_195234.md"
+ ],
+ "dead": {
+  "Note Name": 2,
+  "X": 7,
+  "...": 7,
+  "ai-talent-deficit-australia": 5,
+  "page": 1,
+  "launch-financial-statements": 2,
+  "goodai": 5,
+  "pagename": 2,
+  "[pagename": 1,
+  "budget-2026-27": 2,
+  "competitive-brief": 2,
+  "good-ai-deployment-process": 2,
+  "battlecard": 2,
+  "launch-direction": 4,
+  "[[goodai-sea-businessplan-redraft-2026-05-25": 1,
+  "[company-canon-2026-06": 4,
+  "pricing-canon": 2,
+  "stale-audit": 2,
+  "_index": 4,
+  "business-pulse": 1,
+  "goal-tracking": 2,
+  "memory": 2,
+  "company-build-status-by-domain": 2,
+  "company-canon-2026-06": 3,
+  "[[launch-direction": 2,
+  "[financials-2026": 2,
+  "service-list": 2,
+  "Kismet Finance": 3,
+  "kismet-finance": 2,
+  "automations-over-ai": 4,
+  "business-process-discovery": 1,
+  "client-onboarding-sop": 1,
+  "goodai-funding-pitch-apr2026": 1,
+  "Kismet-Sales-Feasibility-Report-Apr2026": 2,
+  "australia-ai-talent-gap-research": 5,
+  "goodai-market-analysis-apr2026": 3,
+  "kevin-tan": 4,
+  "trillet-ai": 2,
+  "good-ai": 4,
+  "wa-sme-research": 2,
+  "[australia-ai-talent-gap-research-md": 2,
+  "goodai-sea-businessplan-redraft-2026-05-25": 3,
+  "\u2026": 4,
+  "_drive-2026-06-08-ingest-queue": 1,
+  "` \u2192 `[[` replace would fix all 56 in one pass.": 1,
+  ")\n6. Confirm G.U.A.R.D.I.A.N.S. schema definition (locate in Kismet docs)\n\n**Automated next run:**\n- Fix index.md path-style links in batch summary sections (safe auto-fix: format only)\n- Add `[[Pre-Engagement Discovery SOP": 1,
+  "PageName": 1,
+  "Questions": 1,
+  "[[Good AI SEA Business Plan Redraft": 1,
+  "GoodAI-Funding-Pitch-Apr2026": 1,
+  "GoodAI-Market-Analysis-Pitch-Apr2026": 1
+ },
+ "fmgap": {
+  "AGENTS.md": [
+   "type",
+   "title",
+   "created",
+   "updated",
+   "tags",
+   "status"
+  ],
+  "CLAUDE.md": [
+   "type",
+   "title",
+   "created",
+   "updated",
+   "tags",
+   "status"
+  ],
+  "decisions\\Airtable Supersession Decision.md": [
+   "title"
+  ],
+  "decisions\\Brand Canon Decision.md": [
+   "title"
+  ],
+  "decisions\\Kismet Channel Removal Decision.md": [
+   "title"
+  ],
+  "decisions\\NotebookLM Trust Decision.md": [
+   "title"
+  ],
+  "decisions\\Pricing Canon Decision.md": [
+   "title"
+  ],
+  "decisions\\PRIS Act Scope Decision.md": [
+   "title"
+  ],
+  "decisions\\Testimonial Discount Decision.md": [
+   "title"
+  ],
+  "decisions\\Trillet Voice Stack Decision.md": [
+   "title"
+  ],
+  "meta\\lint-report-2026-07-07-run2.md": [
+   "status"
+  ],
+  "meta\\lint-report-2026-07-07.md": [
+   "updated",
+   "status"
+  ],
+  "meta\\pollution-audit-2026-07-17.md": [
+   "status"
+  ],
+  "monetization\\Voice Managed Tiers.md": [
+   "title"
+  ],
+  "questions\\NEEDS-KEV Register.md": [
+   "title"
+  ],
+  "tasks\\commits\\commit_20260705_190410.md": [
+   "title",
+   "created",
+   "updated",
+   "tags"
+  ],
+  "tasks\\commits\\commit_20260705_195224.md": [
+   "title",
+   "created",
+   "updated",
+   "tags"
+  ],
+  "tasks\\handoffs\\handoff_20260705_190506.md": [
+   "title",
+   "created",
+   "updated",
+   "status"
+  ],
+  "tasks\\handoffs\\handoff_20260705_195234.md": [
+   "title",
+   "created",
+   "updated",
+   "status"
+  ],
+  "tasks\\handoffs\\handoff_latest.md": [
+   "title",
+   "created",
+   "updated",
+   "status"
+  ]
+ },
+ "empty": {
+  "gitask.md": [
+   "\ud83d\udcd6 Command Reference"
+  ],
+  "log.md": [
+   "[2026-07-19] multi-harness | Re-sourced claude-obsidian + claude-canvas from **vault last install** (not ~/.claude cache). Canonical: `plugins\\marketplaces\\AgriciDaniel-claude-obsidian` + `.claude\\claude-canvas`. Full portable packs \u2192 `.agents\\vendor\\{claude-obsidian,claude-canvas}` (skills/agents/commands/scripts/bin/templates; **hooks excluded**). Flattened to `.agents\\skills`. (op by: Grok)",
+   "[2026-07-19] multi-harness | `.agents` skills/agents port from project + plugins. **69 skills**, **12 agents**, **4 commands** under `.agents\\`; core subset + all agents also in `.grok\\`. Sources: `skills\\`, claude-obsidian, claude-canvas (skills only \u2014 **hooks not ported**), small-business, caveman, fable-advisor. Transfer matrix: `.agents\\TRANSFER-MATRIX.md`. Persona dump `agents\\` (340) left in place, not copied. (op by: Grok)",
+   "[2026-07-19] multi-harness | Root AGENTS.md installed so Claude Code is not sole authority. **Created** `03\\AGENTS.md` (ENTRY GATE + FORGE + Failure Log + multi-harness map for Grok/Claude/Kimi/Codex). **Slimmed** root `CLAUDE.md` to Claude-only adapter. **Added** `.grok\\rules\\00-vault.md` + `.grok\\config.toml`. **Fixed** `.raw\\gitask.py` paths post-flatten (`wiki\\` not `wiki\\wiki\\`), agent detect multi-harness, `wake --agent grok|claude|kimi|codex` (default **grok**). Updated README, STATE, wiki\\AGENTS.md, wiki\\CLAUDE.md. Shared persistence remains file vault (`memory\\`, STATE, wiki) \u2014 not any single product MCP. (op by: Grok)",
+   "[2026-07-19] autoresearch | ADHD/neurodivergent AI tooling \u2014 market intel (LAB, exploratory new vertical). `/autoresearch` \"adhd-high-ideation + LLM-era\", scope-split per Kev \"both\". 2 search rounds, 12+ sources (peer-reviewed + analyst). **On-domain half \u2192 `intel/lab/adhd-ai-market-opportunity.md`** (quarantine): ADHD-apps market $1.9B\u2192$6.7B 2033 (17.5% CAGR), neurodiversity workplace tools $9.89B\u2192$20.8B, competitors (Tiimo=Apple App of Year 2025, Saner.ai, Goblin.tools, Shelpful), evidence low-to-moderate quality (BMC Psychiatry 26 reviews/34k pts; ISCAP 45 studies +55% productivity). Good AI wedge analysis: wedge-1 B2B workplace-accommodation/EAP (on-brand, grant-hook possible) vs wedge-2 B2C app (crowded). NEEDS-KEV: pursue vertical at all / which wedge / grant hook \u2014 default PARK. **Off-domain half (personal EF aid: offloading risk, mitigations, tools) \u2192 scratchpad only, NOT vault** (off Good AI focus). First `intel/` page created; `intel/lab/` = quarantine per AGENTS.md. Index 99 \u2192 100. (op by: Claude Code / Opus 4.8, Kev live session)",
+   "[2026-07-19] wiki:verify-2 | NotebookLM reframed threshold-not-writeoff. Kev correction processed: \"shouldn't be all fabricated\u2026 find the dam threshold.\" [[NotebookLM Trust Decision]] amended (demotion pending threshold mapping). New deliverable: `deliverables\\anti-fab-harness\\notebooklm-threshold-probe.md` \u2014 citation-check probe (ground truth = uploaded sources inside each notebook; ~30 notebooks \u00d7 10 claims, stratified by source count/volume/query type; known-bad + known-good anchors). Phase 2 in same doc: writer-pipeline threshold via planted-absent-facts, TFAB flag-don't-guess as pass criterion. [[T-006]] updated \u2014 probe replaces blanket comb; probe output doubles as REAL Fabrication Curve data for blog post 2. (op by: Claude Code / Fable 5, Kev live session)",
+   "[2026-07-19] wiki:verify | NotebookLM fabrication find processed + launch unblocked. Kev discovered (2026-07-18) NotebookLM \u2014 his assumed source of truth, 120+ notebooks \u2014 fabricated the raw experiments behind the blog findings, right before launch. Processed: [[NotebookLM Trust Decision]] (locked: demoted to untrusted-synthesis; receipts must live on disk; publish gate = every empirical claim traces to vault receipt). `Good'Ai\\VERIFICATION-LEDGER.md` created (M/E/I claim classification). **Article 1 (Technique Honesty Test) audited and CLEARED \u2014 ship after 2 edits** (source-or-cut the \"30% false claim rate\" figure; soften intent-accusation line). Articles 2\u20135 queued in [[T-006]] (critical); Fabrication Curve likely verifiable from on-disk tfab_sim.py numbers. Good'Ai\\receipts\\ checked = financial receipts only, NOT experiment data \u2014 raw-transcript hunt list: 02 vault, LEGIO-export\\, session exports. Board NOW#3 updated. Index 101 \u2192 103 (+[[NotebookLM Trust Decision]], +[[T-006]]). (op by: Claude Code / Fable 5, Kev live session)",
+   "[2026-07-19] wiki:drive | Flag processing + brand throw + work board rebuild + dashboard. Kev session answers PROCESSED same-session per new lifecycle rule: (1) **Brand thrown** \u2014 old canon (navy/gold/Fraunces) = recognizable Claude-default aesthetic, near-identical Claude brand flagged as slop on daily.dev; [[Brand Canon Decision]] \u2192 superseded, [[Brand System]] + [[goodai-design-system]] stale-flagged, new page [[Design System Gap]] (postmortem: client sites + ktg.one all built with NO installed design system \u2014 open-design audit 2026-07-18 flagged every one; standing rule: no design system installed = build doesn't start). (2) **PRIS reframed** \u2014 public-sector legislation, private SMEs out of scope ([[PRIS Act Scope Decision]] corrected). (3) **R-K7 resolved** \u2014 \"finished with kismet\"; pitch \u2260 revival; $10K = separate money item. (4) **[[T-005]]** created: ISO 42001 glossary consolidation (6 glossary PDFs \u2192 one canonical page) \u2014 Kev-named plan gate, NEXT on board. (5) **now-next-later.canvas rebuilt** Good AI-only (NOW: answer register / brand \u2192 .raw / ship one article). (6) **canvases/dashboard.canvas** created (DRIVE | CANON | VIEWS). Index 99 \u2192 101 pages (+[[Design System Gap]], +[[T-005]]). (op by: Claude Code / Fable 5, Kev live session)",
+   "[2026-07-19] wiki:canon-backfill | Decisions + monetization tracker + flag register + bases + canvas repair. Kev's audit finding confirmed: raw\u2192sources pipeline was real (96 pages) but canon synthesis was skipped (decisions/monetization/stakeholders/questions all empty). Backfilled via wiki-ingest skill: **7 decision pages** (Trillet stack [disputed R-K6], Pricing Canon, PRIS scope, Kismet channel removal, testimonial discount, brand canon, Airtable supersession [disputed R-K8]) + **8 monetization tracker pages** with status/passive ratings (Voice Managed Tiers researched/high \u2026 Tier 1 Hybrid raw/low). Stakeholders\\ deliberately left empty \u2014 relationships already covered in entities\\ (Kismet FG, Shane Hewson, Trillet); recorded in stakeholders.base header. **questions\\NEEDS-KEV Register.md** created = single answer surface; flag-lifecycle rule added to AGENTS.md (answers must be processed same-session, never re-flagged). **6 bases** written/fixed in meta\\ (dashboard/sources/decisions/monetization/stakeholders/flags \u2014 dashboard.base had dead nested paths). **Canvases repaired**: business-hq + good-ai-overview had dead wiki\\wiki\\ file nodes (13 fixed, validator clean); vault root pinned = Documents\\03. Index 83 \u2192 99 pages. All new pages cite sources; no invented facts. (op by: Claude Code / Fable 5 + 3 wiki-ingest subagents; 2 subagents killed mid-write by canvas-local prompt hook \u2014 fixed, effective next session)",
+   "[2026-07-19] wiki:restructure | Flatten wiki\\wiki\\ \u2192 wiki\\ (Kev approved: \"merge it\"). Knowledge layer now lives directly in wiki\\ (index/log/hot/overview + company/monetization/sources/entities/concepts/decisions/intel/questions/tasks/meta). main.canvas merged into canvases\\ (4 canvases total). Dead nested .git husk (no objects dir, stale config.lock) found in wiki\\ \u2014 agent delete permission-blocked, pending manual removal. Same session: per-project scope cut (no LIFE-MAP routing; now-next-later.canvas = Good AI work board only), day files moved to 03\\memory\\, canvas-local plugin PostToolUse prompt-hook converted to command hook (was killing turn after every edit). References updated: root CLAUDE.md, README.md, STATE.md, AGENTS.md (diagram + read order), wiki CLAUDE.md (Cowork notes de-staled, tiling --vault \u2192 03 root), .claude\\settings.json SessionStart hook. fold/tiling --vault now C:\\Users\\kevin\\Documents\\03 \u2014 verify on first run. (op by: Claude Code / Fable 5, Kev directive)",
+   "[2026-07-17] wiki:ingest | Source: Lean Proposal Logic (Ideate 63-73). **1 source, 2 concepts, 3 entities created; 6 pages updated.** Two near-duplicate raw files (`ideate-63 (2).txt`, `ideate-73.txt` \u2014 same content, whitespace-only diff) merged into one source page. Content: a proposal-drafting methodology (\"Lean Proposal Logic\" \u2014 Direct Acknowledgment/Correction/Lean Path/Transparency; \"Project Proposal Optimization\" \u2014 Utility Filter/KIS Clause/Honesty Statement) applied to two worked examples: (1) a \"Tier 1 Hybrid Packaged Solution\" \u2014 Retell AI + Deepgram Nova 2 + Twilio AU, $2,750 setup + $495/mo, pitched against a $15K+ enterprise build; (2) a \"Kismet B2B Super-Aggregator Transformation\" proposal (Tier 1 Local Semantic Website Bot + n8n T3 Multi-Tool Agent, Airtable native webhooks replacing custom Meta lead-ingestion script, fixed $495/mo/300min retainer replacing usage-based pricing). Pages created: sources/Lean Proposal Logic (Ideate 63-73).md, concepts/Lean Proposal Logic.md, concepts/Tier 1 Hybrid Packaged Solution.md, entities/Retell AI.md, entities/Deepgram.md, entities/Twilio.md. Pages updated (contradiction callouts): entities/Trillet.md + concepts/Voice Offer.md (Retell/Deepgram/Twilio stack conflicts with confirmed Trillet-only decision, the exact fork closed by the 2026-07-06 lint fix E3 \u2014 reopened here for one client pitch), entities/Airtable.md (reintroduced despite \"superseded by Notion\" status), entities/n8n.md (new T3 Multi-Tool Agent use case), concepts/Kismet.md + entities/Kismet Finance Group.md (ambiguous \u2014 unclear if \"Kismet B2B Super-Aggregator Transformation\" is a real revival pitch to the dead/torn-down KFG engagement, a template exercise, or an unrelated prospect; commercially sensitive given unpaid $10K milestone). All new monetization content filed `status: raw` per anti-fabrication hard rule \u2014 not canon SKU catalog. Index: 77 \u2192 83 pages. `[NEEDS KEV]` on: stack decision (Trillet vs Retell+Deepgram+Twilio), Kismet relationship status, Airtable reversal, duplicate-file provenance. (op by: Claude Code, direct ingest task)",
+   "[2026-07-16] wiki:lint+fix | Interactive lint + safe auto-fix (Claude Code, Opus 4.8). **77 pages scanned. Fixed: 13 dead links + 12 frontmatter gaps.** Scanner rebuilt (fixed `.au` extension false-positive that had inflated orphans/dead-links in prior runs \u2014 `goodai.au.md` no longer false-flagged). Results: orphans 0 (clean), index-dead 0 (clean), dead links 40\u219227, frontmatter gaps 14\u21922 (2 left = old meta lint-report files, benign). Auto-fixed (deterministic, verified, reversible): (A) rewrote 14 slug/path-style links to bare Title-Case format where target verified present \u2014 australia-ai-talent-gap-research\u2192Australia AI Talent Gap Research, goodai-market-analysis-apr2026\u2192Good AI Market Analysis Apr2026, goodai-sea-businessplan-redraft\u2192Good AI SEA Business Plan Redraft, kevin-tan\u2192Kevin Tan, launch-direction, launch-financial-statements, company-build-status-by-domain, goodai-funding-pitch\u2192Good AI Investor Pitch; (B) backfilled 23 frontmatter keys across 12 source pages (created=mtime, updated=2026-07-16, status=draft, folder-derived type/tags per _templates spec). DragonScale + semantic tiling: skipped (not active). **Still needs Kev decision:** (1) duplicate filename `Good AI` (company/ vs entities/) \u2014 rename or merge; (2) ~27 Class-B dead links = path-style refs to finance/operations/marketing/sales/clients/frameworks folders NOT in AGENTS.md schema (stub real or strip?); (3) 8 empty content sections (gitask.md ##Command Reference, 3 SOP ##Key facts, etc). Lint report: meta/lint-report-2026-07-16.md. (op by: Claude Code / Opus 4.8, interactive)",
+   "[2026-07-07] wiki:lint | Run 26 (scheduled task update-wiki, post T-007). **76 pages scanned. Orphans: 6\u21921 (resolved). Dead links: 56\u2192~75 (new index.md path-style links). Stale claims: 0.** T-007 wikilink audit: all 8 new pages (B2B Referral Hub, Application-Ready Client, Diagnostic Discovery, ISO 42001, Kismet AI Strategy Lineage, Marketing SOP, Sales SOP, Operations SOP) use bare format \u2014 no dead links in content pages. Index.md now includes bare-format links resolving all 6 prior orphans (Fractional AI Architect, WA Local Capability Fund, AIANT Framework Source, T-001, T-003, T-004). New orphan: Pre-Engagement Discovery SOP (only linked via dead path-style index.md link; no content pages link to it). New dead links: ~19 in index.md SOPs section and T-007/T-006/T-005 batch summary sections (path-style `[[sources/X]]` / `[[concepts/X]]` \u2014 safe to bulk-fix in interactive session). Carry-forward: 56 dead links in old source pages (T-003/T-004 era `[[wiki/...]]` prefix format), ~5 frontmatter gaps, ~8 empty sections, 1 duplicate filename (Good AI company/ vs entities/). Seed stubs pending: Pre-Engagement Discovery SOP [NEEDS KEV R10], ISO 42001 [NEEDS KEV]. G.U.A.R.D.I.A.N.S. schema not yet documented. Lint report: meta/lint-report-2026-07-07-run2.md. (op by: Cowork/Claude, scheduled task update-wiki, Run 26)",
+   "[2026-07-07] wiki:ingest | T-007 batch (Runs 20\u201325, scheduled task update-wiki). **6 sources ingested, 4 concepts created, 2 pages updated.** Sources: Kismet AI Strategy Lineage (7 Kismet docs Mar\u2013May 2026; B2B Referral Hub, Application-Ready Client, Diagnostic Discovery concepts extracted; Regulatory: APRA CPS 230, WA PRIS Act 2024, AUSTRAC Tranche 2, $75K PII fine), Marketing SOP (8-week cycle; 25 calls/cycle, CPL <$50, \"Knock off early\" brand promise), Sales SOP (capture <4h \u2192 discovery <48h \u2192 same-day proposal \u2192 close; 50% discovery-book, 40% proposal\u2192close, <7d build), Pre-Engagement Discovery SOP (stub \u2014 .docx binary; pairs with Discovery Framework; [NEEDS KEV R10] to extract), Good AI SEA Business Plan Redraft (canonical: Studio $99/mo, $0.12/min overage, $5/mo/number; SOC2II+ISO27001+HIPAA+GDPR+TCPA, 99.97% SLA confirmed; 7 tiers $149\u2013$499; Y1 60 subscribers/$15\u201320K MRR, break-even M4\u20135; ISO 42001 cert; Trillet legal entity discrepancy flagged), Operations SOP (post-sale journey: handoff <2h \u2192 config ~30min \u2192 activation <48h \u2192 30-day check-in; KPIs: <5% churn, NPS >50; Kevin R+A). Concepts created: B2B Referral Hub, Application-Ready Client, Diagnostic Discovery, ISO 42001. Pages updated: entities/Trillet (compliance certs, $5/mo/number, SLA resolved 99.97%, company name [NEEDS KEV]), concepts/Kismet (added Kismet AI Strategy Lineage ref). Index: 66 \u2192 76 pages. (op by: Cowork/Claude, scheduled task update-wiki, Runs 20\u201325)",
+   "[2026-07-07] wiki:ingest | T-006 batch (Run 19, scheduled task update-wiki). **3 sources ingested, 2 concepts created.** Sources: Good AI Market Analysis Apr2026 (AU AI adoption stats, Canva AI analysis, hire-vs-automate economics, Perth competitor table, 4 buyer personas, grant strategy), Good AI Investor Pitch Apr2026 (TAM/SAM/SOM, unit economics, 3-scenario financial projections, social impact thesis, use-of-funds), Good AI Competitive Analysis Apr2026 (stub \u2014 original .docx binary, text extraction deferred; competitor table captured via market analysis companion). Concepts created: perth-sme-ai-market-sizing (TAM $2.0\u20136.0B, SAM $144\u2013396M, SOM $132K\u2013$240K Y1 \u2192 $1.1\u20131.9M Y3; unit economics LTV:CAC 12\u201320\u00d7 channel), hire-vs-automate-economics (Perth hire $110\u2013150K/yr vs Good AI $3,156\u20137,116/yr; ROI by sector: Trades 508%, Professional 596%, Retail 391%). Hot cache updated with new key facts. Index: 61 \u2192 66 pages. (op by: Cowork/Claude, scheduled task update-wiki, Run 19)",
+   "[2026-07-07] wiki:lint | Run 17 (scheduled task update-wiki). **3 stale claims fixed.** Pages: 61 (no new pages at lint time). Stale claims resolved: (1) entities/Good AI.md \u2014 \"2026-07-06 (today)\" \u2192 \"(now past)\"; (2) concepts/Launch Phases July 2026.md \u2014 \"Launch date was today\" \u2192 \"Target launch date was 2026-07-06 (now past)\"; (3) hot.md \u2014 updated date + cleared ACTION NEEDED. No new errors introduced. Carried forward from Run 16: 56 dead links (link format issue), 6 orphan pages, 5 frontmatter gaps, 8 empty sections, 1 duplicate filename. Lint report: meta/lint-report-2026-07-07.md. (op by: Cowork/Claude, scheduled task update-wiki, Run 17)",
+   "[2026-07-06] wiki:lint | Scheduled lint run (update-wiki task, Run 16). 52 physical pages / 41 content pages (excl. meta/commits/handoffs). **0 resolved** since Run 15. Errors: 57 total \u2014 1 duplicate filename (Good AI company/ vs entities/), 56 dead links (methodology refinement: inline bracket-escaped links in 5 source pages now counted individually; +4 vs Run 15 count), 3 stale claims (\"today = 2026-07-06\" in hot.md, concepts/Launch Phases July 2026.md, entities/Good AI.md \u2014 will be definitively stale 2026-07-07). Orphans: 6 (Fractional AI Architect, WA Local Capability Fund, sources/AIANT Framework (Source), T-001, T-003, T-004). Auto-fixed: 0. DragonScale: not active. Semantic tiling: not active. Lint report updated at meta/lint-report-2026-07-06.md (run: 16). (op by: Cowork/Claude, scheduled task update-wiki, resumed from compacted session)",
+   "[2026-07-06] wiki:ingest | T-005 batch complete (Run 18, scheduled task update-wiki). **4 sources ingested, 4 concepts created, 1 entity updated.** Root-cause: prior sessions wrote 4 source summaries to `/03/` root instead of `wiki/wiki/sources/`; this run copies to correct location and creates all referenced concept pages that were never made. Sources: Voice Agent Architecture Deep Dive (Trillet GKE teardown, AU failure modes, TCO), Good AI Market Strategy Refinement (PRIS exemption 10/10, Three-Tier Trust Framework, pricing corrections), SME Automation Strategy Research Plan (Next.js\u2192n8n\u2192Gemini\u2192MCP\u2192Supabase architecture, Dual-LLM defense, ephemeral OAuth), Pricing Canon Service List ($149=800 min, anti-fabrication law). Concepts created: Voice Operating Layer, Three-Tier Trust Framework, PRIS Act Scope Correction, SME Agentic Automation Architecture. Entity updated: Trillet (GKE architecture + SLA discrepancy + AU failure modes + Crews multi-agent + TCO). Index: 52 \u2192 61 pages. Hot cache and manifest updated. (op by: Cowork/Claude, scheduled task update-wiki, Run 18)",
+   "[2026-07-06] wiki:ingest | Source: Pricing Canon Service List. Pages created: sources/Pricing Canon Service List.md. Concept pages: none (no new concepts; source confirms $149=800min). Contradictions flagged: Financials 2026 publishes concrete prices; PRICING-CANON declares none canon. Anti-fabrication law applied. (op by: Cowork/Claude, Run 18)",
+   "[2026-07-06] wiki:ingest | Source: SME Automation Strategy Research Plan. Pages created: sources/SME Automation Strategy Research Plan.md, concepts/SME Agentic Automation Architecture.md. Architecture: Next.js\u2192n8n\u2192Gemini 3.1 Pro\u2192MCP\u2192GWS CLI\u2192Supabase. Security audit: Dual-LLM defense, ephemeral OAuth, Fragile Bridge. WA economics: 30\u201360% opex reduction, Y1 ROI >300%. (op by: Cowork/Claude, Run 18)",
+   "[2026-07-06] wiki:ingest | Source: Good AI Market Strategy Refinement. Pages created: sources/Good AI Market Strategy Refinement.md, concepts/Three-Tier Trust Framework.md, concepts/PRIS Act Scope Correction.md. Key facts: PRIS exempts private WA SMEs (10/10), $149=800min (corrected from 300), Advisync=$497/mo (corrected from $149), LCF Grant $9,998\u2192$4,999. (op by: Cowork/Claude, Run 18)",
+   "[2026-07-06] wiki:ingest | Source: Voice Agent Architecture Deep Dive. Pages created: sources/Voice Agent Architecture Deep Dive.md, concepts/Voice Operating Layer.md. Entity updated: entities/Trillet.md (GKE stack, SLA discrepancy, AU failure modes, Crews, TCO). TCO: Trillet $1,499 vs Synthflow $2,600. AU failure modes: WER drift, language-classifier, callback sync. SLA note: site=99.97%, research doc=99.99% \u2014 flag for Kev. (op by: Cowork/Claude, Run 18)",
+   "[2026-07-06] wiki:lint | Scheduled lint run (update-wiki task, Run 15). 52 physical pages / 51 unique stems (unchanged). **0 resolved** since Run 14. Errors: 53 total \u2014 unchanged (1 critical duplicate filename, 51 dead links: 40 path-style ingestion artifacts in 5 source pages, 11 genuinely missing), 10 orphans (3 actionable: Fractional AI Architect, AIANT Framework Source, WA Local Capability Fund; 7 expected/benign), 10 frontmatter gaps, 11 empty sections (mostly task stubs). Auto-fixed: 0. DragonScale: not active. Semantic tiling: not active. Lint report updated at meta/lint-report-2026-07-06.md (run: 11). (op by: Cowork/Claude, scheduled task update-wiki)",
+   "[2026-07-06] wiki:lint | Scheduled lint run (update-wiki task, Run 13). 52 physical pages / 51 unique stems (unchanged). **0 resolved** since Run 12. Errors: 53 total \u2014 1 critical duplicate filename (Good AI, company/ vs entities/), 51 dead links (refined count from 43; methodology improvement, not new links \u2014 5 source pages with path-style ingestion artifacts), 3 stale claims (Trillet carry-over + 2 new: entities/Good AI.md \"Target launch date: 2026-07-06 (today)\" and concepts/Launch Phases July 2026.md \"Launch date was today\" \u2014 both past-dated as of run time). Orphans: 9. Frontmatter gaps: 5. Auto-fixed: 0. DragonScale: not active. Semantic tiling: not active. Lint report updated at meta/lint-report-2026-07-06.md (run: 13). (op by: Cowork/Claude, scheduled task update-wiki)",
+   "[2026-07-06] wiki:lint | Scheduled lint run (update-wiki task, Run 10). 51 pages scanned. **44 errors** (1 critical duplicate filename: Good AI exists in both company/ and entities/ creating Wikilink ambiguity; 43 dead links \u2014 32 are path-style ingestion artifacts in 5 source pages, 11 are genuinely missing targets). 7 orphans. 10 frontmatter gaps. 13 missing pages referenced 2+ times. Auto-fixed: 0. DragonScale: not active. Semantic tiling: not active. Lint report at meta/lint-report-2026-07-06.md (run: 10). (op by: Cowork/Claude, scheduled task)",
+   "[2026-07-06] wiki:cleanup | Autonomous cleanup run (post-compaction resume). **12 pages created/fixed, 5 sources ingested.** Pages created: entities/Good AI.md (resolves 21 dead inbound links), entities/Shopify.md, entities/Upwork.md, concepts/Kismet.md, concepts/WA Local Capability Fund.md, concepts/Fractional AI Architect.md, concepts/Lead Engine.md. Sources ingested: Australia AI Talent Gap Research (fixes dead link in WA SME Research), Business Plan 2026-27 v2, Launch Financial Statements, Company Build Status by Domain, Kismet Feasibility Report Apr2026. Fixes: sources/AIANT Framework.md \u2192 sources/AIANT Framework (Source).md (duplicate filename resolved); T-004 evidence dead wikilink removed; index.md rebuilt (52 pages). Page count: 40 \u2192 52. (op by: Cowork/Claude, session update-wiki)",
+   "[2026-07-06] wiki:lint | Scheduled lint run (update-wiki task, Run 7). 40 pages confirmed. 14 issues (2 down from Run 5): 5 errors (1 duplicate AIANT Framework filename; 4 dead links), 9 info. (op by: Cowork/Claude, scheduled task update-wiki)",
+   "[2026-07-06] wiki:lint | Scheduled lint run (update-wiki task, Run 5). 40 pages confirmed. 16 issues (down from 18): 6 errors (duplicate AIANT Framework filename; 4 dead links; index.md truncation persists), 2 warnings, 8 info (5 missing pages, 2 NEEDS KEV items, 5 empty dirs, frontmatter gaps in 5 commit/handoff files). (op by: Cowork/Claude, scheduled task update-wiki)"
+  ],
+  "concepts\\Diagnostic Discovery.md": [
+   "Components"
+  ],
+  "meta\\lint-report-2026-07-06.md": [
+   "\ud83d\udd34 Errors (Run 14)",
+   "\u26a0\ufe0f Warnings (Run 14)",
+   "\u2139\ufe0f Informational (Run 14)",
+   "\ud83d\udd34 Errors",
+   "\ud83d\udfe1 Warnings",
+   "\ud83d\udd35 Informational"
+  ],
+  "meta\\lint-report-2026-07-07-run2.md": [
+   "Dead Links"
+  ],
+  "meta\\lint-report-2026-07-07.md": [
+   "Auto-Fixed This Run"
+  ],
+  "meta\\lint-report-2026-07-16.md": [
+   "Dead Links (40 total \u2192 2 classes)"
+  ],
+  "meta\\lint-report-2026-07-19.md": [
+   "[8] Stale Index Entries: 0 \u2713"
+  ],
+  "sources\\Company One Pager.md": [
+   "Pricing (from [[Company Canon 2026-06]])"
+  ],
+  "sources\\Good AI SEA Business Plan Redraft.md": [
+   "Canonical facts established"
+  ],
+  "sources\\Kismet Feasibility Report Apr2026.md": [
+   "3. Adaptation Options"
+  ],
+  "sources\\Marketing SOP.md": [
+   "Key facts"
+  ],
+  "sources\\Operations SOP.md": [
+   "Key facts"
+  ],
+  "sources\\Sales SOP.md": [
+   "Key facts"
+  ],
+  "tasks\\T-002.md": [
+   "Execution Plan"
+  ],
+  "tasks\\T-004.md": [
+   "Status: done (partial) \u2014 2026-07-06"
+  ]
+ },
+ "idx_dead": []
+}

@@ -2,43 +2,99 @@
   "sources": {
     "wiki/sources/goodai-design-system.md": {
       "ingested_at": "2026-07-06",
-      "pages_created": ["wiki/sources/goodai-design-system.md", "wiki/concepts/Brand System.md"],
-      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+      "pages_created": [
+        "wiki/sources/goodai-design-system.md",
+        "wiki/concepts/Brand System.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     },
     "wiki/sources/goodai-brand-system.md": {
       "ingested_at": "2026-07-06",
-      "pages_created": ["wiki/sources/goodai-brand-system.md"],
-      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+      "pages_created": [
+        "wiki/sources/goodai-brand-system.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     },
     "wiki/sources/prd-goodai-voice-site-polish.md": {
       "ingested_at": "2026-07-06",
-      "pages_created": ["wiki/sources/prd-goodai-voice-site-polish.md", "wiki/entities/goodai.au.md"],
-      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+      "pages_created": [
+        "wiki/sources/prd-goodai-voice-site-polish.md",
+        "wiki/entities/goodai.au.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     },
     "wiki/sources/Company Canon 2026-06.md": {
       "ingested_at": "2026-07-06",
-      "pages_created": ["wiki/sources/Company Canon 2026-06.md", "wiki/company/Good AI.md"],
-      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+      "pages_created": [
+        "wiki/sources/Company Canon 2026-06.md",
+        "wiki/company/Good AI.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     },
     "wiki/sources/Company One Pager.md": {
       "ingested_at": "2026-07-06",
-      "pages_created": ["wiki/sources/Company One Pager.md"],
-      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+      "pages_created": [
+        "wiki/sources/Company One Pager.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     },
     "wiki/sources/Launch Direction.md": {
       "ingested_at": "2026-07-06",
-      "pages_created": ["wiki/sources/Launch Direction.md", "wiki/concepts/Launch Phases July 2026.md"],
-      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+      "pages_created": [
+        "wiki/sources/Launch Direction.md",
+        "wiki/concepts/Launch Phases July 2026.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     },
     "wiki/sources/Financials 2026.md": {
       "ingested_at": "2026-07-06",
-      "pages_created": ["wiki/sources/Financials 2026.md", "wiki/concepts/Voice Offer.md", "wiki/concepts/Build Offers.md", "wiki/concepts/Grant-Ready Suite.md", "wiki/entities/Trillet.md"],
-      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+      "pages_created": [
+        "wiki/sources/Financials 2026.md",
+        "wiki/concepts/Voice Offer.md",
+        "wiki/concepts/Build Offers.md",
+        "wiki/concepts/Grant-Ready Suite.md",
+        "wiki/entities/Trillet.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     },
     "wiki/sources/Company Build Status.md": {
       "ingested_at": "2026-07-06",
-      "pages_created": ["wiki/sources/Company Build Status.md"],
-      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+      "pages_created": [
+        "wiki/sources/Company Build Status.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     },
     "wiki/sources/Voice Agent Architecture Deep Dive.md": {
       "ingested_at": "2026-07-06",
@@ -220,6 +276,90 @@
         "wiki/index.md",
         "wiki/hot.md",
         "wiki/log.md"
+      ]
+    },
+    ".raw/sources/the-mbti-test.md": {
+      "hash": "a3d7f35d2e1d24aff817a63f6d9c1519",
+      "ingested_at": "2026-07-20",
+      "status": "OFF-DOMAIN-belongs-in-02-Model-Handbook",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/The MBTI Test.md"
+      ]
+    },
+    ".raw/sources/the-pique-test.md": {
+      "hash": "cf0aa5588d926c85a64671cc49e19886",
+      "ingested_at": "2026-07-20",
+      "status": "OFF-DOMAIN-belongs-in-02-Model-Handbook",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/The Pique Test.md"
+      ]
+    },
+    ".raw/sources/the-technique-honesty-test.md": {
+      "hash": "8d16c0be8115613fc341005fcc9de70e",
+      "ingested_at": "2026-07-20",
+      "status": "OFF-DOMAIN-belongs-in-02-Model-Handbook",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/The Technique Honesty Test.md"
+      ]
+    },
+    ".raw/sources/the-transparency-logic.md": {
+      "hash": "0e79004574bef89ce8f4a43bdada3560",
+      "ingested_at": "2026-07-20",
+      "status": "OFF-DOMAIN-belongs-in-02-Model-Handbook",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/The Transparency Logic.md"
+      ]
+    },
+    ".raw/sources/the-fabrication-curve.md": {
+      "hash": "2e344e2c0028f90b3fc6af57d3fd3d82",
+      "ingested_at": "2026-07-20",
+      "status": "OFF-DOMAIN-belongs-in-02-Model-Handbook",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/The Fabrication Curve.md"
+      ]
+    },
+    ".raw/sources/demo-audit-allied-health.md": {
+      "hash": "e56b3ce104a79e9b8075867a3f7aa688",
+      "ingested_at": "2026-07-20",
+      "status": "reingested-2026-07-20",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/Demo Audit Allied Health.md",
+        "wiki/concepts/AI Readiness Audit.md",
+        "wiki/concepts/Lean Proposal Logic.md",
+        "wiki/concepts/Discovery Framework.md"
+      ]
+    },
+    ".raw/sources/engagement-terms.md": {
+      "hash": "9815d01d46e2aca486d31eb26e578684",
+      "ingested_at": "2026-07-20",
+      "status": "reingested-2026-07-20",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/Engagement Terms.md"
+      ]
+    },
+    ".raw/sources/notebooklm-workshop-onepager.md": {
+      "hash": "b038f8efcc0a8aea7129ce97a150f52f",
+      "ingested_at": "2026-07-20",
+      "status": "reingested-2026-07-20",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/NotebookLM Workshop One-Pager.md"
+      ]
+    },
+    ".raw/sources/smb-ai-opportunity-audit-skill.md": {
+      "hash": "065962e863e99b9e662d3dcb6ac497fd",
+      "ingested_at": "2026-07-20",
+      "status": "reingested-2026-07-20",
+      "pages_created": [],
+      "pages_updated": [
+        "wiki/sources/SMB AI Opportunity Audit Skill.md"
       ]
     }
   },

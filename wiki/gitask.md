@@ -53,9 +53,10 @@ It enables agents to track execution progress, record lessons learned in a struc
 
 7. **Resume / Wake up the next agent run:**
    ```bash
-   python gitask.py wake --agent claude
+   python ../.raw/gitask.py wake --agent grok
+   # also: --agent claude | kimi | codex
    ```
-   This displays the lessons learned and automatically launches a new agent session pre-loaded with the activation prompt.
+   This displays the lessons learned and automatically launches a new agent session pre-loaded with the activation prompt. Default is **grok** (Claude is not the only option).
 
 ---
 

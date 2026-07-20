@@ -2,30 +2,58 @@
 type: source-summary
 title: "Engagement Terms"
 created: 2026-07-19
-updated: 2026-07-19
-tags: [source, deliverable, terms, engagement, commercial, good-ai]
-status: draft
-source_file: deliverables/engagement-terms.md
+updated: 2026-07-20
+tags: [source, deliverable, client-facing, terms, good-ai]
+status: ingested
+source_file: .raw/sources/engagement-terms.md
+source_of_record: deliverables/engagement-terms.md
 ---
 
 # Engagement Terms
 
-Source of record: `deliverables/engagement-terms.md` · Author: [[Kevin Tan]] · *"Template — attach to every proposal. Born defended."*
+Standard Engagement Terms — *template, attach to every proposal. Born defended.* Source of record: `deliverables/engagement-terms.md` (routed to `.raw/sources/engagement-terms.md`). Client-facing deliverable for [[Good AI]].
 
-> Good AI's standard commercial terms — the fences. **Operational/commercial, not legal advice.** Built to prevent the failure that cost Kev a final milestone (client skipped training, forgot the system, replaced it "with a man drawing an X on a spreadsheet").
+> [!key-insight] Origin
+> "A client once paid for a working system, skipped every training, forgot it existed, and replaced it with a man drawing an X on a spreadsheet. The system was fine. The terms weren't. Now they are." Every clause below is scar tissue from a specific failure — see [[Kismet Finance Group]] and [[Kismet Channel Removal Decision]] for the engagement that generated most of it.
 
-## The clauses
+## 1. Payment structure — [[40-40-20 Payment Structure]]
 
-- **[[40-40-20 Payment Structure]]** — 40% non-refundable deposit before any work; 40% at midpoint milestone; 20% on completion (7 days). Late = pause + 10% p.a. interest.
-- **[[Delivery on Payment]]** — deliverables are preview/review only; ownership, source files, admin keys, docs transfer *only* on final payment.
-- **[[Adoption Clause]]** (the boss clause) — nominated decision-maker's attendance at training is a **completion criterion**; no-show within 30 days = deemed complete, final payment falls due.
-- **[[Scope Discipline]]** — the proposal defines scope; anything outside is a written, quoted variation. Verbal requests are written down and quoted, always.
-- **[[Kill Fee and Pause]]** — client may terminate (fees for work done + deposit retained); consultant may pause for non-payment or 14+ days unresponsiveness.
-- **Advice boundary** — no legal, financial, or clinical advice; regulatory findings are risk flags for the client's advisers; liability capped at fees paid.
+- **40% deposit** before work begins. Non-refundable. Work does not start and calendars do not open until it clears.
+- **40% at midpoint milestone**, defined per engagement in the proposal.
+- **20% on completion**, due within 7 days of final delivery notice.
+- Late payment pauses all work and support immediately and accrues **10% p.a.** interest.
 
-## Canon ties
+## 2. [[Delivery on Payment]]
 
-Discount rule (RATE never STRUCTURE) is preserved via [[Testimonial Discount Decision]]; [[Kismet Finance Group]] was the founding-client discount case. Attaches to proposals produced with [[Lean Proposal Logic]] and the [[AI Readiness Audit]].
+All deliverables are provided in **preview/review form** until final payment clears. Ownership, source files, admin keys, and documentation transfer **only on receipt of final payment**. Until then all work product remains the consultant's property. This is the direct answer to the $10K unpaid on the Kismet engagement.
+
+## 3. [[Adoption Clause]] — "the boss clause"
+
+For any system, tool, or knowledge base delivered, **attendance at the scheduled training by the nominated decision-maker is a completion criterion**.
+
+If the decision-maker does not attend within **30 days** of delivery notice, the engagement is deemed complete as delivered, final payment falls due, and adoption obligations end. Post-completion support, re-training, modifications, and "can you just look at this" bill at the prevailing day rate.
+
+This clause is the commercial expression of the adoption-failure risk that [[sources/NotebookLM Workshop One-Pager]] and [[sources/Demo Audit Allied Health]] both build training blocks to prevent.
+
+## 4. [[Scope Discipline]]
+
+The proposal defines scope. Anything outside it is a variation — quoted and approved **in writing** before work. Verbal requests are welcomed, then written down and quoted. Always.
+
+## 5. [[Kill Fee and Pause]]
+
+Client may terminate at any point; fees for completed work plus the deposit are retained. Consultant may pause for non-payment or **14+ days** of client unresponsiveness; restart may require re-quoting at current rates.
+
+## 6. Liability and advice boundaries
+
+Deliverables are **operational and technical**. No legal, financial, or clinical advice is provided — regulatory findings are risk flags for the client's professional advisers. Liability capped at fees paid under the engagement.
+
+> [!note] Positioning invariant
+> This clause is the contractual form of the vault-wide rule that Good AI positioning is **operational, never legal**. Directly relevant to [[Australian AI Compliance Triad 2026]], [[PRIS Act Scope Correction]], and [[Australian Privacy Reforms 2025-26]], where the temptation to give regulatory advice is highest.
+
+## Good AI relevance
+
+Attaches to every proposal across the offer stack — [[Voice Offer]], [[Build Offers]], [[Grant-Ready Suite]], [[Fractional AI Architect]]. Encodes [[Lean Proposal Logic]]'s trust-first posture into enforceable terms, and is the mechanism that makes [[Delivery on Payment]] more than an intention. Pairs with the anti-fabrication discipline in [[sources/The Transparency Logic]]: both are about bounding cost before it becomes unbounded.
 
 ## Related
-[[40-40-20 Payment Structure]] · [[Adoption Clause]] · [[Delivery on Payment]] · [[Scope Discipline]] · [[Kill Fee and Pause]] · [[Testimonial Discount Decision]] · [[Lean Proposal Logic]] · [[AI Readiness Audit]] · [[Good AI]] · [[Kevin Tan]]
+
+[[40-40-20 Payment Structure]] · [[Delivery on Payment]] · [[Adoption Clause]] · [[Scope Discipline]] · [[Kill Fee and Pause]] · [[Lean Proposal Logic]] · [[Kismet Finance Group]] · [[Kismet Channel Removal Decision]] · [[sources/Demo Audit Allied Health]] · [[sources/NotebookLM Workshop One-Pager]] · [[Good AI]] · [[Kevin Tan]]

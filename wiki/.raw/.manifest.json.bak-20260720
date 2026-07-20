@@ -1,0 +1,253 @@
+{
+  "sources": {
+    "wiki/sources/goodai-design-system.md": {
+      "ingested_at": "2026-07-06",
+      "pages_created": ["wiki/sources/goodai-design-system.md", "wiki/concepts/Brand System.md"],
+      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+    },
+    "wiki/sources/goodai-brand-system.md": {
+      "ingested_at": "2026-07-06",
+      "pages_created": ["wiki/sources/goodai-brand-system.md"],
+      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+    },
+    "wiki/sources/prd-goodai-voice-site-polish.md": {
+      "ingested_at": "2026-07-06",
+      "pages_created": ["wiki/sources/prd-goodai-voice-site-polish.md", "wiki/entities/goodai.au.md"],
+      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+    },
+    "wiki/sources/Company Canon 2026-06.md": {
+      "ingested_at": "2026-07-06",
+      "pages_created": ["wiki/sources/Company Canon 2026-06.md", "wiki/company/Good AI.md"],
+      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+    },
+    "wiki/sources/Company One Pager.md": {
+      "ingested_at": "2026-07-06",
+      "pages_created": ["wiki/sources/Company One Pager.md"],
+      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+    },
+    "wiki/sources/Launch Direction.md": {
+      "ingested_at": "2026-07-06",
+      "pages_created": ["wiki/sources/Launch Direction.md", "wiki/concepts/Launch Phases July 2026.md"],
+      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+    },
+    "wiki/sources/Financials 2026.md": {
+      "ingested_at": "2026-07-06",
+      "pages_created": ["wiki/sources/Financials 2026.md", "wiki/concepts/Voice Offer.md", "wiki/concepts/Build Offers.md", "wiki/concepts/Grant-Ready Suite.md", "wiki/entities/Trillet.md"],
+      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+    },
+    "wiki/sources/Company Build Status.md": {
+      "ingested_at": "2026-07-06",
+      "pages_created": ["wiki/sources/Company Build Status.md"],
+      "pages_updated": ["wiki/index.md", "wiki/hot.md", "wiki/log.md"]
+    },
+    "wiki/sources/Voice Agent Architecture Deep Dive.md": {
+      "ingested_at": "2026-07-06",
+      "batch": "T-005",
+      "run": 18,
+      "pages_created": [
+        "wiki/sources/Voice Agent Architecture Deep Dive.md",
+        "wiki/concepts/Voice Operating Layer.md"
+      ],
+      "pages_updated": [
+        "wiki/entities/Trillet.md",
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Good AI Market Strategy Refinement.md": {
+      "ingested_at": "2026-07-06",
+      "batch": "T-005",
+      "run": 18,
+      "pages_created": [
+        "wiki/sources/Good AI Market Strategy Refinement.md",
+        "wiki/concepts/Three-Tier Trust Framework.md",
+        "wiki/concepts/PRIS Act Scope Correction.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/SME Automation Strategy Research Plan.md": {
+      "ingested_at": "2026-07-06",
+      "batch": "T-005",
+      "run": 18,
+      "pages_created": [
+        "wiki/sources/SME Automation Strategy Research Plan.md",
+        "wiki/concepts/SME Agentic Automation Architecture.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Pricing Canon Service List.md": {
+      "ingested_at": "2026-07-06",
+      "batch": "T-005",
+      "run": 18,
+      "pages_created": [
+        "wiki/sources/Pricing Canon Service List.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Good AI Market Analysis Apr2026.md": {
+      "ingested_at": "2026-07-07",
+      "batch": "T-006",
+      "run": 19,
+      "pages_created": [
+        "wiki/sources/Good AI Market Analysis Apr2026.md",
+        "wiki/concepts/perth-sme-ai-market-sizing.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Good AI Investor Pitch Apr2026.md": {
+      "ingested_at": "2026-07-07",
+      "batch": "T-006",
+      "run": 19,
+      "pages_created": [
+        "wiki/sources/Good AI Investor Pitch Apr2026.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Good AI Competitive Analysis Apr2026.md": {
+      "ingested_at": "2026-07-07",
+      "batch": "T-006",
+      "run": 19,
+      "pages_created": [
+        "wiki/sources/Good AI Competitive Analysis Apr2026.md",
+        "wiki/concepts/hire-vs-automate-economics.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Kismet AI Strategy Lineage.md": {
+      "ingested_at": "2026-07-07",
+      "batch": "T-007",
+      "run": 20,
+      "pages_created": [
+        "wiki/sources/Kismet AI Strategy Lineage.md",
+        "wiki/concepts/B2B Referral Hub.md",
+        "wiki/concepts/Application-Ready Client.md",
+        "wiki/concepts/Diagnostic Discovery.md"
+      ],
+      "pages_updated": [
+        "wiki/concepts/Kismet.md",
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Marketing SOP.md": {
+      "ingested_at": "2026-07-07",
+      "batch": "T-007",
+      "run": 21,
+      "pages_created": [
+        "wiki/sources/Marketing SOP.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Sales SOP.md": {
+      "ingested_at": "2026-07-07",
+      "batch": "T-007",
+      "run": 22,
+      "pages_created": [
+        "wiki/sources/Sales SOP.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Pre-Engagement Discovery SOP.md": {
+      "ingested_at": "2026-07-07",
+      "batch": "T-007",
+      "run": 23,
+      "pages_created": [
+        "wiki/sources/Pre-Engagement Discovery SOP.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Good AI SEA Business Plan Redraft.md": {
+      "ingested_at": "2026-07-07",
+      "batch": "T-007",
+      "run": 24,
+      "pages_created": [
+        "wiki/sources/Good AI SEA Business Plan Redraft.md",
+        "wiki/concepts/ISO 42001.md"
+      ],
+      "pages_updated": [
+        "wiki/entities/Trillet.md",
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    },
+    "wiki/sources/Operations SOP.md": {
+      "ingested_at": "2026-07-07",
+      "batch": "T-007",
+      "run": 25,
+      "pages_created": [
+        "wiki/sources/Operations SOP.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    }
+  },
+  "entities_created": [
+    "wiki/company/Good AI.md",
+    "wiki/entities/Kevin Tan.md",
+    "wiki/entities/goodai.au.md",
+    "wiki/entities/Trillet.md"
+  ],
+  "entities_updated": [
+    "wiki/entities/Trillet.md",
+    "wiki/concepts/Kismet.md"
+  ],
+  "concepts_created": [
+    "wiki/concepts/Voice Offer.md",
+    "wiki/concepts/Build Offers.md",
+    "wiki/concepts/Grant-Ready Suite.md",
+    "wiki/concepts/Brand System.md",
+    "wiki/concepts/Launch Phases July 2026.md",
+    "wiki/concepts/Voice Operating Layer.md",
+    "wiki/concepts/Three-Tier Trust Framework.md",
+    "wiki/concepts/PRIS Act Scope Correction.md",
+    "wiki/concepts/SME Agentic Automation Architecture.md",
+    "wiki/concepts/perth-sme-ai-market-sizing.md",
+    "wiki/concepts/hire-vs-automate-economics.md",
+    "wiki/concepts/B2B Referral Hub.md",
+    "wiki/concepts/Application-Ready Client.md",
+    "wiki/concepts/Diagnostic Discovery.md",
+    "wiki/concepts/ISO 42001.md"
+  ]
+}

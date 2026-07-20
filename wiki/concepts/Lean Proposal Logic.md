@@ -32,11 +32,19 @@ Worked example: the "Kismet B2B Super-Aggregator Transformation" proposal — cu
 
 Captured as methodology/IP, not yet cross-validated against other sales collateral (`sources/Sales SOP.md`, `sources/Marketing SOP.md`). No conflicts found with existing SOPs on first pass — this is a drafting-tone framework, not a process change.
 
+## Operationalised as a skill
+
+Structure 1 is embedded verbatim as Phase 3B of [[sources/SMB AI Opportunity Audit Skill]] — the four beats (Direct Acknowledgment → Correction → Lean Path → Transparency) are the required close of every audit that skill produces. This upgrades the framework from drafting tone to enforced deliverable structure: the audit pipeline cannot terminate without it.
+
+The skill adds a constraint this page does not carry — recommendations resting on unanswered Phase 1 questions must propagate an explicit `ASSUMPTION` label into the memo. Applying Lean Proposal Logic without that guard produces a confident lean proposal grounded in nothing, which is the failure mode [[sources/The Transparency Logic]] prices as the unbounded branch.
+
 ## Connections
 
-- [[sources/Lean Proposal Logic (Ideate 63-73)]] — sole source
+- [[sources/Lean Proposal Logic (Ideate 63-73)]] — origin source
+- [[sources/SMB AI Opportunity Audit Skill]] — executable form; Structure 1 = its Phase 3B
 - [[Tier 1 Hybrid Packaged Solution]] — the offer produced using this framework's Structure 1
 - [[Sales SOP]] — related but distinct (process vs drafting-tone methodology)
+- [[sources/Engagement Terms]] — the contractual counterpart; lean scope only holds if variations are written and quoted ([[Scope Discipline]])
 
 
 > Worked example: the lean proposal in [[sources/Demo Audit Allied Health]] applies this structure end-to-end (Direct Acknowledgment -> Correction -> Lean Path -> Transparency).

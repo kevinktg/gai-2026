@@ -3,13 +3,16 @@ type: meta
 title: Index
 status: active
 created: 2026-07-05
-updated: 2026-07-17
+updated: 2026-07-20
 tags: [meta, index, catalog]
 ---
 
 # Index
 
-Master catalog. Updated on every ingest. **100 pages total** (2026-07-19 autoresearch: +1 intel/lab page — ADHD/neurodivergent AI market, exploratory) (as of 2026-07-19 canon backfill: +7 decisions, +8 monetization tracker, +1 NEEDS-KEV register; was 83 after 2026-07-17 ingest).
+Master catalog. Updated on every ingest. **203 markdown pages on disk** (filesystem count, 2026-07-20).
+
+> [!stale] Count history was wrong
+> This header previously read "100 pages total" while 203 existed on disk. Prior counts were incremented by hand per batch and drifted. Count is now taken from the filesystem, not accumulated.
 
 ---
 
@@ -108,6 +111,22 @@ Master catalog. Updated on every ingest. **100 pages total** (2026-07-19 autores
 ---
 
 ## Sources (ingested)
+
+**2026-07-20 re-ingest (9 sources — the 2026-07-19 "gated" batch, re-done after the gate was found invalid):**
+
+*In-scope client-facing deliverables (`deliverables\`, `skills\`) — all four complete:*
+- [[sources/Demo Audit Allied Health]] — worked demonstration of [[AI Readiness Audit]] on a composite Perth allied-health practice; 5 silos, [[Five Questions Rule]], priced [[Three-Phase AI Roadmap]] ($2.6-3.9K Phase 1), memo + lean proposal. Secondary attributions flagged for primary-source retrieval before it ships
+- [[sources/Engagement Terms]] — 6 clauses; [[40-40-20 Payment Structure]], [[Delivery on Payment]], [[Adoption Clause]], [[Scope Discipline]], [[Kill Fee and Pause]]
+- [[sources/NotebookLM Workshop One-Pager]] — [[AI Knowledge-Ops Day]], $2,400 + GST wedge, fee credited against [[AI Readiness Audit]]
+- [[sources/SMB AI Opportunity Audit Skill]] — executable audit pipeline v1.0.0; gap audit → [[Three-Phase AI Roadmap]] → decision package, with declared failure mode and circuit-breaker
+
+> [!stale] Off-domain — do not maintain as 03 canon
+> The five `Good'Ai\` article source pages ([[sources/The MBTI Test]], [[sources/The Pique Test]], [[sources/The Transparency Logic]], [[sources/The Technique Honesty Test]], [[sources/The Fabrication Curve]]) are **Model Handbook 2026 / AI-Anthropology material belonging in `02\08-Model-Handbook-2026`** (Kev, 2026-07-20). That vault already holds `04-MBTI-TEST`, `03-PIQUE-TEST`, `02-FAB-R-TEST`. Flagged `OFF-DOMAIN` in `.raw\.manifest.json`. `[NEEDS KEV: migrate or delete from 03?]`
+
+_Pages updated:_ [[AI Readiness Audit]] · [[Lean Proposal Logic]] · [[Discovery Framework]] (reciprocal-backlink debt — each named a source in plain text without linking it)
+
+> [!contradiction] Open flag from this batch
+> [[sources/NotebookLM Workshop One-Pager]] sells [[NotebookLM]] as a knowledge system while [[NotebookLM Trust Decision]] demotes it to untrusted synthesis. Both current. `[NEEDS KEV]` — see [[NEEDS-KEV Register]].
 
 **2026-07-17 ingest (Lean Proposal Logic — client-proposal drafts, contradicts confirmed voice stack):**
 - [[sources/Lean Proposal Logic (Ideate 63-73)]] — two near-duplicate raw files (`ideate-63 (2).txt`, `ideate-73.txt`); proposal-drafting methodology + a "Tier 1 Hybrid Packaged Solution" (Retell AI + Deepgram Nova 2 + Twilio, $2,750 + $495/mo) pitched against a $15K+ enterprise build; also a "Kismet B2B Super-Aggregator Transformation" pitch of unconfirmed relationship to the (dead) [[Kismet Finance Group]] engagement

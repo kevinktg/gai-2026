@@ -6,7 +6,7 @@ Purpose: Canonical knowledge base for Good AI Australia — company docs and mon
 Owner: Kev (Kevin Tan)
 Created: 2026-07-05
 
-Applies to ALL agents working in this vault (Claude, Codex, Gemini, Jules, etc.). Claude-specific environment notes live in CLAUDE.md, which defers to this file for everything else.
+Applies to ALL agents working in this vault (Grok, Claude Code, Kimi, Codex, Cursor, Gemini, Jules, etc.). Root `../AGENTS.md` is vault-level multi-harness authority; this file is **wiki schema** authority. Claude-specific notes live in `CLAUDE.md` (this folder) and root `../CLAUDE.md` — thin adapters only.
 
 ## Read order on a cold start
 
@@ -74,13 +74,13 @@ wiki/                   (vault root — knowledge layer lives HERE, flattened 20
   - Check out a task with `python gitask.py checkout T-XXX`.
   - Log progress with `python gitask.py commit -m "<message>"`.
   - End a session with `python gitask.py handoff --lesson "<lesson>"` to write the carry-packet and next steps.
-  - Wake up the next agent with `python gitask.py wake [--agent claude|kimi]` to pass lessons learned and resume automatically.
+  - Wake up the next agent with `python ../.raw/gitask.py wake [--agent grok|claude|kimi|codex]` to pass lessons learned and resume automatically. Default wake agent is `grok` (Claude is not the monopoly).
 
 ## Multi-agent rules
 
 - Parallel ingest agents are isolated: read-only on `./` and existing wiki, write-only to their own new pages.
 - index.md, log.md, hot.md are merged by the orchestrator after fan-out — workers never race on them.
-- Every log entry states which agent/op produced it.
+- Every log entry states which agent/op produced it (`op by: Grok`, `op by: Claude Code`, … — never assume Claude).
 - **Continuous Learning Loop**: When an agent finishes its execution segment, it MUST call the `handoff` operation to log lessons and structure the next steps. The next run is awakened by the user or launcher using `wake` to preserve operational negentropy.
 
 ** USER WILL BE DUMPING INTO TOP FOLDER ** 

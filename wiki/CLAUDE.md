@@ -1,6 +1,6 @@
 # CLAUDE.md — Claude-specific env for this vault
 
-**The schema and all rules live in [AGENTS.md](AGENTS.md). Read that first — it is the authority.** This file only adds what is Claude-specific.
+**Vault multi-harness authority:** root [`../AGENTS.md`](../AGENTS.md). **Wiki schema:** [AGENTS.md](AGENTS.md). Read those first — they are the authority. This file only adds what is Claude-specific.
 
 ## Skill routing (Claude Code / Cowork)
 

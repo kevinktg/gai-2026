@@ -31,25 +31,65 @@ from rich.markup import escape
 # Initialize rich console
 console = Console()
 
-# Resolve Paths
+# Resolve Paths — post-flatten 2026-07-19: knowledge layer lives in 03/wiki (not wiki/wiki).
+# Script lives at 03/.raw/gitask.py → project root is parent of .raw.
 SCRIPT_DIR = Path(__file__).parent.resolve()
-VAULT_DIR = SCRIPT_DIR / "wiki"
-TASKS_DIR = VAULT_DIR / "wiki" / "tasks"
+PROJECT_ROOT = SCRIPT_DIR.parent
+WIKI_DIR = PROJECT_ROOT / "wiki"
+# Back-compat alias (older call sites / docs may say VAULT_DIR)
+VAULT_DIR = WIKI_DIR
+TASKS_DIR = WIKI_DIR / "tasks"
 COMMITS_DIR = TASKS_DIR / "commits"
 HANDOFFS_DIR = TASKS_DIR / "handoffs"
 STATE_FILE = TASKS_DIR / ".gitask_state.json"
-LOG_FILE = VAULT_DIR / "wiki" / "log.md"
-INDEX_FILE = VAULT_DIR / "wiki" / "index.md"
-HOT_FILE = VAULT_DIR / "wiki" / "hot.md"
-TEMPLATES_DIR = VAULT_DIR / "_templates"
+LOG_FILE = WIKI_DIR / "log.md"
+INDEX_FILE = WIKI_DIR / "index.md"
+HOT_FILE = WIKI_DIR / "hot.md"
+TEMPLATES_DIR = WIKI_DIR / "_templates"
 TASK_TEMPLATE = TEMPLATES_DIR / "task.md"
 
 def get_current_agent():
-    """Detect the current running agent."""
-    if os.environ.get('CLAUDE_CODE_AGENT'):
-        return os.environ.get('CLAUDE_CODE_AGENT')
-    # Default to Gemini since it's pair-programming with the user
-    return "Gemini"
+    """Detect the current running agent (multi-harness; Claude is not the default owner)."""
+    # Explicit override (any harness)
+    if os.environ.get("GITASK_AGENT"):
+        return os.environ["GITASK_AGENT"]
+    if os.environ.get("CLAUDE_CODE_AGENT"):
+        return os.environ["CLAUDE_CODE_AGENT"]
+    # Product / harness env fingerprints
+    if os.environ.get("GROK_SESSION") or os.environ.get("XAI_GROK") or "GROK" in os.environ.get("TERM_PROGRAM", "").upper():
+        return "Grok"
+    # Process-name heuristics (best-effort on Windows)
+    try:
+        import psutil  # optional
+        proc = psutil.Process(os.getpid())
+        for p in [proc] + list(proc.parents()):
+            name = (p.name() or "").lower()
+            if "grok" in name:
+                return "Grok"
+            if "claude" in name:
+                return "Claude Code"
+            if "kimi" in name:
+                return "Kimi"
+            if "codex" in name:
+                return "Codex"
+    except Exception:
+        pass
+    # argv / parent command line (Windows-friendly without psutil)
+    cmdline = " ".join(sys.argv).lower()
+    if "grok" in cmdline:
+        return "Grok"
+    env_blob = " ".join(f"{k}={v}" for k, v in os.environ.items() if any(
+        x in k.upper() for x in ("GROK", "CLAUDE", "KIMI", "CODEX", "CURSOR", "GEMINI")
+    )).lower()
+    if "grok" in env_blob or "xai" in env_blob:
+        return "Grok"
+    if "claude" in env_blob:
+        return "Claude Code"
+    if "kimi" in env_blob:
+        return "Kimi"
+    if "codex" in env_blob:
+        return "Codex"
+    return "agent"
 
 def read_markdown_file(path):
     """Read frontmatter and body from a markdown file."""
@@ -78,7 +118,7 @@ def write_markdown_file(path, frontmatter, body):
         f.write(content)
 
 def append_to_vault_log(op, title):
-    """Append operation to wiki/wiki/log.md at the top (under # Log)."""
+    """Append operation to wiki/log.md at the top (under # Log)."""
     if not LOG_FILE.exists():
         # Create empty log file if it doesn't exist
         with open(LOG_FILE, 'w', encoding='utf-8') as f:
@@ -104,7 +144,7 @@ def append_to_vault_log(op, title):
         f.write(updated_content)
 
 def update_index_file():
-    """Scan all tasks and update the ## Tasks section in wiki/wiki/index.md."""
+    """Scan all tasks and update the ## Tasks section in wiki/index.md."""
     if not INDEX_FILE.exists():
         console.print(f"[yellow]Warning: index.md not found at {INDEX_FILE}. Skipping index update.[/yellow]")
         return
@@ -784,7 +824,12 @@ def main():
     
     # wake
     parser_wake = subparsers.add_parser("wake", help="Wake up the next agent run")
-    parser_wake.add_argument("--agent", choices=["claude", "kimi"], default="claude", help="Agent CLI to run (default: claude)")
+    parser_wake.add_argument(
+        "--agent",
+        choices=["grok", "claude", "kimi", "codex"],
+        default="grok",
+        help="Agent CLI to run (default: grok — multi-harness; Claude is not the only option)",
+    )
     parser_wake.add_argument("--interactive", action="store_true", help="Run inline inside the same terminal instead of popup window")
     
     # log
