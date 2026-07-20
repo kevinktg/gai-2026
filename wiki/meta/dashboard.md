@@ -70,18 +70,20 @@ Canonical inbox: **`03\.raw\`**. Canonical manifest: **`03\.raw\.manifest.json`*
 TABLE source_file, status FROM "wiki/sources" WHERE !contains(source_file, ".raw/") SORT file.name ASC
 ```
 
-## Lint Status (2026-07-20)
+## Lint Status (2026-07-21)
 
 | Metric | Value |
 |---|---|
-| Last run | **2026-07-20** (filesystem transport) |
-| Markdown pages on disk | **203** |
-| Source pages | **50** |
-| Sources ≥8 crosslinks (excl. `meta\`, `log.md`) | **21 / 50** |
-| Sources with all five bookkeeping boxes | **4** |
-| Checks complete | 1-8 (+ new check 0) · 9 & 10 correctly skipped |
-| Fixed this run | 1 stale claim · 6 reciprocal-link repairs · 2 unlinked mentions · index count drift |
-| Open actions | 5 (all require Kev) |
+| Last run | **2026-07-21** (filesystem transport) |
+| Markdown pages on disk | **212** |
+| Checks complete | 1-8 + naming + writing-style · 9 & 10 skipped by detection (no address counter, no tiling script) |
+| Dead links (content) | **0** (51 naive hits = example links in old reports) |
+| Stale claims | **0 open** — Voice Op Layer SLA resolved; only `hot.md:58` bookkeeping line left |
+| Real issues | **~15** — 8 dupe filenames, 7 empty canon sections, 4 orphans, 3 infra frontmatter, 7 naming |
+| Fixed this run | dashboard refresh only (lint observes; fixes await Kev) |
+| Open actions | 3 (dupe merges, empty-section fills, orphan link/delete — all require Kev) |
+
+See [[lint-report-2026-07-21]] for the full action list.
 
 > ⚠️ **Instrument warning:** figures in [[lint-report-2026-07-19]] came from `obsidian backlinks` measuring vault `02\08-Model-Handbook-2026`, not 03. They are invalid. Measure on the filesystem until 03 is Obsidian's active vault.
 
