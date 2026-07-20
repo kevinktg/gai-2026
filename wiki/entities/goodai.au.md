@@ -40,3 +40,4 @@ Per [[prd-goodai-voice-site-polish]]:
 - [[goodai-design-system]] — canonical brand/design system
 - [[Launch Direction]] — goodai.au is the P2 gate
 - [[Good AI]] — the company
+- [[Website Discovery Questionnaire Framework]] — the intake instrument whose destination is this site's discovery flow
