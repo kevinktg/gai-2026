@@ -70,7 +70,8 @@ Kev is himself ADHD-indexed (dogfood advantage) — but founder-fit ≠ market-f
 ## Open questions
 
 > [!question] NEEDS-KEV — before this leaves lab
-> - **Pursue at all?** New vertical vs. focus discipline (Good AI = SME/voice/grants). Default = park. <--- Where's the product? There's barely anything for me to action and implement and your talking about going to market, with what? where's the product? features? Hell where's the research. You've basically told me> ^ADHD tooling with AI is good. im done (finished)
+> - **Pursue at all?** New vertical vs. focus discipline (Good AI = SME/voice/grants). Default = park. 
+> - <--- Where's the product? There's barely anything for me to action and implement and your talking about going to market, with what? where's the product? features? Hell where's the research. You've basically told me> ^ADHD tooling with AI is good. im done (finished)
 > - If yes, **which wedge** — B2B workplace-accommodation (wedge 1, on-brand) or B2C app (wedge 2, crowded)?
 > - Is there a **grant hook** (WA/AU disability/accessibility funding) that makes wedge 1 fundable? <-- don't ask questions you should have researched
 
