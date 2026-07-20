@@ -8,7 +8,7 @@ tags: [meta, hot-cache]
 ---
 # Hot Cache
 
-Last updated: **2026-07-20 — re-ingest + gate invalidation**. Pages: **203 on disk** (filesystem count; earlier "100" was hand-incremented drift).
+Last updated: **2026-07-20 — 13-source batch re-verified + gated; remainder = 4 binary stubs blocked on Kev**. Pages: **203 on disk** (filesystem count; earlier "100" was hand-incremented drift).
 
 ---
 
@@ -22,16 +22,13 @@ Last updated: **2026-07-20 — re-ingest + gate invalidation**. Pages: **203 on 
 - **canvas-local is fully deleted** (3 directories, 5 registry entries, incl. a copy inside 03's polluted runtime that had it enabled `true`). The write-killing hook was at `~\.claude\local-marketplaces\canvas-local\...`, **not** the plugin-cache path the 07-19 log named. **Removal is unverified in effect until a session restart** — hooks load at startup and persist in memory.
 - Root pollution unchanged: `.credentials.json` + copied Claude runtime at 03 root. **Do not commit, sync, or share the root.**
 
-## 2026-07-20 — re-ingest complete (in-scope)
+## 2026-07-20 — re-ingest batch COMPLETE + re-verified (13 in-scope sources)
 
-Four Good AI sources rewritten from stub to full synthesis, all five bookkeeping boxes verified on disk (crosslinks ≥8 excluding `meta\`, hash matching live file, index, log, manifest):
+Thirteen Good AI sources ingested/re-ingested and gated this session. All five bookkeeping boxes **re-verified on disk 2026-07-20**: filesystem backlinks ≥8 (excl. `meta\` + `log.md`), raw md5 matching `03\.raw\.manifest.json`, index entry present, log entry present. CLI gate **not usable** — Obsidian's active vault is 02, so `obsidian backlinks` measures the wrong vault; only the desktop `.exe` is on PATH (no `backlinks` subcommand). Filesystem count is authoritative per STATE.md.
 
-- [[sources/Demo Audit Allied Health]] (20) — worked [[AI Readiness Audit]] demo; 5 silos, [[Five Questions Rule]], priced [[Three-Phase AI Roadmap]], memo + lean proposal
-- [[sources/Engagement Terms]] (12) — [[40-40-20 Payment Structure]], [[Delivery on Payment]], [[Adoption Clause]], [[Scope Discipline]], [[Kill Fee and Pause]]
-- [[sources/NotebookLM Workshop One-Pager]] (11) — [[AI Knowledge-Ops Day]], $2,400 wedge crediting into the audit
-- [[sources/SMB AI Opportunity Audit Skill]] (10) — executable audit pipeline with declared failure mode + circuit-breaker
+Backlink counts (all PASS): Demo Audit 24 · Engagement Terms 18 · SMB Audit Skill 15 · NotebookLM Workshop 13 · Voice Agent Architecture Deep Dive 11 · Good AI Market Analysis Apr2026 11 · SME Automation Strategy Research Plan 10 · Launch Financial Statements 10 · Kismet Feasibility Report Apr2026 10 · Australia AI Talent Gap Research 9 · Pricing Canon Service List 9 · Solo Founder Architecture 8 · Business Process Discovery Framework 8. Two at threshold (Solo Founder, Business Process) confirmed genuine reciprocal links across concept/monetization/source pages — not `## Related` padding.
 
-All nine sources routed into `wiki\.raw\sources\` with MD5s (this had never happened).
+Canonical inbox = `03\.raw\`. The parallel `wiki\.raw\sources\` tree a prior pass created was removed; its manifest is `.manifest.SUPERSEDED-use-root-raw.json`.
 
 **Off-domain:** the five `Good'Ai\` articles (MBTI, Pique, Transparency Logic, Technique Honesty, Fabrication Curve) are Model Handbook 2026 material belonging in `02`. Flagged `OFF-DOMAIN` in the manifest. `[NEEDS KEV: migrate or delete from 03?]`
 
@@ -46,11 +43,16 @@ All nine sources routed into `wiki\.raw\sources\` with MD5s (this had never happ
 
 [[NEEDS-KEV Register]] — R-K6 voice stack · R-K7 Kismet pitch · R-K8 Airtable · off-domain article migration · NotebookLM offer-vs-[[NotebookLM Trust Decision]] contradiction.
 
-## Next session — the ingest backlog is REAL and actionable
+## Remaining ingest — BLOCKED on Kev (binary originals) — the tenth-source decision
 
-`03\.raw\` holds sources for essentially every under-linked page. Highest-value first (each fixes a failing source page): `pre-engagement-discovery-sop.md` · `door-knocking-script.md` · `wa-sme-research.md` · `goodai-competitive-analysis-apr2026.md` · `business-process-discovery-framework.md` · `voice-agent-architecture-deep-dive.md` · `sme-automation-strategy-research-plan.md` · `pricing-canon-service-list.md` · `solo-founder-local-first-architecture.md` · `australia-ai-talent-gap-research.md`. Ten sources, all present, all in-scope.
+The readable in-scope corpus is fully ingested (13 above). Every un-ingested in-scope source left is a **binary stub** — a pre-flatten summary of a `.docx`/`.pdf` whose text was **never extracted**. They **cannot be honestly deepened**; writing synthesis from a binary you can't read = fabrication (the vault's cardinal failure). Each needs Kev to supply the extracted text or the readable original:
 
-Note: `pre-engagement-discovery-sop.md` and `door-knocking-script.md` are themselves *pre-flatten stub summaries* of binaries whose text was never extracted — so those two genuinely cannot be deepened without the `.docx`/`.pdf`. The other eight have real content.
+- `pre-engagement-discovery-sop.md` → `Pre-Engagement AI Discovery SOP.docx`
+- `door-knocking-script.md` → `Door Knocking Script.pdf` (77 KB)
+- `wa-sme-research.md` → `WA SME.docx` (3 MB)
+- `goodai-competitive-analysis-apr2026.md` → `GoodAI-Competitive-Analysis-Apr2026.docx` — **note:** its raw is also a "text extraction deferred" stub, and its competitor intel is already captured in [[sources/Good AI Market Analysis Apr2026]] §5, so it may simply be dropped rather than re-ingested.
+
+**[NEEDS KEV]** — supply these 4 binary originals, or say drop them. Until then the deepenable in-scope batch is complete at 13; there is no honest "tenth" beyond it to invent.
 
 Also in `03\.raw\`: `iso42001\` (30 course PDFs — feeds [[T-005]] glossary consolidation), `LEGIO-export\` (PARKED-v31), 14 Kismet source documents, and a `missing:` block in the root manifest listing 7 never-delivered T-004 inbox items.
 

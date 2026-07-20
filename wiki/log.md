@@ -7,6 +7,12 @@ updated: 2026-07-20
 tags: [meta, log]
 ---
 
+## [2026-07-20] verify | 13-source re-ingest batch fully gated on filesystem; remainder = 4 binary stubs (tenth-source decision)
+
+Re-verified the entire `reingest-2026-07-20` batch against all five bookkeeping boxes on live disk. **All 13 PASS**: raw md5 matches `03\.raw\.manifest.json` for every entry; every source page is real synthesis (2.6–7.4 KB, 35–90 lines), not a stub; index entry present; log entry present; filesystem backlinks ≥8 (Demo Audit 24 · Engagement Terms 18 · SMB Audit 15 · NotebookLM 13 · Voice Agent Architecture 11 · Market Analysis 11 · SME Automation 10 · Launch Financials 10 · Kismet Feasibility 10 · Australia Talent Gap 9 · Pricing Canon 9 · Solo Founder 8 · Business Process Discovery 8). The two at threshold were checked for real reciprocal links, not `## Related` padding — confirmed genuine. CLI gate not usable: only the Obsidian desktop `.exe` is on PATH, no `backlinks` subcommand, and it drives vault 02; filesystem count is authoritative per STATE.md.
+
+**Remainder = 4 binary stubs, not deepenable:** `pre-engagement-discovery-sop.md`, `door-knocking-script.md`, `wa-sme-research.md`, `goodai-competitive-analysis-apr2026.md` are all pre-flatten summaries of `.docx`/`.pdf` whose text was never extracted. No honest tenth source exists beyond the 13 without Kev supplying those originals (goodai-competitive intel is already in [[sources/Good AI Market Analysis Apr2026]] §5, so it may be dropped). `[NEEDS KEV]`. No source contents modified; `.raw` untouched. (op by: Claude Code / Opus 4.8)
+
 ## [2026-07-20] ingest | **CORRECTION: the inbox is `03\.raw\` (279 files). A blocker reported 5× earlier today was FALSE.**
 
 Kev caught it: *"you've been doing the .raw folder in wiki, I PURPOSELY deleted it so you would use the top one."* Earlier this session I scanned `wiki\.raw\`, found one file, and concluded **"42 of 50 source pages have no raw file; the hash box is physically unachievable without originals."** Wrong. `03\.raw\` holds the full corpus — including every source I named as missing (`pre-engagement-discovery-sop.md`, `door-knocking-script.md`, `wa-sme-research.md`, all four SOPs, all 14 Kismet documents). `AGENTS.md` names `.raw\gitask.py` at root; I quoted that line in this very log and never opened the directory.
@@ -33,7 +39,7 @@ Checks 1-8 complete, 9 and 10 correctly skipped (no address counter, no ollama).
 
 New duplicate found: `Company Build Status.md` carries the title and H1 of [[sources/Company Build Status by Domain]] — one 2026-06-15 register, two pages. Flagged, not merged (`[NEEDS KEV]` canonical choice).
 
-Diagnosis on the 29 source pages below 8 crosslinks: **not under-linked, under-sourced.** 8 are dead-engagement Kismet archive, 5 have unread `.docx` sources, 1's PDF was never delivered, 15 are genuine single-reference pages. **42 of 50 source pages have no raw file on disk**, so the hash box is unachievable for them until originals are supplied. (op by: Claude Code / Opus 4.8, Kev live session)
+Diagnosis on the 29 source pages below 8 crosslinks: ~~not under-linked, under-sourced~~ — **THIS DIAGNOSIS WAS WRONG, struck 2026-07-20.** It claimed "42 of 50 source pages have no raw file on disk, so the hash box is unachievable until originals are supplied." False: `03\.raw\` holds 279 files including every source named as missing. The pages are **under-ingested, not under-sourced**, and the backlog is fully actionable from material already on disk — 14 of them have since been completed from exactly that material. See the CORRECTION entry above and `memory\20260720-session-failure-log.md` §THREE STRIKES. (op by: Claude Code / Opus 4.8, Kev live session)
 
 ## [2026-07-20] audit | **The 2026-07-19 "CLI-gated ≥8" record is INVALID — gate measured the wrong vault**
 
