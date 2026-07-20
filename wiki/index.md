@@ -9,10 +9,12 @@ tags: [meta, index, catalog]
 
 # Index
 
-Master catalog. Updated on every ingest. **203 markdown pages on disk** (filesystem count, 2026-07-20).
+Master catalog. Updated on every ingest. **195 markdown pages under `wiki\`** (filesystem count, 2026-07-20).
 
-> [!stale] Count history was wrong
-> This header previously read "100 pages total" while 203 existed on disk. Prior counts were incremented by hand per batch and drifted. Count is now taken from the filesystem, not accumulated.
+> [!stale] Do not hand-increment this number
+> The header previously read "100 pages total" while ~200 existed on disk — counts had been incremented per batch and drifted for weeks. It then read 203, which was correct at the time and wrong four hours later, because deleting the mistakenly-created `wiki\.raw\sources\` tree removed 10 files.
+>
+> **A hand-maintained count is a claim that decays silently.** Take it from the filesystem when you need it: `(Get-ChildItem wiki -Recurse -Filter *.md -File).Count`. Treat any number written here as a timestamp, not a fact.
 
 ---
 

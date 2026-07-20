@@ -23,7 +23,8 @@
       "pages_updated": [
         "wiki/wiki/index.md"
       ],
-      "notes": "Partial. Original .docx binary (3MB) unreadable — text not extracted. [!gap] callout on source page."
+      "notes": "Partial. Original .docx binary (3MB) unreadable — text not extracted. [!gap] callout on source page.",
+      "hash": "1034807ffb64956353e33805af4b0259"
     },
     "03/aiant-framework.md": {
       "ingested_at": "2026-07-06",
@@ -35,7 +36,8 @@
       "pages_updated": [
         "wiki/wiki/index.md"
       ],
-      "notes": "Kev's LLM honesty evaluation IP. AI-Anthropology / ktg.one."
+      "notes": "Kev's LLM honesty evaluation IP. AI-Anthropology / ktg.one.",
+      "hash": "8e0a5ee9ed1cd661edd987e89f888beb"
     },
     "03/business-process-discovery-framework.md": {
       "batch": "T-004",
