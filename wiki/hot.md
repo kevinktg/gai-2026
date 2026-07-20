@@ -55,4 +55,4 @@ The readable in-scope pool is now **genuinely exhausted** (18 total: 13 prior + 
 
 ## Owed
 
-`STATE.md` refresh (still cites the invalid CLI gate + resolved hook blocker). Lint 2026-07-21 ([[lint-report-2026-07-21]]): checks 1-8 + naming + style done, dashboard refreshed, canvas present, 9/10 skipped by detection. Voice Operating Layer SLA claim RESOLVED (99.97% canonical). Open for Kev: 8 dupe filenames, 7 empty canon sections, 4 orphans.
+`STATE.md` refresh (still cites the invalid CLI gate + resolved hook blocker). Lint 2026-07-21 ([[lint-report-2026-07-21]]): checks 1-8 + naming + style done, dashboard refreshed, canvas present, 9/10 skipped by detection. Fixed: 3 content orphans (incl. AIANT self-link bug), purpose.md frontmatter, SLA stale line. Dead links 0, empty sections 0 (first scan's 21 were false positives), stale claims 0. Voice Operating Layer SLA RESOLVED (99.97% canonical). Only open action for Kev: 8 dupe filenames (canonical-folder call).
