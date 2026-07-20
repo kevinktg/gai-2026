@@ -18,12 +18,29 @@ All counts filesystem-derived (Read/Glob/Grep). `obsidian backlinks` NOT used �
 - Auto-fixed: 0 (lint observes only)
 - Needs review: all
 
-## Priority findings (top 5)
-1. **8 duplicate filenames** — break wikilink uniqueness; a bare `[[Build Offers]]` is ambiguous. Needs Kev merge/scope call (matches `STATE.md:30`).
-2. **Empty canon sections** — `Company One Pager` `## Pricing`, `Good AI SEA Business Plan Redraft` `## Canonical facts established`, all 3 SOPs `## Key facts`, `Diagnostic Discovery` `## Components`. Real content holes, not templates.
-3. **4 content orphans** — `PRIS Act Scope Decision`, `AIANT Framework (Source)`, `Door Knocking Script`, `intel/lab/ai-crutch-implementations`. Reachable only by search.
-4. **Stale-claim leftover** — `hot.md:58` still lists the Voice Operating Layer 99.99% item as owed; the claim itself is already fixed. Clear the bookkeeping line.
-5. **3 infra docs no frontmatter** — `wiki/AGENTS.md`, `wiki/CLAUDE.md`, `wiki/purpose.md`.
+## Findings by severity (skill How-to-think §4/§9 — tier by impact, not ease)
+
+### BLOCKER
+- None. No defect breaks vault integrity or ships a false fact to a client artifact right now.
+
+### HIGH
+- **8 duplicate filenames** — wikilink uniqueness broken; a bare `[[Build Offers]]` / `[[Good AI]]` resolves nondeterministically. Every pathless link to these 8 stems is a latent wrong-target. Needs Kev canonical-folder call (`STATE.md:30`).
+- **`sources/Company One Pager.md` `## Pricing` is empty** — client-facing page with a blank pricing section. Per anti-fabrication law (`purpose.md:24`) this stays `[NEEDS KEV]`, but an empty heading on a one-pager is a shipping hazard: fill with `[NEEDS KEV]` marker or remove the heading so no one pastes a blank.
+
+### MEDIUM
+- **6 more empty canon sections** — SEA Plan `## Canonical facts established`, 3 SOPs `## Key facts`, `Diagnostic Discovery` `## Components`. Real holes; SOP key-facts are safely fillable from each page's own body (synthesis, not invention).
+- **4 content orphans** — `PRIS Act Scope Decision`, `AIANT Framework (Source)` (root cause found — self-link bug, fixed this run), `Door Knocking Script`, `intel/lab/ai-crutch-implementations` (lab, orphan-acceptable).
+- **7 naming violations** — kebab-case filenames; report-only (path-linked in index).
+
+### LOW
+- **3 infra docs no frontmatter** — `wiki/AGENTS.md`, `wiki/CLAUDE.md`, `wiki/purpose.md`. Arguably exempt like index/log.
+- **`hot.md:58` stale bookkeeping line** — listed the already-fixed SLA claim as owed. Cleared this run.
+- gitask machinery (commits/handoffs) frontmatter + empty headings — by-design (skill §8 ACCEPT: flag, don't force).
+
+## Root causes & process improvement (skill §5 CONNECT-lat / §10 GROW)
+1. **Monetization backfill (2026-07-19) duplicated instead of linked** → root of 7 of 8 dupe filenames. It copied concept pages into `monetization/` rather than linking the existing concept. Process fix: backfill should link canon, not fork it.
+2. **`(Source)` suffix pages get self-linked** → `AIANT Framework.md` pointed its own Sources bullet at `[[AIANT Framework]]` (itself) instead of `[[AIANT Framework (Source)]]`, orphaning the real source. Process fix: ingest must verify a source-page link resolves to the source file, not the concept.
+3. **Reciprocal-link debt** (known, 07-20) is the same class as orphans — outbound links written, inbound never drawn. This is the recurring disease the failure logs name; orphan count is its lint signature.
 
 ## Orphan Pages (14 — 4 real, 10 by-design)
 Real content orphans (no inbound links, filesystem-counted):
