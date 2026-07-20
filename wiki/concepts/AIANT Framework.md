@@ -54,7 +54,7 @@ Each model tested gets a score across dimensions:
 
 ## Sources
 
-- [[AIANT Framework]] (source) — original two-file framework
+- [[AIANT Framework (Source)]] — original two-file framework
 
 ## Related
 - [[Fabrication Cost Ledger]] — the accounting argument (efficiency→transparency) behind honest AI
