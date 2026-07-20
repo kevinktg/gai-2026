@@ -27,3 +27,4 @@ Same core palette/type system as [[goodai-design-system]] with the brutalist v2 
 - [[goodai-design-system]] — primary brand bible; this source is the HTML implementation
 - [[Brand System]] — concept page distilling the rules
 - [[Good AI]] — the company
+- [[Client-Facing Assets]] — the June client-facing bundle where these voice rules ("avoid AI") are applied in copy
