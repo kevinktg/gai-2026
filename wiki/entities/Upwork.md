@@ -33,3 +33,4 @@ Upwork is a low-CAC acquisition channel with high buyer intent. Listings can fun
 - [[Launch Direction]] — phased execution plan
 - [[Good AI]] — parent entity
 - [[Build Offers]] — primary offer type likely listed on Upwork
+- [[ASAP Money Playbook Jun2026]] — names Fiverr/Upwork gigs as a near-term cash-bridge tactic (distinct from the P5 durable lever)
