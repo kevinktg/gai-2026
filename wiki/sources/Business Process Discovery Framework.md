@@ -43,4 +43,7 @@ Upstream gate: [[sources/Pre-Engagement Discovery SOP]] qualifies whether a lead
 
 ## Related
 
-[[Discovery Framework]] · [[AI Readiness Audit]] · [[Diagnostic Discovery]] · [[sources/SMB AI Opportunity Audit Skill]] · [[sources/Pre-Engagement Discovery SOP]] · [[sources/Demo Audit Allied Health]] · [[Workshop Wedge Offer Ladder]] · [[Build Offers]] · [[Grant-Ready Suite]] · [[WA Local Capability Fund]] · [[Recommendation Memo]] · [[Good AI]] · [[Kevin Tan]]
+[[Discovery Framework]] · [[AI Readiness Audit]] · [[Diagnostic Discovery]] · [[sources/SMB AI Opportunity Audit Skill]] · [[sources/Pre-Engagement Discovery SOP]] · [[sources/Demo Audit Allied Health]] · [[Workshop Wedge Offer Ladder]] · [[Build Offers]] · [[Grant-Ready Suite]] · [[WA Local Capability Fund]] · [[Recommendation Memo]] · [[Good AI]] · [[Kevin Tan]] · [[Website Discovery Questionnaire Framework]]
+
+> [!note] Web-build sibling
+> [[Website Discovery Questionnaire Framework]] applies the same diagnose-before-build instinct to website requirements — the [[Six-Layer Website Discovery Framework]] is its scoring analogue for web projects rather than automation processes.
