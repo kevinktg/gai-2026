@@ -55,6 +55,7 @@ Brutalist direct-mail. Stamp shadows (4px offset). High-contrast coloured cards 
 - [[goodai-brand-system]] — brutalist v2 HTML doc summary
 - [[prd-goodai-voice-site-polish]] — palette conflict detail
 - [[goodai.au]] — main brand application point
+- [[Website Discovery Questionnaire Framework]] — its Brand layer uses the Car Analogy + Rebel/Sage/Hero archetypes to extract brand identity during intake
 
 ## Domain status
 
