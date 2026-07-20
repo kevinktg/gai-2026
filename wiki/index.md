@@ -114,6 +114,10 @@ Master catalog. Updated on every ingest. **203 markdown pages on disk** (filesys
 
 **2026-07-20 re-ingest (9 sources — the 2026-07-19 "gated" batch, re-done after the gate was found invalid):**
 
+*Domain self-audit:*
+- [[sources/Company Build Status by Domain]] — which domains are canon vs stale (2026-06-15). **Operations ◐ stale · Marketing ◐ stale · Sales ◔ no playbook** — all three killed by the same dead channel. Records the **~19-plugin financial-services arsenal** as a deferred asset with no monetization page. Confirms [[Design System Gap]] as a registered deficiency
+- [[sources/Company Build Status]] — the *separate* shorter register. **Not a duplicate** (two distinct raw files); its title/H1 are just mislabelled
+
 *Methodology provenance:*
 - [[sources/Kismet Feasibility Report Apr2026]] — where [[AI Readiness Audit]] was actually designed. Four-dimension readiness framework, $5K-$10K assessment tier, cost-of-failure framing — all specified as "Option B" for a channel that then died. **The method outlived the partner.** Also carries the risk register whose High-severity implementation-dependency mitigation was never executed, which is why [[sources/Engagement Terms]] exists
 
