@@ -40,3 +40,8 @@ It is the gate every priced artifact passes through. [[sources/Demo Audit Allied
 ## Related
 
 [[Financials 2026]] · [[Pricing Canon Decision]] · [[Voice Managed Tiers]] · [[Build Offers]] · [[Fractional AI Architect]] · [[Lead Engine]] · [[Grant-Ready Suite]] · [[Testimonial Discount Decision]] · [[Sales SOP]] · [[sources/Engagement Terms]] · [[sources/Demo Audit Allied Health]] · [[sources/NotebookLM Workshop One-Pager]] · [[Fabrication Threshold]] · [[Good AI]]
+
+## Downstream artifacts that inherit this law
+
+- [[Client-Facing Assets]] — the one-pager + services sheet render every price as `[NEEDS KEV]` per this register.
+- [[ASAP Money Playbook Jun2026]] — its indicative $1.5K/$3.5K/$5K tiers are exactly the kind of unsanctioned figure this register quarantines; see [[Cash-Bridge Playbook]].
