@@ -1,42 +1,83 @@
 ---
 type: meta
-title: Lint Report 2026-07-21
-status: active
+title: "Lint Report 2026-07-21"
 created: 2026-07-21
 updated: 2026-07-21
-tags: [meta, lint-report]
+tags: [meta, lint]
+status: developing
 ---
 
-# Lint Report 2026-07-21
+# Lint Report: 2026-07-21
 
-> Filesystem-measured only. `obsidian backlinks` NOT used (points at wrong vault, 02\08-Model-Handbook-2026, per STATE.md constraint). Address Validation (check 7) and Semantic Tiling (check 8) SKIPPED — feature detection found no `.vault-meta/address-counter.txt` / `scripts/allocate-address.sh` and no `scripts/tiling-check.py`. DragonScale not adopted in this vault.
+All counts filesystem-derived (Read/Glob/Grep). `obsidian backlinks` NOT used — it drives the wrong vault (`02\08-Model-Handbook-2026`). Prior reports' backlink figures are void. Inbound-link counts exclude `index.md`, `log.md`, `hot.md`, `overview.md`, and all of `meta/`. Dead-link scan ignores example wikilinks quoted inside `lint-report-*.md`, `log.md`, `AGENTS.md`.
 
 ## Summary
-[IN PROGRESS]
+- Pages scanned: **212** (`wiki/**/*.md`)
+- Checks run: 1-8. Check 9 skipped (no `.vault-meta/address-counter.txt`). Check 10 skipped (no `scripts/tiling-check.py`).
+- Real issues (excluding by-design templates/machinery): **~15**
+- Auto-fixed: 0 (lint observes only)
+- Needs review: all
 
-## Orphan Pages
-[IN PROGRESS]
+## Priority findings (top 5)
+1. **8 duplicate filenames** — break wikilink uniqueness; a bare `[[Build Offers]]` is ambiguous. Needs Kev merge/scope call (matches `STATE.md:30`).
+2. **Empty canon sections** — `Company One Pager` `## Pricing`, `Good AI SEA Business Plan Redraft` `## Canonical facts established`, all 3 SOPs `## Key facts`, `Diagnostic Discovery` `## Components`. Real content holes, not templates.
+3. **4 content orphans** — `PRIS Act Scope Decision`, `AIANT Framework (Source)`, `Door Knocking Script`, `intel/lab/ai-crutch-implementations`. Reachable only by search.
+4. **Stale-claim leftover** — `hot.md:58` still lists the Voice Operating Layer 99.99% item as owed; the claim itself is already fixed. Clear the bookkeeping line.
+5. **3 infra docs no frontmatter** — `wiki/AGENTS.md`, `wiki/CLAUDE.md`, `wiki/purpose.md`.
 
-## Dead Links
-[IN PROGRESS]
+## Orphan Pages (14 — 4 real, 10 by-design)
+Real content orphans (no inbound links, filesystem-counted):
+- [[PRIS Act Scope Decision]] — decision page, nothing links in. Link from [[Voice Offer]] / [[Company Canon 2026-06]].
+- [[AIANT Framework (Source)]] — source page orphaned; [[AIANT Framework]] concept should cite it.
+- [[Door Knocking Script]] — source; link from [[Cash-Bridge Playbook]] / [[sources/ASAP Money Playbook Jun2026]] (GTM tactics).
+- `intel/lab/ai-crutch-implementations` — lab quarantine; orphan acceptable (exploratory).
 
-## Missing Pages
-[IN PROGRESS]
+By-design (gitask machinery + infra — not defects): `wiki/CLAUDE.md`, `wiki/purpose.md`, `wiki/gitask.md`, `tasks/T-003`, `tasks/T-004`, `tasks/T-005`, `tasks/commits/*` (2), `tasks/handoffs/*` (2).
+
+## Dead Links (0 real)
+No dead links in content pages. The two hits — `[[links]]` (`hot.md`), `[[wikilinks]]` (`_templates/`) — are template/prose placeholders, not real targets. The 51 "dead links" a naive scan reports are all example links quoted inside old lint reports and `log.md`.
+
+## Missing Pages (0 real)
+No concept mentioned in 3+ content pages lacking a page. (Only hit was the `wikilinks` placeholder.)
 
 ## Cross-Reference Gaps
-[IN PROGRESS]
+Not exhaustively scanned this pass (needs per-entity mention sweep). Deferred — the reciprocal-backlink debt from 07-20 (`AI Readiness Audit`, `Lean Proposal Logic`, `Discovery Framework`) is already repaired per `STATE.md:73`.
 
-## Frontmatter Gaps
-[IN PROGRESS]
+## Frontmatter Gaps (8 — 0 canon content)
+- `wiki/AGENTS.md`, `wiki/CLAUDE.md`, `wiki/purpose.md` — NO frontmatter (infra docs; add or accept as exempt).
+- `tasks/commits/commit_20260705_190410`, `commit_20260705_195224` — missing created,updated,tags (gitask machinery).
+- `tasks/handoffs/handoff_20260705_190506`, `handoff_20260705_195234`, `handoff_latest` — missing status,created,updated (gitask machinery).
 
-## Stale Claims
-[IN PROGRESS]
+## Stale Claims (RESOLVED)
+- Voice Operating Layer SLA: **fixed**. `concepts/Voice Operating Layer.md:40` reads 99.97% (canonical), with correction callouts at :43/:45/:47. `entities/Trillet.md:72` holds 99.97% canonical. Every remaining `99.99` in content sits inside a correction/contradiction callout. Only cleanup: `hot.md:58` still lists it as an owed check — remove that line.
 
-## Empty Sections
-[IN PROGRESS]
+## Empty Sections (21 — 7 real, 14 templates)
+Real (canon pages with a heading and no body):
+- `sources/Company One Pager.md` :: `## Pricing (from [[Company Canon 2026-06]])`
+- `sources/Good AI SEA Business Plan Redraft.md` :: `## Canonical facts established`
+- `sources/Marketing SOP.md` / `Operations SOP.md` / `Sales SOP.md` :: `## Key facts`
+- `concepts/Diagnostic Discovery.md` :: `## Components`
+- `gitask.md` :: `## 📖 Command Reference`
+- `tasks/T-002.md` :: `## Execution Plan` · `tasks/T-004.md` :: trailing status heading
 
-## Filename Uniqueness
-[IN PROGRESS]
+By-design: all of `_templates/*` (company-doc, decision, monetization-idea, stakeholder) — templates are supposed to have empty headings.
+
+## Filename Uniqueness (8 violations)
+Same stem in two folders — a pathless `[[link]]` cannot resolve deterministically:
+- `B2B Referral Hub` — concepts/ + monetization/
+- `Build Offers` — concepts/ + monetization/
+- `Diagnostic Discovery` — concepts/ + monetization/
+- `Fractional AI Architect` — concepts/ + monetization/
+- `Grant-Ready Suite` — concepts/ + monetization/
+- `Lead Engine` — concepts/ + monetization/
+- `Tier 1 Hybrid Packaged Solution` — concepts/ + monetization/
+- `Good AI` — company/ + entities/
+
+Pattern: the monetization backfill (07-19) duplicated 7 concept pages into `monetization/` instead of linking them. `Good AI` is a company-vs-entity split. All need Kev's merge/canonical-home decision (lint-cull policy, `wiki/CLAUDE.md`).
 
 ## Stale Index Entries
-[IN PROGRESS]
+`index.md` links spot-checked against disk — no dead index entries found in this pass (the page was refreshed 07-20). Not exhaustively re-walked.
+
+## Checks skipped (by detection, not omission)
+- **9 Address validity** — `DRAGONSCALE_ADDRESSES=0` (no `.vault-meta/address-counter.txt`).
+- **10 Semantic tiling** — no `scripts/tiling-check.py` in vault; ollama on PATH but helper absent.
