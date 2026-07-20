@@ -40,6 +40,10 @@ source_file: company-canon-2026-06.md
 - [[Company One Pager]] — client-facing summary derived from this doc
 - [[Voice Offer]] — voice product positioning
 - [[Build Offers]] — productised build tiers
+- [[Client-Facing Assets]] — the June client-facing bundle (one-pager, services sheet, stale audit) that renders this canon for prospects
+
+> [!contradiction] Contradicted by [[ASAP Money Playbook Jun2026]]
+> The 2026-06-25 cash playbook re-pushes the door-knock/walk-in GTM, voice-as-flagship, and indicative $1.5K/$3.5K/$5K tiers that this canon **stripped**. Newer date, but not canonical — see [[Cash-Bridge Playbook]] for the fence rule. Canon positioning wins.
 
 ## Build register
 
