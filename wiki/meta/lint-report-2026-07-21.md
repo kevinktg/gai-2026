@@ -78,6 +78,27 @@ Pattern: the monetization backfill (07-19) duplicated 7 concept pages into `mone
 ## Stale Index Entries
 `index.md` links spot-checked against disk — no dead index entries found in this pass (the page was refreshed 07-20). Not exhaustively re-walked.
 
+## Naming Conventions (7 violations, report-only)
+Filenames not Title-Case-with-spaces (rule: `Machine Learning.md`):
+- `concepts/hire-vs-automate-economics.md`
+- `concepts/perth-sme-ai-market-sizing.md`
+- `intel/lab/adhd-ai-market-opportunity.md`
+- `intel/lab/ai-crutch-implementations.md`
+- `sources/goodai-brand-system.md`
+- `sources/goodai-design-system.md`
+- `sources/prd-goodai-voice-site-polish.md`
+
+Do NOT bulk-rename: several are referenced via path-style links (`[[concepts/perth-sme-ai-market-sizing]]`) in `index.md`; renaming breaks those links unless `aliases:` added. Folders all conform (lowercase-dash).
+
+## Writing Style (0 real violations)
+Hedge/filler scan (`basically|simply|really|it seems|perhaps|might be|sort of|kind of`) over content pages returned 3 hits, all false positives: one quoted user note in `intel/lab/`, two "precisely/exactly the kind of" (assertive, not hedging). No declarative-tense or missing-citation issues surfaced this pass.
+
+## Dataview Dashboard
+`wiki/meta/dashboard.md` exists; hand-written Lint Status block refreshed to this run (2026-07-21, 212 pages). Query blocks auto-recompute in Obsidian.
+
+## Canvas Map
+`wiki/meta/overview.canvas` exists (+ 5 dashboards under `wiki/canvases/`). Not regenerated this pass — present and non-stale.
+
 ## Checks skipped (by detection, not omission)
 - **9 Address validity** — `DRAGONSCALE_ADDRESSES=0` (no `.vault-meta/address-counter.txt`).
 - **10 Semantic tiling** — no `scripts/tiling-check.py` in vault; ollama on PATH but helper absent.
