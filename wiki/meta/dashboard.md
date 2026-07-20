@@ -59,9 +59,12 @@ WHERE length(file.inlinks) < 8
 SORT length(file.inlinks) ASC
 ```
 
-## Sources with no raw file (hash box unachievable)
+## Sources not yet re-ingested from `03\.raw\`
 
-42 of 50 source pages have no file in `.raw\sources\`. A hash cannot be computed for a file that does not exist — these are pages whose sources were never delivered, not failed ingests.
+> [!stale] Corrected 2026-07-20 — the previous text here was FALSE
+> This panel used to read *"42 of 50 source pages have no file in `.raw\sources\` … pages whose sources were never delivered, not failed ingests."* **Wrong.** It came from scanning `wiki\.raw\` (which Kev deliberately emptied so the root would be the sole inbox) instead of **`03\.raw\`, which holds 279 files — the full corpus**. These pages are **under-ingested, not under-sourced**; 14 have since been completed from material that was on disk the whole time.
+
+Canonical inbox: **`03\.raw\`**. Canonical manifest: **`03\.raw\.manifest.json`** (keys `03/<file>.md`). Pages below still point at a legacy `source_file` and have not been re-ingested from it:
 
 ```dataview
 TABLE source_file, status FROM "wiki/sources" WHERE !contains(source_file, ".raw/") SORT file.name ASC
