@@ -23,10 +23,12 @@ Register (2026-06-15) of which business-function plugins are canon and what's do
 
 Operations and Marketing SOPs need refreshing to match the current company canon (2-offer stack: builds + fractional, global/online-first, no Kismet channel).
 
-> [!contradiction] Probable duplicate — needs Kev's merge decision
-> This page is filed as `Company Build Status.md` but its `title:` frontmatter and H1 both read **"Source — Company Build Status by Domain"** — the name of a *separate* page, [[sources/Company Build Status by Domain]]. Two pages, one underlying 2026-06-15 register. Per the lint-cull policy merges are never automatic: keep the canonical page, fold unique content in, add the loser's title to `aliases:` so old wikilinks resolve, log the cull. `[NEEDS KEV: which of the two is canonical?]`
+> [!note] NOT a duplicate — resolved 2026-07-20, title mislabelled
+> Earlier today this was flagged as a probable duplicate of [[sources/Company Build Status by Domain]] because its `title:` frontmatter and H1 both read *"Source — Company Build Status by Domain."*
 >
-> This is one of the 8 duplicate-filename pairs already flagged in `meta\lint-report-2026-07-19.md`.
+> **Resolved by checking the inbox:** `03\.raw\` holds **two distinct source files** — `company-build-status.md` (797 b, this page) and `company-build-status-by-domain.md` (4,651 b, the other). Two separate registers, not one document filed twice. **No merge required.** The defect is only that this page inherited the wrong title and H1.
+>
+> `[NEEDS KEV: correct this page's title/H1 to "Company Build Status" — a one-line fix, left unmade because renaming affects wikilink resolution.]`
 
 ## Connections
 
