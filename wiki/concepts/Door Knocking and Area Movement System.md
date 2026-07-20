@@ -16,3 +16,4 @@ The concrete use case the entire Kismet stack ([[n8n]]/[[Notion]]/[[JustCall]]) 
 
 ## Related
 - [[Kismet Phase 3 Stack Integration]]
+- [[ASAP Money Playbook Jun2026]] / [[Cash-Bridge Playbook]] — the asymmetry: door-knocking is a *delivered capability* here but a *rejected GTM* for Good AI itself
