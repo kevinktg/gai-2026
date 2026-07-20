@@ -7,6 +7,14 @@ updated: 2026-07-20
 tags: [meta, log]
 ---
 
+## [2026-07-21] lint | Full wiki-lint run (checks 1-8 + naming + style + dashboard), filesystem transport
+
+Run in-thread (a dispatched subagent burned 80k tokens, died at check 6, wrote nothing — the skill must be followed where it can be verified, not fanned out). 212 pages. Filesystem crosslink counting only (`obsidian backlinks` drives vault 02). Checks 9 & 10 skipped by detection (no address counter, no tiling script). Report: [[lint-report-2026-07-21]].
+
+Findings: **dead links 0** (51 naive hits were example links quoted in old reports), **stale claims 0 open** (Voice Op Layer SLA already 99.97% canonical), **empty sections 0** (first scan reported 21 — all false positives from an H2-container detector bug; corrected). Dupe filenames: 8 (open, needs Kev canonical-folder call). Naming: 7 kebab-case (report-only).
+
+Fixed this run (single-writer): 3 content orphans — [[AIANT Framework (Source)]] (self-link bug on `concepts/AIANT Framework.md:57`), [[Door Knocking Script]] (wired into [[Door Knocking and Area Movement System]]), [[PRIS Act Scope Decision]] (wired into [[PRIS Act Scope Correction]]); `purpose.md` frontmatter; cleared stale `hot.md` bookkeeping line; refreshed `dashboard.md`. Nothing published/committed.
+
 ## [2026-07-20] ingest | Batch 2 — 5 previously-missed readable in-scope sources (the "exhausted at 13" claim was incomplete)
 
 Post-`/clear` re-entry. Task: ingest next ≤10 readable Good AI in-scope raw sources not already ingested. **The inherited "readable in-scope corpus exhausted at 13" verdict was wrong** — it missed 5 clearly-valid un-ingested sources (not Kismet, not binary): core Good AI methodology + marketing. Verified the full `03\.raw\` `.md` corpus against existing source pages before concluding. **Only 5 valid candidates exist, not 10** — evidence-backed blocker below.
