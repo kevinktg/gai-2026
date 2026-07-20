@@ -5,8 +5,8 @@ created: 2026-07-05
 updated: 2026-07-21
 lint_run: 16
 lint_errors: 0
-lint_warnings: 15
-lint_open_actions: 3
+lint_warnings: 10
+lint_open_actions: 1
 status: active
 tags: [meta, dashboard]
 ---
