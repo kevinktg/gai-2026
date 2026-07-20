@@ -20,6 +20,10 @@ A 2026-07-17 proposal draft ([[sources/Lean Proposal Logic (Ideate 63-73)]]) pro
 
 n8n is the orchestration layer in Good AI's delivery architecture per [[sources/SME Automation Strategy Research Plan]]: Next.js portal → middleware → **n8n webhook (async, `session_id`)** → Gemini → MCP → GWS CLI → Supabase. That source also carries the critical operational warning — **never store OAuth tokens in n8n's credential store**; it is a single point of catastrophic failure and an npm supply-chain target. Use an external secrets manager with ephemeral per-execution tokens. Long-running jobs use the Wait-node + `resume_url` 'Teleport' pattern for human-in-the-loop approval.
 
+## Independent market validation
+
+[[AI Workflow Platform Analysis]] (Jul 2026) independently names n8n the **default orchestration layer** for AI workflows — a $2.5B Series-C category (Oct 2025), 400+ integrations, 220 execs/sec in queue mode, SOC 2 Type 2. It places n8n as the "orchestration" tier of [[Layered Stack Architecture]] (paired with [[Dify]] for reasoning) and repeats the same credential-store warning verbatim. Corroborates the [[SME Agentic Automation Architecture]] choice rather than competing with it.
+
 
 ## Security boundary
 
