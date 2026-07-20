@@ -59,3 +59,5 @@ This is internal doctrine, not a client offer. But it informs:
 
 [[sources/SME Automation Strategy Research Plan]] operationalises this doctrine: local MCP execution via GWS CLI rather than cloud-broker access, ephemeral per-execution OAuth tokens purged after use, and a dual-LLM sandbox so untrusted document content never reaches a privileged agent. Its rejection of white-label builders (Taskade Genesis, Insighto, Exei) is a local-first argument — those platforms cannot do secure ephemeral OAuth or local execution.
 
+The bounded-authority half of the doctrine surfaces client-side as [[Metacognitive Friction]] in [[Client Onboarding AI Roadmap]]. And [[AI Workflow Platform Analysis]] frames MCP as the "USB-C of AI integration" — the same integration substrate this protocol runs on, now an industry-standard rather than a bespoke choice.
+
