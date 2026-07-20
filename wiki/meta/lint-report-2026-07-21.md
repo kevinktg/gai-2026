@@ -24,18 +24,19 @@ All counts filesystem-derived (Read/Glob/Grep). `obsidian backlinks` NOT used �
 - None. No defect breaks vault integrity or ships a false fact to a client artifact right now.
 
 ### HIGH
-- **8 duplicate filenames** — wikilink uniqueness broken; a bare `[[Build Offers]]` / `[[Good AI]]` resolves nondeterministically. Every pathless link to these 8 stems is a latent wrong-target. Needs Kev canonical-folder call (`STATE.md:30`).
-- **`sources/Company One Pager.md` `## Pricing` is empty** — client-facing page with a blank pricing section. Per anti-fabrication law (`purpose.md:24`) this stays `[NEEDS KEV]`, but an empty heading on a one-pager is a shipping hazard: fill with `[NEEDS KEV]` marker or remove the heading so no one pastes a blank.
+- **8 duplicate filenames** — wikilink uniqueness broken; a bare `[[Build Offers]]` / `[[Good AI]]` resolves nondeterministically. Every pathless link to these 8 stems is a latent wrong-target. Needs Kev canonical-folder call (`STATE.md:30`). **The only open action from this lint.**
 
 ### MEDIUM
-- **6 more empty canon sections** — SEA Plan `## Canonical facts established`, 3 SOPs `## Key facts`, `Diagnostic Discovery` `## Components`. Real holes; SOP key-facts are safely fillable from each page's own body (synthesis, not invention).
-- **4 content orphans** — `PRIS Act Scope Decision`, `AIANT Framework (Source)` (root cause found — self-link bug, fixed this run), `Door Knocking Script`, `intel/lab/ai-crutch-implementations` (lab, orphan-acceptable).
-- **7 naming violations** — kebab-case filenames; report-only (path-linked in index).
+- **7 naming violations** — kebab-case filenames; report-only (path-linked in index; rename needs `aliases:` first).
 
 ### LOW
-- **3 infra docs no frontmatter** — `wiki/AGENTS.md`, `wiki/CLAUDE.md`, `wiki/purpose.md`. Arguably exempt like index/log.
-- **`hot.md:58` stale bookkeeping line** — listed the already-fixed SLA claim as owed. Cleared this run.
-- gitask machinery (commits/handoffs) frontmatter + empty headings — by-design (skill §8 ACCEPT: flag, don't force).
+- **2 infra docs no frontmatter** — `wiki/AGENTS.md`, `wiki/CLAUDE.md` (arguably exempt like index/log; `purpose.md` fixed this run).
+- gitask machinery (commits/handoffs) frontmatter — by-design (skill §8 ACCEPT: flag, don't force).
+
+### RESOLVED THIS RUN
+- **4 content orphans → 0 actionable.** Fixed `AIANT Framework (Source)` (self-link bug on `concepts/AIANT Framework.md:57`), `Door Knocking Script` (wired into `Door Knocking and Area Movement System` Sources), `PRIS Act Scope Decision` (wired into `PRIS Act Scope Correction` Connections). `intel/lab/ai-crutch` orphan is acceptable (quarantine). 11 remaining orphans are all infra/gitask machinery.
+- **Empty sections: 0.** The first scan reported 21; **all false positives** — templates (excluded) + container H2s whose child is an H3 (e.g. `Company One Pager ## Pricing` has full tables under `### Productised builds`/`### Voice`). Corrected detector (heading empty only if no body AND no deeper child before next same/higher heading) returns 0. No canon section is actually empty.
+- **`hot.md:58` stale bookkeeping line** cleared.
 
 ## Root causes & process improvement (skill §5 CONNECT-lat / §10 GROW)
 1. **Monetization backfill (2026-07-19) duplicated instead of linked** → root of 7 of 8 dupe filenames. It copied concept pages into `monetization/` rather than linking the existing concept. Process fix: backfill should link canon, not fork it.
