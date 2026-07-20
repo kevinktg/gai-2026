@@ -1,3 +1,12 @@
+---
+type: meta
+title: "CLAUDE — Claude-specific vault env"
+status: active
+created: 2026-07-05
+updated: 2026-07-21
+tags: [meta, claude, harness]
+---
+
 # CLAUDE.md — Claude-specific env for this vault
 
 **Vault multi-harness authority:** root [`../AGENTS.md`](../AGENTS.md). **Wiki schema:** [AGENTS.md](AGENTS.md). Read those first — they are the authority. This file only adds what is Claude-specific.
