@@ -106,8 +106,10 @@ Classified, because "under-linked" is the wrong diagnosis:
 | PDF never delivered | 1 | No — needs the file |
 | Peripheral / no raw source | 15 | Mostly no — genuine single-reference pages |
 
-**42 of 50 source pages have no raw file on disk.** A hash cannot be computed for a file that does not exist, so the `hash` box is unachievable for them until originals are supplied.
+> [!contradiction] STRUCK — this claim was FALSE
+> An earlier pass in this same session asserted "42 of 50 source pages have no raw file on disk." **Wrong.** `03\.raw\` holds 279 files — the full corpus, including every source named as missing. The error came from scanning `wiki\.raw\` (deliberately emptied by Kev so the root would be the sole inbox) and never checking the root, despite `AGENTS.md` naming `.raw\gitask.py` at root. The "under-sourced" classification above is therefore WRONG for most rows: those pages are under-ingested, and the material to fix them is on disk. Canonical inbox = `03\.raw\`; canonical manifest = `03\.raw\.manifest.json`.
 
 ## Before auto-fixing
 
 Pending Kev: (1) backfill `title:` on 10 canon pages; (2) resolve 9 duplicate pairs incl. the new one; (3) fill/remove ~7 real empty sections; (4) migrate or delete the 5 off-domain article pages; (5) supply missing originals for the raw-less sources.
+
