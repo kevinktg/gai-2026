@@ -1,0 +1,81 @@
+# --- OS ---
+Thumbs.db
+.DS_Store
+desktop.ini
+ehthumbs.db
+*.swp
+*.swo
+*~
+
+# --- Editor / IDE ---
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+
+# --- Agent runtime detritus ---
+.claude/
+.claude-plugin/
+.claudian/
+.grok/
+.codex/
+.serena/
+.agents/
+agents/
+sessions/
+projects/
+plugins/
+backups/
+cache/
+file-history/
+.tokensave/
+.mcp.json
+.caveman-active
+.caveman-mode-log.jsonl
+.last-cleanup
+.last-update-result.json
+history.jsonl
+mcp-needs-auth-cache.json
+policy-limits.json
+remote-settings.json
+settings.json
+settings.local.json
+sia-loop/
+work/
+
+# --- Credentials & secrets ---
+.credentials.json
+*.key
+*.pem
+*.cert
+
+# --- Temp ---
+debug/
+
+# --- Obsidian transient ---
+.obsidian/
+Canvas Bases/
+Untitled.base
+_index.md
+
+# --- Office temp ---
+~$*.xlsx
+~$*.docx
+
+# --- Misc transient ---
+Agent-Ops/
+commands/
