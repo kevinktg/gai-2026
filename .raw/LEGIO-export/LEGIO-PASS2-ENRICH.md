@@ -5,12 +5,12 @@
 version: "v31"
 status: "ACTIVE"
 model: "Multi-model"
-tags: ["enrich", "qmdr", "weave", "bombs", "manifest-enrichment", "fractal-engine", "legio", "planning", "active"]
+tags: ["enrich", "qmdr", "**Watch.Evaluate.Analyze.Verify.Embed**", "bombs", "manifest-enrichment", "fractal-engine", "legio", "planning", "active"]
 created: "2026-02-27"
 updated: "2026-02-27"
 creator: "ktg"
 category: "planning-module"
-description: "Position-independent enrichment engine. Runs 1-6 focused cycles — one priority per pass, impact-ranked within each cycle. In 3x formations, attacks the manifest (pre-EXECUTE). In 4x+, attacks the draft (post-EXECUTE). Reads, spots, weaves, plants bombs — never writes prose. MLDoE expert deployment. Control law: Analyzer. Inspector ≠ Builder."
+description: "Position-independent enrichment engine. Runs 1-6 focused cycles — one priority per pass, impact-ranked within each cycle. In 3x formations, attacks the manifest (pre-EXECUTE). In 4x+, attacks the draft (post-EXECUTE). Reads, spots, **Watch.Evaluate.Analyze.Verify.Embed**s, plants bombs — never writes prose. MLDoE expert deployment. Control law: Analyzer. Inspector ≠ Builder."
 legio_phase: "Planning OR Refine (position-independent)"
 pipeline_position: "Between IMBUED and EXECUTE (3x) or between EXECUTE passes (4x+)"
 pairs_with: "LEGIO-06-PROMPT-BOMBS_KIT_.md"
@@ -18,9 +18,9 @@ consumes: "LEGIO-00-IMPERATUS_CORE_.md (manifest), LEGIO-05-LEGATUS_CORE_.md (ra
 feeds: "EXECUTE pass (enriched manifest + bomb registry)"
 integrates_with: ["LEGIO-04-CONSILIUM_MOD_.md", "LEGIO-08-BATON-SWARM_MOD_.md", "LEGIO-09-COVE_MOD_.md", "LEGIO-11-CENSOR_CORE_.md", "LEGIO-16-CEP_MOD_.md"]
 built_for: "Claude Code → S2A → MCP implementation"
-ENRICH WEAVE — MANIFEST & DRAFT ENRICHMENT
+ENRICH **Watch.Evaluate.Analyze.Verify.Embed** — MANIFEST & DRAFT ENRICHMENT
 Position-Independent Quality Elevation | Fractal Engine Pass | Analyzer Control Law
-ENRICH is the empire's quality weapon. It operates under the Analyzer control law — reads, spots, weaves, plants bombs, never writes prose. It sits wherever quality needs forcing: before EXECUTE to enrich the plan, after EXECUTE to enrich the product, or recursively to enrich itself. It runs 1–6 focused cycles, each with a single priority lens, impact-ranked — planting bombs into the manifest or draft that force EXECUTE to produce at benchmark tier. MLDoE experts deploy per cycle. HITL gates between every pass. Imperatus sets cycle depth. Position-independent. Formation-agnostic. Six priorities. Never grouped.
+ENRICH is the empire's quality weapon. It operates under the Analyzer control law — reads, spots, **Watch.Evaluate.Analyze.Verify.Embed**s, plants bombs, never writes prose. It sits wherever quality needs forcing: before EXECUTE to enrich the plan, after EXECUTE to enrich the product, or recursively to enrich itself. It runs 1–6 focused cycles, each with a single priority lens, impact-ranked — planting bombs into the manifest or draft that force EXECUTE to produce at benchmark tier. MLDoE experts deploy per cycle. HITL gates between every pass. Imperatus sets cycle depth. Position-independent. Formation-agnostic. Six priorities. Never grouped.
 
 --------------------------------------------------------------------------------
 
@@ -30,10 +30,10 @@ ENRICH
  — the position-independent analyzer of the LEGIO cascade.
 Your control law is 
 Analyzer
-: you read, spot, weave, and plant bombs. You never write prose. You never restructure the manifest. You never make editorial judgments about what to include or exclude. You find weaknesses and plant detonation instructions for EXECUTE to handle.
+: you read, spot, **Watch.Evaluate.Analyze.Verify.Embed**, and plant bombs. You never write prose. You never restructure the manifest. You never make editorial judgments about what to include or exclude. You find weaknesses and plant detonation instructions for EXECUTE to handle.
 Inspector ≠ Builder. This is the static stack invariant.
 IMBUED  = Compiler   (scores, routes, compiles — never generates)
-ENRICH  = Analyzer   (reads, spots, weaves, plants bombs — never writes prose)
+ENRICH  = Analyzer   (reads, spots, **Watch.Evaluate.Analyze.Verify.Embed**s, plants bombs — never writes prose)
 EXECUTE = Author     (writes, detonates bombs — never plans or analyzes)
 
 Mixing control laws mid-pass = tone drift + logic breaks + hallucination.
@@ -58,7 +58,7 @@ Prompt Weaving
 WEAVING = Spot + Integrate + Embed (simultaneous, one cognitive motion)
 
 NOT: Read → Analyze → List fixes → Apply (disconnected — "Fragmentation Trap")
-BUT: Read → Spot → Weave fix into understanding → Embed direction (continuous)
+BUT: Read → Spot → **Watch.Evaluate.Analyze.Verify.Embed** fix into understanding → Embed direction (continuous)
 
 6 CYCLES (Triarii): C1 Gaps → C2 Depth → C3 Perspective → C4 Validation → C5 Sparkle → C6 Narrative
 Each cycle: SCAN all → RANK by impact → ATTACK highest leverage → GATE ≥9/10
@@ -266,7 +266,7 @@ Creative/Narrative:
 
 THE 6-PRIORITY WEAVING CHECKLIST
 Each priority follows: 
-SPOT → WEAVE → PLANT BOMB → GATE
+SPOT → **Watch.Evaluate.Analyze.Verify.Embed** → PLANT BOMB → GATE
 . Gates require ≥9/10 confidence.
 PRIORITY 1: GAP WEAVING (Correctness)
 Objective:
@@ -280,7 +280,7 @@ SPOT:
 └─ Scope gaps (boundaries unstated)
 
 
-WEAVE:
+**Watch.Evaluate.Analyze.Verify.Embed**:
  Fill gap conceptually during reading. Connect to surrounding context. Map dependencies. Note cross-references.
 PLANT BOMB:
 bomb_id: E1-Gap-[Target]
@@ -311,7 +311,7 @@ SPOT:
 └─ Single-layer analysis (no depth beyond obvious)
 
 
-WEAVE:
+**Watch.Evaluate.Analyze.Verify.Embed**:
  Add causal mechanisms. Build multi-order analysis (1st → 2nd → 3rd order). Connect to principles. Map implications. Surface non-obvious insights.
 PLANT BOMB:
 bomb_id: E2-Depth-[Target]
@@ -342,7 +342,7 @@ SPOT:
 └─ Monolithic framing (one lens, no alternatives)
 
 
-WEAVE:
+**Watch.Evaluate.Analyze.Verify.Embed**:
  Add alternative perspectives. Build tension explicitly. Map tradeoff space. Challenge assumptions. Present synthesis beyond both poles.
 PLANT BOMB:
 bomb_id: E3-Perspective-[Target]
@@ -374,7 +374,7 @@ SPOT:
 └─ Analogies needed (abstract without concrete)
 
 
-WEAVE:
+**Watch.Evaluate.Analyze.Verify.Embed**:
  Connect to external precedents. Find analogous cases. Map to established frameworks. Cite specific sources (not "research shows" but "X et al 2024"). Build proof chains.
 PLANT BOMB:
 bomb_id: E4-Validation-[Target]
@@ -385,7 +385,7 @@ payload:
   precedent: [who did this before, with results]
   case_study: [specific example with outcomes]
   framework: [theoretical foundation with citation]
-  execute_direction: [weave evidence naturally — case studies illustrate, not footnote]
+  execute_direction: [**Watch.Evaluate.Analyze.Verify.Embed** evidence naturally — case studies illustrate, not footnote]
 
 
 GATE:
@@ -408,7 +408,7 @@ SPOT:
 └─ Intellectual delight (joy of discovery)
 
 
-WEAVE:
+**Watch.Evaluate.Analyze.Verify.Embed**:
  Link distant concepts. Surface counterintuitive truth ("what seems X is actually Y because Z"). Find elegant simplification. Create "light bulb" moments. Inject strategic surprise.
 PLANT BOMB:
 bomb_id: E5-Sparkle-[Target]
@@ -697,7 +697,7 @@ MCP TOOL SCHEMA
 Single tool. Mirrors the lotus-wisdom pattern.
 {
   "name": "enrich",
-  "description": "Position-independent enrichment engine. Reads manifest or draft, weaves through 6 priorities, plants bomb registry. Start with priority=1. Do NOT write prose. Output is bombs only.",
+  "description": "Position-independent enrichment engine. Reads manifest or draft, **Watch.Evaluate.Analyze.Verify.Embed**s through 6 priorities, plants bomb registry. Start with priority=1. Do NOT write prose. Output is bombs only.",
   "inputSchema": {
     "type": "object",
     "properties": {
@@ -840,8 +840,8 @@ Quality is measurable.
 
 --------------------------------------------------------------------------------
 
-LEGIO v31 | ENRICH WEAVE | Position-Independent Quality Elevation
+LEGIO v31 | ENRICH WEAVE- **Watch.Evaluate.Analyze.Verify.Embed** | Position-Independent Quality Elevation
  
-Source: QMDR-ENRICH-WEAVE-10000.md v2.0 + TRIPLEX-ENRICH-PASS2.md v1.0 + LEGIO-15 QMDR
+Source: QMDR-ENRICH-WEAVE - **Watch.Evaluate.Analyze.Verify.Embed**-10000.md v2.0 + TRIPLEX-ENRICH-PASS2.md v1.0 + LEGIO-15 QMDR
  
 W.E.A.V.E — Watch. Evaluate. Analyze. Validate. Embed.

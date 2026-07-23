@@ -1,0 +1,11 @@
+﻿Bill to,Good AI (au)
+Invoice number,5613002661
+Invoice date,30 Jun 2026
+Billing ID,1554-1693-7757
+Currency,AUD
+Invoice amount,25.95
+
+Domain name,Subscription,Description,Start date,End date,Quantity,Amount
+goodai.au,Google Workspace Business Standard,Usage,1 Jun,7 Jun,1,5.50
+goodai.au,Google Workspace Business Plus,Usage,8 Jun,30 Jun,1,18.09
+, ,GST (10%), , , ,2.36
